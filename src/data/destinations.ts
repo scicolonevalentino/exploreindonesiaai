@@ -1592,7 +1592,7 @@ export const DESTINATION_CONTENT: DestinationContent[] = [
       "Six Raja Ampat routes compared, 5 to 14 days: homestays, diving, family and honeymoon. Ferry times from Sorong and what to book first.",
     intro:
       "Raja Ampat sits at the heart of the Coral Triangle, the most biodiverse marine ecosystem on Earth. These itineraries cover Papuan homestays around Kri, Gam and Mansuar as well as dive resorts, with the Sorong flights and the Waisai ferry planned in.",
-    highlights: ["Wayag viewpoints", "Manta Sandy", "Misool", "Kri homestays"],
+    highlights: ["Dampier Strait diving", "Manta Sandy", "Misool", "Kri homestays"],
     // PARTE 4 of docs/reinforce-raja-ampat.md, applied 2026-08-29. The hub took 39
     // impressions and 0 clicks at position 60.7, and 36 of those 39 are a single
     // cluster: "kri island", "raja ampat kri island", "kri raja ampat". Until today
@@ -1621,13 +1621,13 @@ export const DESTINATION_CONTENT: DestinationContent[] = [
         heading: "How many days do you need in Raja Ampat?",
         body: [
           "Five days is the shortest trip that works, and only if you fly overnight, base in one Dampier Strait homestay and skip Wayag and Misool. Seven days buys about four full days on the water. Ten to fourteen is where the trip stops feeling rushed, because about two days go to Sorong and the Waisai ferry.",
-          "Almost everything people picture when they think of Raja Ampat sits in the Dampier Strait, the stretch of water between Waisai, Gam, Mansuar and Kri. Basing in one place there, rather than repacking every night, is what makes a short trip work. Wayag in the far north and Misool in the south are separate expeditions, not extensions, and each one wants days of its own.",
+          "Almost everything people picture when they think of Raja Ampat sits in the Dampier Strait, the stretch of water between Waisai, Gam, Mansuar and Kri. Basing in one place there, rather than repacking every night, is what makes a short trip work. Misool in the south is a separate expedition, not an extension, and wants days of its own. Wayag in the far north has been closed to visitors since 2025, with no confirmed reopening.",
         ],
         subsections: [
           {
             heading: "What changes if you have two weeks?",
             body: [
-              "Two weeks buys depth rather than distance: one Dampier Strait base, repeat dives at the sites that worked, and enough slack that one bad-weather day costs you nothing. Wayag and Misool are separate trips, usually by liveaboard, so confirm current access before planning around them.",
+              "Two weeks buys depth rather than distance: one Dampier Strait base, repeat dives at the sites that worked, and enough slack that one bad-weather day costs you nothing. Misool is a separate trip, usually by liveaboard, and Wayag has been closed to visitors since 2025, so confirm current access before planning around either.",
             ],
             link: {
               before: "The long version is laid out in ",
