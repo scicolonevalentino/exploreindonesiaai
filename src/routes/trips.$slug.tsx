@@ -804,8 +804,6 @@ function ArticleInner() {
             </p>
           )}
 
-          <CustomizeTripLink title={a.title} slug={slug} variant="top" />
-
           <div className="flex flex-wrap gap-2 mb-10">
             {labelFor(TRAVEL_STYLES, a.travelStylePrimary) && (
               <Tag>{labelFor(TRAVEL_STYLES, a.travelStylePrimary)}</Tag>
@@ -912,8 +910,6 @@ function ArticleInner() {
               </li>
             </ul>
           </section>
-
-          <CustomizeTripLink title={a.title} slug={slug} variant="end" />
 
           <FaqSection items={a.faq ?? []} />
 
@@ -1327,73 +1323,6 @@ function RelatedItineraries({ items }: { items: ArticleListItem[] }) {
           );
         })}
       </ul>
-    </section>
-  );
-}
-
-// Article -> builder bridge. Articles had no in-body path to the trip builder,
-// so readers who liked an itinerary never found out they could adapt it. Both
-// variants open /p1 with a prompt built from the article, which /p1 assembles
-// on arrival.
-function customizeHref(title: string | undefined) {
-  const prompt = `Plan my trip based on "${title ?? "this itinerary"}", adapted to my dates, budget and travel style`;
-  return `/p1?prompt=${encodeURIComponent(prompt)}`;
-}
-
-function CustomizeTripLink({
-  title,
-  slug,
-  variant,
-}: {
-  title?: string;
-  slug: string;
-  variant: "top" | "end";
-}) {
-  const href = customizeHref(title);
-  const onClick = () =>
-    trackEvent("customize_trip_click", { item_slug: slug, context: `article_${variant}` });
-
-  if (variant === "top") {
-    return (
-      <p className="text-sm mb-6" style={{ color: "var(--navy-mid)" }}>
-        Different dates, budget or pace?{" "}
-        <a
-          href={href}
-          onClick={onClick}
-          className="font-medium underline underline-offset-2"
-          style={{ color: "var(--teal-link)" }}
-        >
-          Adapt this itinerary to your trip in a minute →
-        </a>
-      </p>
-    );
-  }
-
-  return (
-    <section
-      className="mt-16 rounded-2xl p-6 sm:p-8 border text-center"
-      style={{ backgroundColor: "var(--cream)", borderColor: "var(--border-cream)" }}
-      aria-labelledby="customize-trip-heading"
-    >
-      <h2
-        id="customize-trip-heading"
-        className="font-serif text-2xl font-semibold mb-3"
-        style={{ color: "var(--navy-deep)" }}
-      >
-        Like this itinerary? Make it yours
-      </h2>
-      <p className="mb-6" style={{ color: "var(--navy-mid)" }}>
-        Tell us your dates, budget and who you are travelling with. We rebuild this route around
-        you, with places to stay and things to book.
-      </p>
-      <a
-        href={href}
-        onClick={onClick}
-        className="inline-flex items-center justify-center rounded-full px-6 py-3 font-medium text-white"
-        style={{ backgroundColor: "var(--navy-deep)" }}
-      >
-        Customise this trip
-      </a>
     </section>
   );
 }
