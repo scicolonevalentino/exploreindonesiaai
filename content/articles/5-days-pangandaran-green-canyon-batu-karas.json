@@ -1,0 +1,1989 @@
+{
+ "_createdAt": "2026-11-25T04:18:57Z",
+ "_id": "itinerary-5-days-pangandaran-green-canyon-batu-karas",
+ "_rev": "Kua938H0KytyjnM54AUbto",
+ "_type": "article",
+ "_updatedAt": "2026-11-25T04:28:05Z",
+ "affiliateLinks": [
+  {
+   "_key": "pg5-aff255",
+   "_type": "affiliateLink",
+   "affiliateUrl": "https://airalo.tpx.lu/ywUnFTCe",
+   "anchorText": "Indonesia eSIM with Airalo",
+   "experienceCategory": "esim_connectivity",
+   "linkStatus": "live",
+   "notes": null,
+   "partner": "airalo",
+   "placeholderId": "AIRALO_INDONESIA",
+   "publicUrl": "https://www.airalo.com/indonesia-esim"
+  },
+  {
+   "_key": "pg5-aff256",
+   "_type": "affiliateLink",
+   "affiliateUrl": "https://12go.asia/en/travel/yogyakarta/banjar?z=16022946",
+   "anchorText": "Yogyakarta to Banjar trains on 12Go",
+   "experienceCategory": "transport",
+   "linkStatus": "live",
+   "notes": null,
+   "partner": "12go",
+   "placeholderId": "TWELVEGO_YOGYAKARTA_BANJAR",
+   "publicUrl": "https://12go.asia/en/travel/yogyakarta/banjar"
+  },
+  {
+   "_key": "pg5-aff257",
+   "_type": "affiliateLink",
+   "affiliateUrl": "https://12go.asia/en/travel/banjar/yogyakarta?z=16022946",
+   "anchorText": "Banjar to Yogyakarta trains on 12Go",
+   "experienceCategory": "transport",
+   "linkStatus": "live",
+   "notes": null,
+   "partner": "12go",
+   "placeholderId": "TWELVEGO_BANJAR_YOGYAKARTA",
+   "publicUrl": "https://12go.asia/en/travel/banjar/yogyakarta"
+  },
+  {
+   "_key": "pg5-aff258",
+   "_type": "affiliateLink",
+   "affiliateUrl": "https://12go.asia/en/travel/jakarta/banjar?z=16022946",
+   "anchorText": "Jakarta to Banjar trains on 12Go",
+   "experienceCategory": "transport",
+   "linkStatus": "live",
+   "notes": null,
+   "partner": "12go",
+   "placeholderId": "TWELVEGO_JAKARTA_BANJAR",
+   "publicUrl": "https://12go.asia/en/travel/jakarta/banjar"
+  },
+  {
+   "_key": "pg5-aff259",
+   "_type": "affiliateLink",
+   "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Pangandaran%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+   "anchorText": "guesthouses and hotels in Pangandaran on Booking.com",
+   "experienceCategory": "accommodation",
+   "linkStatus": "live",
+   "notes": null,
+   "partner": "booking",
+   "placeholderId": "BOOKING_PANGANDARAN",
+   "publicUrl": "https://www.booking.com/searchresults.html?ss=Pangandaran%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1"
+  },
+  {
+   "_key": "pg5-aff260",
+   "_type": "affiliateLink",
+   "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Cijulang%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+   "anchorText": "places to stay around Batu Karas and Cijulang on Booking.com",
+   "experienceCategory": "accommodation",
+   "linkStatus": "live",
+   "notes": null,
+   "partner": "booking",
+   "placeholderId": "BOOKING_CIJULANG",
+   "publicUrl": "https://www.booking.com/searchresults.html?ss=Cijulang%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1"
+  }
+ ],
+ "articleCommercialTier": "standard",
+ "articleCreatedDate": "2026-11-25T04:18:46.000Z",
+ "author": {
+  "_ref": "author-editorial-team",
+  "_type": "reference"
+ },
+ "bestSeason": "May to October",
+ "body": [
+  {
+   "_key": "pg5-b2",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s1",
+     "_type": "span",
+     "marks": [],
+     "text": "Is Pangandaran worth visiting?"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b4",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s3",
+     "_type": "span",
+     "marks": [],
+     "text": "Yes, if you want Java's south coast without Bali's crowds. Pangandaran gives you a forested peninsula with a beach on each side, the river gorge of Green Canyon and the small surf bay of Batu Karas, all within an hour of each other. It is a domestic holiday town, so expect busy weekends and quiet weekdays."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b6",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s5",
+     "_type": "span",
+     "marks": [],
+     "text": "Most foreign visitors to Java see Jakarta, Yogyakarta and Bromo, then fly to Bali. Very few turn south-west, and that is the point of this trip. Pangandaran is where West Java goes on holiday: a town on a narrow neck of land, a nature reserve on the headland, and a coast that runs west to a river canyon and a surf village. The tension is that the coast is beautiful but the sea is not a swimming pool, the canyon depends on the rain, and getting here takes a train plus a road transfer. This plan builds around all three, keeps you to two bases and gives every day one main thing."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b8",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s7",
+     "_type": "span",
+     "marks": [],
+     "text": "Who this trip is for, and who it is not"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b10",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s9",
+     "_type": "span",
+     "marks": [],
+     "text": "This trip suits couples, friends and families who already have Yogyakarta or Bandung on their route and want four or five slow days by the sea, with one river day and one beginner surf day. It does not suit anyone who wants calm turquoise swimming water, nightlife or a quick hop from Bali."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b13",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s11",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Good fit:"
+    },
+    {
+     "_key": "pg5-s12",
+     "_type": "span",
+     "marks": [],
+     "text": " families with children who can swim and will follow a lifeguard's flag, couples who like small guesthouses, anyone learning to surf, travellers who enjoy trains."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b16",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s14",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Poor fit:"
+    },
+    {
+     "_key": "pg5-s15",
+     "_type": "span",
+     "marks": [],
+     "text": " first-timers with only a week in Indonesia, travellers who want resort beaches, anyone visiting at the height of the rainy season who is set on the Green Canyon boat."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b18",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s17",
+     "_type": "span",
+     "marks": [],
+     "text": "Trip at a glance"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b20",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s19",
+     "_type": "span",
+     "marks": [],
+     "text": "Five days, four nights, two bases: two nights in Pangandaran town and two in Batu Karas, with a train from Yogyakarta at each end. Day three is the only day with a fixed schedule, because Green Canyon keeps short hours and closes when the river is high. Everything else can slide by a day."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-t21",
+   "_type": "comparisonTable",
+   "caption": "Pangandaran in five days at a glance. Road times are working estimates.",
+   "columns": [
+    "Day",
+    "Base",
+    "Main thing",
+    "Travel"
+   ],
+   "rows": [
+    {
+     "_key": "pg5-r22",
+     "cells": [
+      "1",
+      "Pangandaran",
+      "Train from Yogyakarta, west beach sunset",
+      "Train to Banjar, about 2h by road"
+     ]
+    },
+    {
+     "_key": "pg5-r23",
+     "cells": [
+      "2",
+      "Pangandaran",
+      "Nature reserve on the headland, both beaches",
+      "On foot"
+     ]
+    },
+    {
+     "_key": "pg5-r24",
+     "cells": [
+      "3",
+      "Batu Karas",
+      "Green Canyon boat up the Cijulang river",
+      "Under 1h by road"
+     ]
+    },
+    {
+     "_key": "pg5-r25",
+     "cells": [
+      "4",
+      "Batu Karas",
+      "Surf lesson or the Citumang river",
+      "Local transfer by car or motorbike"
+     ]
+    },
+    {
+     "_key": "pg5-r26",
+     "cells": [
+      "5",
+      "Out",
+      "Road to Banjar, train to Yogyakarta",
+      "About 3h by road, then the train"
+     ]
+    }
+   ]
+  },
+  {
+   "_key": "pg5-b28",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s27",
+     "_type": "span",
+     "marks": [],
+     "text": "Why this route makes sense"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b30",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s29",
+     "_type": "span",
+     "marks": [],
+     "text": "The route runs one way along the coast, east to west, so you never retrace a road. Pangandaran town comes first because it has the most rooms, the nature reserve and the easiest arrival from Banjar station. Batu Karas comes second because it sits closest to Green Canyon and is the quieter place to finish."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b32",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s31",
+     "_type": "span",
+     "marks": [],
+     "text": "Doing it the other way round means a longer first day on the road, about an hour more from Banjar, and arriving in the dark in a village with few street lights. Doing it as day trips from Pangandaran alone works, but you then drive the same 33 km road twice and miss Batu Karas in the evening, which is when it is at its best."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b34",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s33",
+     "_type": "span",
+     "marks": [],
+     "text": "How do you get to Pangandaran from Yogyakarta or Jakarta?"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b36",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s35",
+     "_type": "span",
+     "marks": [],
+     "text": "By train to Banjar, then by road. Banjar is the nearest main station, about 65 km from Pangandaran, and the road leg takes about two hours. From Yogyakarta the train takes a morning; from Jakarta the direct Pangandaran train takes most of a day. A small-plane route via Cijulang exists but is expensive and light on luggage."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-t37",
+   "_type": "comparisonTable",
+   "caption": "Getting to Pangandaran. Times and fares as listed in November 2026; check before booking.",
+   "columns": [
+    "From",
+    "How",
+    "Time",
+    "Notes"
+   ],
+   "rows": [
+    {
+     "_key": "pg5-r38",
+     "cells": [
+      "Yogyakarta",
+      "Train to Banjar, then car or bus",
+      "About 3h by train plus about 2h by road",
+      "11 to 12 trains a day to Banjar listed on 12Go"
+     ]
+    },
+    {
+     "_key": "pg5-r39",
+     "cells": [
+      "Jakarta",
+      "Pangandaran train to Banjar, then car or bus",
+      "Most of a day on the train plus about 2h by road",
+      "Direct train from Gambir; new KAI timetable from 1 December 2026"
+     ]
+    },
+    {
+     "_key": "pg5-r40",
+     "cells": [
+      "Jakarta by air",
+      "Susi Air to Cijulang (Nusawiru), then about 1h by road",
+      "About 3h door to door",
+      "From about $115, light baggage allowance"
+     ]
+    }
+   ]
+  },
+  {
+   "_key": "pg5-b42",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s41",
+     "_type": "span",
+     "marks": [],
+     "text": "According to the GeckoRoutes route guide, two bus companies, Budiman and Sonny Prima, run from Banjar bus terminal to Pangandaran every hour or two between about 07:00 and 19:00, with no fixed timetable. The terminal is about 3 km from the station. With luggage or children, a private car booked through your guesthouse is the calmer option; agree the price in writing before you travel."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b47",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s43",
+     "_type": "span",
+     "marks": [],
+     "text": "From Jakarta, "
+    },
+    {
+     "_key": "pg5-s45",
+     "_type": "span",
+     "marks": [
+      "pg5-m44"
+     ],
+     "text": "Jakarta to Banjar trains on 12Go"
+    },
+    {
+     "_key": "pg5-s46",
+     "_type": "span",
+     "marks": [],
+     "text": " listed 7 departures a day when we checked, including the direct Pangandaran train from Gambir, which takes most of a day and arrives in the afternoon, from about $14 in economy. With the two-hour road leg on top, you may reach the coast after dark, so consider a night in Banjar."
+    }
+   ],
+   "markDefs": [
+    {
+     "_key": "pg5-m44",
+     "_type": "affiliateLinkRef",
+     "placeholderId": "TWELVEGO_JAKARTA_BANJAR"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b49",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s48",
+     "_type": "span",
+     "marks": [],
+     "text": "Day 1: Yogyakarta to Pangandaran by train and road"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b55",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s50",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Morning."
+    },
+    {
+     "_key": "pg5-s51",
+     "_type": "span",
+     "marks": [],
+     "text": " Take a morning train west from Yogyakarta. When we checked in November 2026, "
+    },
+    {
+     "_key": "pg5-s53",
+     "_type": "span",
+     "marks": [
+      "pg5-m52"
+     ],
+     "text": "Yogyakarta to Banjar trains on 12Go"
+    },
+    {
+     "_key": "pg5-s54",
+     "_type": "span",
+     "marks": [],
+     "text": " listed 11 to 12 departures a day for late November and early December 2026, taking about three hours, from about $12 in economy and $30 in executive. Pick one that leaves Yogyakarta in the morning so the road leg ends in daylight."
+    }
+   ],
+   "markDefs": [
+    {
+     "_key": "pg5-m52",
+     "_type": "affiliateLinkRef",
+     "placeholderId": "TWELVEGO_YOGYAKARTA_BANJAR"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b58",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s56",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Afternoon."
+    },
+    {
+     "_key": "pg5-s57",
+     "_type": "span",
+     "marks": [],
+     "text": " From Banjar, two hours by road to Pangandaran. Check in near the west beach, which has the sunset, rather than the east beach, which has the fishing boats and the morning light."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b61",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s59",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Evening."
+    },
+    {
+     "_key": "pg5-s60",
+     "_type": "span",
+     "marks": [],
+     "text": " Walk the west beach at sunset and eat grilled fish in town. Do not swim on arrival: read the flags first."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b67",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s62",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Base:"
+    },
+    {
+     "_key": "pg5-s63",
+     "_type": "span",
+     "marks": [],
+     "text": " Pangandaran town, two nights. Compare "
+    },
+    {
+     "_key": "pg5-s65",
+     "_type": "span",
+     "marks": [
+      "pg5-m64"
+     ],
+     "text": "guesthouses and hotels in Pangandaran on Booking.com"
+    },
+    {
+     "_key": "pg5-s66",
+     "_type": "span",
+     "marks": [],
+     "text": ", which showed 72 properties when we checked."
+    }
+   ],
+   "markDefs": [
+    {
+     "_key": "pg5-m64",
+     "_type": "affiliateLinkRef",
+     "placeholderId": "BOOKING_PANGANDARAN"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b70",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s68",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Booking logic:"
+    },
+    {
+     "_key": "pg5-s69",
+     "_type": "span",
+     "marks": [],
+     "text": " book the train seat as soon as your dates are fixed, especially for a weekend; the road transfer can be arranged a day ahead."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b73",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s71",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Travel note:"
+    },
+    {
+     "_key": "pg5-s72",
+     "_type": "span",
+     "marks": [],
+     "text": " the Banjar to Pangandaran road is the slowest part of the trip. Expect two hours, more on a Friday afternoon or a holiday weekend."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b75",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s74",
+     "_type": "span",
+     "marks": [],
+     "text": "Day 2: The Pangandaran nature reserve and the two beaches"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b78",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s76",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Morning."
+    },
+    {
+     "_key": "pg5-s77",
+     "_type": "span",
+     "marks": [],
+     "text": " Walk into the nature reserve on the headland (Taman Wisata Alam Pananjung) as early as you can, while it is still cool. If you plan to go into the caves, rent a torch at the entrance: myPangandaran lists torch hire at IDR 10,000."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b81",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s79",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Afternoon."
+    },
+    {
+     "_key": "pg5-s80",
+     "_type": "span",
+     "marks": [],
+     "text": " Rest through the heat. If you want to snorkel, ask the lifeguards where it is safe that day and only go in where they say so. Boats take visitors round to Pasir Putih, the white-sand cove inside the reserve. Wear the life jacket the boatman offers: over Christmas 2025, detikJabar reported that a young tourist drowned there after refusing one and jumping into the sea from an old shipwreck."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b84",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s82",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Evening."
+    },
+    {
+     "_key": "pg5-s83",
+     "_type": "span",
+     "marks": [],
+     "text": " Cross to the east beach for the boats coming in, then back to the west side for dinner."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b87",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s85",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Base:"
+    },
+    {
+     "_key": "pg5-s86",
+     "_type": "span",
+     "marks": [],
+     "text": " Pangandaran town."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b90",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s88",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Booking logic:"
+    },
+    {
+     "_key": "pg5-s89",
+     "_type": "span",
+     "marks": [],
+     "text": " nothing to prebook. Pay the reserve fee at the gate."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b93",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s91",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Travel note:"
+    },
+    {
+     "_key": "pg5-s92",
+     "_type": "span",
+     "marks": [],
+     "text": " foreign visitors pay a much higher reserve fee than Indonesians. The local guide site myPangandaran lists IDR 210,000 on weekdays and IDR 310,000 at weekends for foreign visitors, against IDR 16,000 and IDR 21,000 for domestic visitors. Treat these as working estimates and check at the gate."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b95",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s94",
+     "_type": "span",
+     "marks": [],
+     "text": "Day 3: Green Canyon by boat, then on to Batu Karas"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b98",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s96",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Morning."
+    },
+    {
+     "_key": "pg5-s97",
+     "_type": "span",
+     "marks": [],
+     "text": " Check out early and drive west to the Green Canyon jetty at Cijulang, under an hour away. Go as early as the jetty opens: IDN Times lists 07:30 to 16:00 from Saturday to Thursday, and only 13:00 to 16:00 on Fridays. The boat takes you about 3 km up the Cijulang river into a narrow gorge, a 30 to 45 minute ride according to Orami, and the boatman stops where you can swim or wade if the water allows it."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b101",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s99",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Afternoon."
+    },
+    {
+     "_key": "pg5-s100",
+     "_type": "span",
+     "marks": [],
+     "text": " Continue a few kilometres to Batu Karas and check in. Afternoon swim in the bay only where the lifeguards point."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b104",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s102",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Evening."
+    },
+    {
+     "_key": "pg5-s103",
+     "_type": "span",
+     "marks": [],
+     "text": " Batu Karas is a small village with a quiet evening. Watch the last surfers come in and eat at a warung on the sand."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b110",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s105",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Base:"
+    },
+    {
+     "_key": "pg5-s106",
+     "_type": "span",
+     "marks": [],
+     "text": " Batu Karas, two nights. Compare "
+    },
+    {
+     "_key": "pg5-s108",
+     "_type": "span",
+     "marks": [
+      "pg5-m107"
+     ],
+     "text": "places to stay around Batu Karas and Cijulang on Booking.com"
+    },
+    {
+     "_key": "pg5-s109",
+     "_type": "span",
+     "marks": [],
+     "text": "."
+    }
+   ],
+   "markDefs": [
+    {
+     "_key": "pg5-m107",
+     "_type": "affiliateLinkRef",
+     "placeholderId": "BOOKING_CIJULANG"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b113",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s111",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Booking logic:"
+    },
+    {
+     "_key": "pg5-s112",
+     "_type": "span",
+     "marks": [],
+     "text": " the Green Canyon boat is bought at the jetty, not online. Pay for the whole boat (up to six people) and you set the pace."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b116",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s114",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Travel note:"
+    },
+    {
+     "_key": "pg5-s115",
+     "_type": "span",
+     "marks": [],
+     "text": " this is the one day that cannot move freely. If day 3 falls on a Friday, shift the plan by a day so Green Canyon lands on a Thursday or Saturday. If it has rained hard upstream, the jetty may be shut; Republika reported that boats only run while the river is below about 100 cm, and body rafting below about 60 cm."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b118",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s117",
+     "_type": "span",
+     "marks": [],
+     "text": "Is Green Canyon open in the rainy season?"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b120",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s119",
+     "_type": "span",
+     "marks": [],
+     "text": "Sometimes. Green Canyon closes whenever the Cijulang river rises after heavy rain, which can happen in any month and is most likely in the wet season, typically November to March. Keep a spare morning in your plan, ask your guesthouse for the river level the evening before, and never body raft on a day the operators call off."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b122",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s121",
+     "_type": "span",
+     "marks": [],
+     "text": "Republika reported about four closures in September 2022 alone, each because the river was above the safe level. The practical rule is simple: put Green Canyon on day three, keep day four flexible, and if the river is high on day three, swap the days and go on day four instead."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b124",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s123",
+     "_type": "span",
+     "marks": [],
+     "text": "Day 4: Learn to surf at Batu Karas, or float the Citumang river"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b127",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s125",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Morning."
+    },
+    {
+     "_key": "pg5-s126",
+     "_type": "span",
+     "marks": [],
+     "text": " Batu Karas is known for waves suited to learning, according to Orami, and surf boards are rented on the beach. Take a lesson with a local instructor early, before the wind picks up. Prices are set on the beach and vary; agree what is included before you paddle out."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b130",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s128",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Afternoon."
+    },
+    {
+     "_key": "pg5-s129",
+     "_type": "span",
+     "marks": [],
+     "text": " Two options. Families and non-surfers can float the Citumang river inland; myPangandaran lists entry at IDR 19,000 on weekdays and IDR 24,000 at weekends, with body rafting packages from IDR 69,000. Or, if Green Canyon was closed yesterday, go now."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b133",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s131",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Evening."
+    },
+    {
+     "_key": "pg5-s132",
+     "_type": "span",
+     "marks": [],
+     "text": " Sunset on the beach, then your last dinner on the coast."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b136",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s134",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Base:"
+    },
+    {
+     "_key": "pg5-s135",
+     "_type": "span",
+     "marks": [],
+     "text": " Batu Karas."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b139",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s137",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Booking logic:"
+    },
+    {
+     "_key": "pg5-s138",
+     "_type": "span",
+     "marks": [],
+     "text": " surf lessons and Citumang can be arranged the evening before through your guesthouse."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b142",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s140",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Travel note:"
+    },
+    {
+     "_key": "pg5-s141",
+     "_type": "span",
+     "marks": [],
+     "text": " bring reef shoes for the river and a rash vest for the surf; both are sold or rented locally but sizes for children run out."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b144",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s143",
+     "_type": "span",
+     "marks": [],
+     "text": "Day 5: Back to Banjar and the train to Yogyakarta"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b147",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s145",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Morning."
+    },
+    {
+     "_key": "pg5-s146",
+     "_type": "span",
+     "marks": [],
+     "text": " Leave Batu Karas after breakfast. Banjar is roughly three hours away by car: about an hour back to Pangandaran, then about two hours to the station."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b153",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s148",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Afternoon."
+    },
+    {
+     "_key": "pg5-s149",
+     "_type": "span",
+     "marks": [],
+     "text": " Take an afternoon train east. When we checked, "
+    },
+    {
+     "_key": "pg5-s151",
+     "_type": "span",
+     "marks": [
+      "pg5-m150"
+     ],
+     "text": "Banjar to Yogyakarta trains on 12Go"
+    },
+    {
+     "_key": "pg5-s152",
+     "_type": "span",
+     "marks": [],
+     "text": " listed 12 departures a day, taking about three to four hours, from about $11 in economy. An afternoon train gets you to Yogyakarta in the evening."
+    }
+   ],
+   "markDefs": [
+    {
+     "_key": "pg5-m150",
+     "_type": "affiliateLinkRef",
+     "placeholderId": "TWELVEGO_BANJAR_YOGYAKARTA"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b156",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s154",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Evening."
+    },
+    {
+     "_key": "pg5-s155",
+     "_type": "span",
+     "marks": [],
+     "text": " Back in Yogyakarta for dinner, or carry on to your next stop."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b159",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s157",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Base:"
+    },
+    {
+     "_key": "pg5-s158",
+     "_type": "span",
+     "marks": [],
+     "text": " Yogyakarta, or onward."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b162",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s160",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Booking logic:"
+    },
+    {
+     "_key": "pg5-s161",
+     "_type": "span",
+     "marks": [],
+     "text": " book this train when you book the outbound one. Leave at least an hour of slack on the road."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b165",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s163",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Travel note:"
+    },
+    {
+     "_key": "pg5-s164",
+     "_type": "span",
+     "marks": [],
+     "text": " if you are flying out of Yogyakarta the same evening, take the earliest train you can reach rather than the last one."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b167",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s166",
+     "_type": "span",
+     "marks": [],
+     "text": "How many days do you need in Pangandaran?"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b169",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s168",
+     "_type": "span",
+     "marks": [],
+     "text": "Four or five days is the right length. Three days covers the town, the nature reserve and Green Canyon, but leaves no margin if the river is closed. Five days adds Batu Karas, a surf lesson and a spare morning for the canyon. Longer works only if you want a beach week with books and nothing else."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-t170",
+   "_type": "comparisonTable",
+   "caption": "How long to stay on the Pangandaran coast. A working judgement, not a rule.",
+   "columns": [
+    "Days",
+    "What fits",
+    "What you give up",
+    "Who it suits"
+   ],
+   "rows": [
+    {
+     "_key": "pg5-r171",
+     "cells": [
+      "3 days",
+      "Town, nature reserve, Green Canyon as a day trip",
+      "Batu Karas, any spare day for the river",
+      "A short break from Yogyakarta"
+     ]
+    },
+    {
+     "_key": "pg5-r172",
+     "cells": [
+      "4 days",
+      "Town, reserve, Green Canyon, one night in Batu Karas",
+      "The surf lesson or the spare morning",
+      "Couples with a fixed train"
+     ]
+    },
+    {
+     "_key": "pg5-r173",
+     "cells": [
+      "5 days",
+      "Everything in this plan",
+      "Nothing important",
+      "Most visitors, and families"
+     ]
+    },
+    {
+     "_key": "pg5-r174",
+     "cells": [
+      "6 to 7 days",
+      "This plan plus slow beach days in Batu Karas",
+      "Time elsewhere in Java",
+      "Surfers and slow travellers"
+     ]
+    }
+   ]
+  },
+  {
+   "_key": "pg5-b176",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s175",
+     "_type": "span",
+     "marks": [],
+     "text": "What to book early, and what to keep flexible"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b178",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s177",
+     "_type": "span",
+     "marks": [],
+     "text": "Book the two train legs as soon as your dates are fixed, and your first two nights in Pangandaran, especially for a weekend or an Indonesian school holiday. Keep the Green Canyon boat, the surf lesson, Citumang and the car transfers flexible: they are all bought locally, a day ahead or on the day."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b181",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s179",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Book early:"
+    },
+    {
+     "_key": "pg5-s180",
+     "_type": "span",
+     "marks": [],
+     "text": " both trains, rooms for any Friday or Saturday night, rooms over Christmas, New Year and Eid, when the town fills up."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b187",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s182",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Keep flexible:"
+    },
+    {
+     "_key": "pg5-s183",
+     "_type": "span",
+     "marks": [],
+     "text": " the Green Canyon boat (bought at the jetty), surf lessons and board rental, Citumang, the car between Pangandaran and Batu Karas, and an "
+    },
+    {
+     "_key": "pg5-s185",
+     "_type": "span",
+     "marks": [
+      "pg5-m184"
+     ],
+     "text": "Indonesia eSIM with Airalo"
+    },
+    {
+     "_key": "pg5-s186",
+     "_type": "span",
+     "marks": [],
+     "text": " that you can install before you leave home."
+    }
+   ],
+   "markDefs": [
+    {
+     "_key": "pg5-m184",
+     "_type": "affiliateLinkRef",
+     "placeholderId": "AIRALO_INDONESIA"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b189",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s188",
+     "_type": "span",
+     "marks": [],
+     "text": "What mistakes do travellers make in Pangandaran?"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b191",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s190",
+     "_type": "span",
+     "marks": [],
+     "text": "The most common mistake is swimming where the flags or the lifeguards say not to. The second is planning Green Canyon for a Friday morning or a wet-season afternoon. The third is treating Pangandaran as a day trip: the road from the station alone takes two hours each way."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b194",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s192",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Swimming at the wrong spot."
+    },
+    {
+     "_key": "pg5-s193",
+     "_type": "span",
+     "marks": [],
+     "text": " The south coast of Java has strong waves and rip currents. Swim only between the flags and only when the lifeguards (Balawista) are on duty, and keep children within arm's reach even in shallow water."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b197",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s195",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Friday mornings at Green Canyon."
+    },
+    {
+     "_key": "pg5-s196",
+     "_type": "span",
+     "marks": [],
+     "text": " The jetty opens only in the afternoon on Fridays, according to IDN Times."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b200",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s198",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Weekends and holidays."
+    },
+    {
+     "_key": "pg5-s199",
+     "_type": "span",
+     "marks": [],
+     "text": " Pangandaran is a domestic holiday town. On weekdays it is quiet; on long weekends and school holidays it is packed and room prices can rise."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b203",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s201",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Paying the foreign reserve fee twice."
+    },
+    {
+     "_key": "pg5-s202",
+     "_type": "span",
+     "marks": [],
+     "text": " You only need one visit to the nature reserve. Do it properly on one morning rather than dipping in and out."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b205",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s204",
+     "_type": "span",
+     "marks": [],
+     "text": "What to cut, adapt or upgrade"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b207",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s206",
+     "_type": "span",
+     "marks": [],
+     "text": "To cut a day, drop Batu Karas and do Green Canyon as a day trip from Pangandaran. To adapt for families, swap surfing for Citumang. To upgrade, stay in a beachfront villa in Batu Karas and add a third night there, or fly in on the small plane to Cijulang if your luggage is light."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-t208",
+   "_type": "comparisonTable",
+   "caption": "Ways to change this plan.",
+   "columns": [
+    "Change",
+    "How",
+    "Trade-off"
+   ],
+   "rows": [
+    {
+     "_key": "pg5-r209",
+     "cells": [
+      "Cut to 4 days",
+      "Skip the second Batu Karas night",
+      "No spare morning for Green Canyon"
+     ]
+    },
+    {
+     "_key": "pg5-r210",
+     "cells": [
+      "Families",
+      "Citumang instead of surfing, rooms near the lifeguard posts",
+      "Less time in the sea"
+     ]
+    },
+    {
+     "_key": "pg5-r211",
+     "cells": [
+      "Surfers",
+      "Three nights in Batu Karas",
+      "Less of Pangandaran town"
+     ]
+    },
+    {
+     "_key": "pg5-r212",
+     "cells": [
+      "Faster arrival",
+      "Fly to Cijulang from Jakarta",
+      "Costs more, strict luggage limit"
+     ]
+    }
+   ]
+  },
+  {
+   "_key": "pg5-b214",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s213",
+     "_type": "span",
+     "marks": [],
+     "text": "Before you build this trip"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b216",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s215",
+     "_type": "span",
+     "marks": [],
+     "text": "Plan this coast for the drier months, roughly May to October, and check two things in the week before you go: the KAI train timetable, which changes on 1 December 2026 with the new national timetable (GAPEKA 2026), and the weather on the Cijulang river. Carry cash for jetties, boats and warungs."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b219",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s217",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Money:"
+    },
+    {
+     "_key": "pg5-s218",
+     "_type": "span",
+     "marks": [],
+     "text": " carry small notes for entry fees, boats and parking."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b222",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s220",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Health and safety:"
+    },
+    {
+     "_key": "pg5-s221",
+     "_type": "span",
+     "marks": [],
+     "text": " reef shoes, sun protection and a light rain jacket. Respect every red flag on the beach."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b225",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s223",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Getting around:"
+    },
+    {
+     "_key": "pg5-s224",
+     "_type": "span",
+     "marks": [],
+     "text": " cars with drivers and motorbike taxis (ojek) are easiest to arrange through your guesthouse. Orami puts motorbike hire in Pangandaran at about IDR 50,000 a day."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b227",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s226",
+     "_type": "span",
+     "marks": [],
+     "text": "Final verdict: is Pangandaran worth five days?"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b229",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s228",
+     "_type": "span",
+     "marks": [],
+     "text": "Yes, for the right traveller. Pangandaran offers real Javanese holiday life, a canyon you reach by boat and a beginner surf beach. Come with a train ticket, a flexible day for the river and respect for the sea, and it is one of the most rewarding detours you can make from Yogyakarta."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b231",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s230",
+     "_type": "span",
+     "marks": [],
+     "text": "If you only have a week in Indonesia, skip it. If you are already in Yogyakarta or Bandung and want the sea, this is the most relaxed way to find it in Java."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "pg5-b233",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s232",
+     "_type": "span",
+     "marks": [],
+     "text": "Related itineraries"
+    }
+   ],
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pg5-b247",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "pg5-s234",
+     "_type": "span",
+     "marks": [],
+     "text": "If you want more of Java first, the "
+    },
+    {
+     "_key": "pg5-s236",
+     "_type": "span",
+     "marks": [
+      "pg5-m235"
+     ],
+     "text": "4-day Yogyakarta itinerary"
+    },
+    {
+     "_key": "pg5-s237",
+     "_type": "span",
+     "marks": [],
+     "text": " covers Borobudur, Prambanan and Merapi, and the "
+    },
+    {
+     "_key": "pg5-s239",
+     "_type": "span",
+     "marks": [
+      "pg5-m238"
+     ],
+     "text": "5-day Yogyakarta and Gunungkidul caves trip"
+    },
+    {
+     "_key": "pg5-s240",
+     "_type": "span",
+     "marks": [],
+     "text": " adds the south-coast beaches near Yogyakarta. For a full overland route, see the "
+    },
+    {
+     "_key": "pg5-s242",
+     "_type": "span",
+     "marks": [
+      "pg5-m241"
+     ],
+     "text": "10-day Java itinerary from Jakarta to Bromo"
+    },
+    {
+     "_key": "pg5-s243",
+     "_type": "span",
+     "marks": [],
+     "text": ", and for calm island water instead of surf, "
+    },
+    {
+     "_key": "pg5-s245",
+     "_type": "span",
+     "marks": [
+      "pg5-m244"
+     ],
+     "text": "6 days in Karimunjawa"
+    },
+    {
+     "_key": "pg5-s246",
+     "_type": "span",
+     "marks": [],
+     "text": "."
+    }
+   ],
+   "markDefs": [
+    {
+     "_key": "pg5-m235",
+     "_type": "externalLink",
+     "blank": false,
+     "href": "/trips/4-days-yogyakarta-borobudur-prambanan-merapi"
+    },
+    {
+     "_key": "pg5-m238",
+     "_type": "externalLink",
+     "blank": false,
+     "href": "/trips/5-days-yogyakarta-gunungkidul-jomblang-cave-timang"
+    },
+    {
+     "_key": "pg5-m241",
+     "_type": "externalLink",
+     "blank": false,
+     "href": "/trips/10-days-java-jakarta-bandung-yogyakarta-bromo"
+    },
+    {
+     "_key": "pg5-m244",
+     "_type": "externalLink",
+     "blank": false,
+     "href": "/trips/6-days-karimunjawa-java-islands"
+    }
+   ],
+   "style": "normal"
+  }
+ ],
+ "contentStatus": "live",
+ "destinationPrimary": "java",
+ "experienceTags": [
+  "beaches",
+  "beach_sunset",
+  "river_tubing",
+  "surfing",
+  "train_travel",
+  "slow_travel",
+  "family_friendly"
+ ],
+ "faq": [
+  {
+   "_key": "pg5-f248",
+   "answer": "Yes, if you want a relaxed stretch of Java's south coast with a nature reserve, the Green Canyon river gorge and a beginner surf beach. It is mainly a domestic holiday town, so it feels local and stays affordable, but it is not a calm swimming beach and it takes a train plus a road transfer to reach.",
+   "question": "Is Pangandaran worth visiting for foreign tourists?"
+  },
+  {
+   "_key": "pg5-f249",
+   "answer": "Take a train from Yogyakarta to Banjar, which 12Go listed at 11 to 12 departures a day in late November 2026, then a car or bus for the last 65 km, about two hours. A private car booked through your guesthouse is the easiest option with luggage or children.",
+   "question": "How do I get from Yogyakarta to Pangandaran?"
+  },
+  {
+   "_key": "pg5-f250",
+   "answer": "As a working estimate, IDN Times lists a Rp10,000 entry ticket per person and Rp175,000 per boat, and myPangandaran gives a maximum of six people per boat. Body rafting packages are priced separately. Fees can change, so confirm at the jetty in Cijulang.",
+   "question": "What does the Green Canyon boat cost?"
+  },
+  {
+   "_key": "pg5-f251",
+   "answer": "Only in the afternoon. IDN Times lists 07:30 to 16:00 from Saturday to Thursday and 13:00 to 16:00 on Fridays. It also closes whenever the river is too high after heavy rain, so keep a spare morning in your plan.",
+   "question": "Is Green Canyon open on Fridays?"
+  },
+  {
+   "_key": "pg5-f252",
+   "answer": "Only where the lifeguards and flags allow it. Java's south coast has strong waves and rip currents, and detikJabar reported two drownings over Christmas 2025: a tourist who jumped from a shipwreck at Pasir Putih without a life jacket, and a teenager swept away by the current on another part of the beach. Swim between the flags, when lifeguards are on duty, and keep children close.",
+   "question": "Is it safe to swim at Pangandaran?"
+  },
+  {
+   "_key": "pg5-f253",
+   "answer": "The local guide site myPangandaran lists IDR 210,000 on weekdays and IDR 310,000 at weekends for foreign visitors, against IDR 16,000 and IDR 21,000 for Indonesians. Treat these as working estimates and check at the gate.",
+   "question": "How much is the Pangandaran nature reserve entrance fee for foreigners?"
+  },
+  {
+   "_key": "pg5-f254",
+   "answer": "The drier months, roughly May to October, are the safest bet for the Green Canyon boat and the surf. Avoid Indonesian long weekends and school holidays if you want quiet beaches, and expect more river closures in the wet months.",
+   "question": "When is the best time to visit Pangandaran?"
+  }
+ ],
+ "focusKeyword": "Pangandaran itinerary",
+ "heroImage": {
+  "_type": "image",
+  "alt": "Green water between dark rock walls in the narrow gorge of Green Canyon (Cukang Taneuh) on the Cijulang river, Pangandaran, West Java",
+  "asset": {
+   "_ref": "image-fe2c45ef8c24027d7cc8b0ba4ae51fa582094923-3840x2560-jpg",
+   "_type": "reference"
+  },
+  "credit": "Photo: Ocyid X, CC BY-SA 4.0, via Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Cukang_Taneuh_(Green_Canyon_Indonesia)_Deeper_Part.jpg"
+ },
+ "intro": "Pangandaran is where West Java goes on holiday, and almost no foreign itinerary goes there. This five-day plan takes the train from Yogyakarta, splits the coast between Pangandaran town and Batu Karas, times the Green Canyon boat around its short hours and the rain, and is honest about where the sea is safe.",
+ "logisticsComplexity": "moderate",
+ "metaDescription": "A 5-day Pangandaran itinerary from Yogyakarta: the train to Banjar, the nature reserve, the Green Canyon boat and Batu Karas surf, with 2026 prices.",
+ "metaTitle": "Pangandaran Itinerary: 5 Days, Green Canyon and Batu Karas",
+ "primaryAffiliatePartner": "12go",
+ "route": "Yogyakarta by train to Banjar, Pangandaran town (2 nights) with the nature reserve, Green Canyon at Cijulang, Batu Karas (2 nights) with a surf lesson or the Citumang river, then back to Banjar and Yogyakarta",
+ "routeSummary": "Yogyakarta → Banjar → Pangandaran → Green Canyon → Batu Karas → Yogyakarta",
+ "secondaryAffiliatePartners": [
+  "booking",
+  "airalo"
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "5-days-pangandaran-green-canyon-batu-karas"
+ },
+ "title": "5 Days in Pangandaran: Green Canyon, Batu Karas and Java's South Coast",
+ "travelStylePrimary": "beach_islands",
+ "travelStyleSecondary": [
+  "wildlife_nature"
+ ],
+ "travellerTypes": [
+  "families",
+  "couples",
+  "friends"
+ ],
+ "tripLengthBucket": "short_escape",
+ "tripLengthDays": 5,
+ "vibe": "relaxed"
+}
