@@ -1696,7 +1696,7 @@ export const DESTINATION_CONTENT: DestinationContent[] = [
       {
         heading: "Homestay or dive resort: which should you book?",
         body: [
-          "Papuan homestays cost roughly 27 to 30 US dollars per person per night with three meals included, and put you on the beach the reef sits off. Dive resorts cost several times that and buy you hot water, reliable boats and a dive operation on site. The reef itself is the same from either one.",
+          "Papuan homestays cost roughly 22 to 40 US dollars per person per night with three meals included and two sharing, and put you on the beach the reef sits off. Dive resorts cost several times that and buy you hot water, reliable boats and a dive operation on site. The reef itself is the same from either one.",
           "The honest way to choose is by how much diving you plan to do. If you want two or three tanks a day, every day, a resort removes a daily negotiation and a lot of chartering. If you mostly want to snorkel, swim and sit still, a homestay puts you closer to the water for a fraction of the price, and the money you save covers the flights.",
         ],
         table: {
@@ -1704,7 +1704,7 @@ export const DESTINATION_CONTENT: DestinationContent[] = [
           rows: [
             [
               "Cost per person, per night",
-              "Roughly $27 to $30, three meals included",
+              "Roughly $22 to $40, three meals included, two sharing",
               "Several times that, usually sold as a package",
             ],
             [
