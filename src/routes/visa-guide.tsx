@@ -16,6 +16,12 @@ const getAiraloLink = createServerFn({ method: "GET" }).handler(() => {
   return process.env.AIRALO_AFFILIATE_LINK || "https://www.airalo.com/";
 });
 
+// Airport pickup link for the "Before you land" block, same env var and
+// Travelpayouts short link as the trip builder.
+const getPickupLink = createServerFn({ method: "GET" }).handler(() => {
+  return process.env.WELCOMEPICKUPS_AFFILIATE_LINK || "https://tpx.lu/qmQIGGxE";
+});
+
 // Retargeted 2026-08-14 from the generic "visa" intent to "visa on arrival",
 // then retuned 2026-09-21 from "fees" to the price itself. The 2026-08-14 move
 // worked on rank and failed on clicks: over 2026-08-22 to 2026-09-18 the page
@@ -109,13 +115,13 @@ const FAQS: Array<{ question: string; answer: string }> = [
   },
 ];
 
-type LoaderData = { airaloLink: string };
+type LoaderData = { airaloLink: string; pickupLink: string };
 
 export const Route = createFileRoute("/visa-guide")({
   loader: async (): Promise<LoaderData> => {
-    const airaloLink = await getAiraloLink();
+    const [airaloLink, pickupLink] = await Promise.all([getAiraloLink(), getPickupLink()]);
     await setCdnCache();
-    return { airaloLink };
+    return { airaloLink, pickupLink };
   },
   head: () => ({
     meta: [
@@ -227,7 +233,7 @@ function OfficialLink({ domain }: { domain: string }) {
 /* -------------------------------------------------------------------------- */
 
 function VisaGuidePage() {
-  const { airaloLink } = Route.useLoaderData() as LoaderData;
+  const { airaloLink, pickupLink } = Route.useLoaderData() as LoaderData;
 
   const faqLD = {
     "@context": "https://schema.org",
@@ -712,6 +718,51 @@ function VisaGuidePage() {
             arrival card via the All Indonesia platform (
             <OfficialLink domain="allindonesia.imigrasi.go.id" />) before landing. It replaces the
             old paper card.
+          </Callout>
+        </div>
+
+        <div className="mt-6">
+          <Callout title="Before you land">
+            <ul className="list-disc pl-5 space-y-2">
+              <li>
+                <a
+                  href={airaloLink}
+                  target="_blank"
+                  rel="sponsored nofollow noopener noreferrer"
+                  data-affiliate-partner="airalo"
+                  data-affiliate-context="visa_before_you_land"
+                  className="underline underline-offset-2"
+                  style={{ color: "var(--teal-link)" }}
+                >
+                  Set up an Airalo eSIM for Indonesia
+                </a>{" "}
+                before you fly, if your phone supports eSIM.
+              </li>
+              <li>
+                <a
+                  href={pickupLink}
+                  target="_blank"
+                  rel="sponsored nofollow noopener noreferrer"
+                  data-affiliate-partner="welcomepickups"
+                  data-affiliate-context="visa_before_you_land"
+                  className="underline underline-offset-2"
+                  style={{ color: "var(--teal-link)" }}
+                >
+                  Book a Bali airport pickup with Welcome Pickups
+                </a>{" "}
+                if you want a driver waiting at arrivals with the fare paid in advance.
+              </li>
+              <li>
+                <Link
+                  to="/indonesia-travel-costs"
+                  className="underline underline-offset-2"
+                  style={{ color: "var(--teal-link)" }}
+                >
+                  Check what a trip to Indonesia costs
+                </Link>{" "}
+                so you know how much to budget once you are there.
+              </li>
+            </ul>
           </Callout>
         </div>
 
