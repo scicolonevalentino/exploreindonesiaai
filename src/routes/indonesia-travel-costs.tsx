@@ -561,6 +561,7 @@ function TravelCostsPage() {
               href={buildBookingLink("Indonesia", { context: "travel-costs" })}
               target="_blank"
               rel="sponsored noopener noreferrer"
+              data-affiliate-context="costs_page_accommodation"
               className="underline underline-offset-2"
               style={teal}
             >
@@ -704,6 +705,20 @@ function TravelCostsPage() {
             <li>Scuba diving day trip: $60 to $100.</li>
           </ul>
           <p>Bali activity prices rose about 15% after 2024 because of visitor volumes.</p>
+          <p>
+            To price a specific day out,{" "}
+            <a
+              href="https://www.viator.com/Indonesia/d15-ttd?pid=P00303362&mcid=42383&medium=link&campaign=costs-page"
+              target="_blank"
+              rel="sponsored nofollow noopener noreferrer"
+              data-affiliate-context="costs_page_activities"
+              className="underline underline-offset-2"
+              style={teal}
+            >
+              compare Indonesia tours on Viator
+            </a>
+            .
+          </p>
         </Prose>
 
         {/* 8. Regional comparison */}
