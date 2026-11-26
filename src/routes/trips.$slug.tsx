@@ -804,6 +804,8 @@ function ArticleInner() {
             </p>
           )}
 
+          <CustomizeTripLink article={a} slug={slug} variant="top" />
+
           <div className="flex flex-wrap gap-2 mb-10">
             {labelFor(TRAVEL_STYLES, a.travelStylePrimary) && (
               <Tag>{labelFor(TRAVEL_STYLES, a.travelStylePrimary)}</Tag>
@@ -910,6 +912,8 @@ function ArticleInner() {
               </li>
             </ul>
           </section>
+
+          <CustomizeTripLink article={a} slug={slug} variant="end" />
 
           <FaqSection items={a.faq ?? []} />
 
@@ -1323,6 +1327,100 @@ function RelatedItineraries({ items }: { items: ArticleListItem[] }) {
           );
         })}
       </ul>
+    </section>
+  );
+}
+
+// Article -> builder bridge. Articles had no in-body path to the trip builder,
+// so readers who liked an itinerary never found out they could adapt it. Both
+// variants open /p1 with a prompt built from the article, which /p1 assembles
+// on arrival. The prompt has to name days and places: a prompt carrying only the
+// title and "adapted to my dates" is refused by the builder's guardrail.
+// Staged rollout: these articles keep their current layout up to and including
+// the date listed, and get the links from the following day. Safe to delete once
+// every date has passed.
+const CUSTOMIZE_LINKS_AFTER: Record<string, string> = {
+  "15-days-sumatra": "2026-11-27",
+  "6-days-belitung-granite-beaches-island-hopping": "2026-12-04",
+  "4-days-bandung-kawah-putih-tangkuban-perahu": "2026-12-13",
+  "5-days-yogyakarta-gunungkidul-jomblang-cave-timang": "2026-12-14",
+  "7-days-bali-first-timers": "2026-12-14",
+  "14-days-bali-ubud-sidemen-amed-munduk-uluwatu": "2026-12-16",
+  "10-days-raja-ampat-honeymoon": "2026-12-17",
+  "11-days-raja-ampat-liveaboard-or-land-based": "2026-12-21",
+  "5-days-pangandaran-green-canyon-batu-karas": "2026-12-23",
+};
+
+// Longer trips come back from the builder cut off before the last day, so they
+// get no links until the builder can finish them.
+const CUSTOMIZE_MAX_DAYS = 15;
+
+function customizeHref(article: Article) {
+  const length = article.tripLengthDays ? `${article.tripLengthDays} day ` : "";
+  const route = article.route ? ` with this route: ${article.route}` : "";
+  const prompt = `Plan a ${length}trip in Indonesia${route}. Base it on the itinerary "${article.title ?? ""}".`;
+  return `/p1?prompt=${encodeURIComponent(prompt)}`;
+}
+
+function CustomizeTripLink({
+  article,
+  slug,
+  variant,
+}: {
+  article: Article;
+  slug: string;
+  variant: "top" | "end";
+}) {
+  if ((article.tripLengthDays ?? 0) > CUSTOMIZE_MAX_DAYS) return null;
+  const after = CUSTOMIZE_LINKS_AFTER[slug];
+  if (after && new Date().toISOString().slice(0, 10) <= after) return null;
+  const href = customizeHref(article);
+  const onClick = () =>
+    trackEvent("customize_trip_click", { item_slug: slug, context: `article_${variant}` });
+
+  if (variant === "top") {
+    return (
+      <p className="text-sm mb-6" style={{ color: "var(--navy-mid)" }}>
+        Different dates, budget or pace?{" "}
+        <a
+          href={href}
+          rel="nofollow"
+          onClick={onClick}
+          className="font-medium underline underline-offset-2"
+          style={{ color: "var(--teal-link)" }}
+        >
+          Adapt this itinerary to your trip in a minute →
+        </a>
+      </p>
+    );
+  }
+
+  return (
+    <section
+      className="mt-16 rounded-2xl p-6 sm:p-8 border text-center"
+      style={{ backgroundColor: "var(--cream)", borderColor: "var(--border-cream)" }}
+      aria-labelledby="customize-trip-heading"
+    >
+      <h2
+        id="customize-trip-heading"
+        className="font-serif text-2xl font-semibold mb-3"
+        style={{ color: "var(--navy-deep)" }}
+      >
+        Like this itinerary? Make it yours
+      </h2>
+      <p className="mb-6" style={{ color: "var(--navy-mid)" }}>
+        Open this route in our trip planner as a day-by-day plan with places to stay and things to
+        book, then tap Edit to add your dates, budget and who is travelling.
+      </p>
+      <a
+        href={href}
+        rel="nofollow"
+        onClick={onClick}
+        className="inline-flex items-center justify-center rounded-full px-6 py-3 font-medium text-white"
+        style={{ backgroundColor: "var(--navy-deep)" }}
+      >
+        Customise this trip
+      </a>
     </section>
   );
 }
