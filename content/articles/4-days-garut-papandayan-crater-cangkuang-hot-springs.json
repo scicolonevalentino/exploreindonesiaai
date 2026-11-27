@@ -1,0 +1,1835 @@
+{
+  "_createdAt": "2026-11-27T04:15:59Z",
+  "_id": "itinerary-4-days-garut-papandayan-crater-cangkuang-hot-springs",
+  "_rev": "OEgy1yZreeNi7TvZnRVkj3",
+  "_type": "article",
+  "_updatedAt": "2026-11-27T04:24:44Z",
+  "affiliateLinks": [
+    {
+      "_key": "gar-aff0",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://airalo.tpx.lu/ywUnFTCe",
+      "anchorText": "Indonesia eSIM with Airalo",
+      "experienceCategory": "esim_connectivity",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "airalo",
+      "placeholderId": "AIRALO_INDONESIA",
+      "publicUrl": "https://www.airalo.com/indonesia-esim"
+    },
+    {
+      "_key": "gar-aff1",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/jakarta/garut?z=16022946",
+      "anchorText": "Jakarta to Garut trains and shuttles on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_JAKARTA_GARUT",
+      "publicUrl": "https://12go.asia/en/travel/jakarta/garut"
+    },
+    {
+      "_key": "gar-aff2",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/garut/jakarta?z=16022946",
+      "anchorText": "Garut to Jakarta trains and shuttles on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_GARUT_JAKARTA",
+      "publicUrl": "https://12go.asia/en/travel/garut/jakarta"
+    },
+    {
+      "_key": "gar-aff3",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/bandung/garut?z=16022946",
+      "anchorText": "Bandung to Garut trains and buses on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_BANDUNG_GARUT",
+      "publicUrl": "https://12go.asia/en/travel/bandung/garut"
+    },
+    {
+      "_key": "gar-aff4",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Garut%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "anchorText": "Garut stays on Booking.com",
+      "experienceCategory": "hotel",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "booking",
+      "placeholderId": "BOOKING_GARUT",
+      "publicUrl": "https://www.booking.com/searchresults.html?ss=Garut%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1"
+    },
+    {
+      "_key": "gar-aff5",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.viator.com/tours/Bandung/Local-Guide-Papandayan-Volcano-English-Speaking-Fluent/d24417-202467P4?pid=P00303362&mcid=42383&medium=link&campaign=garut-papandayan",
+      "anchorText": "private Papandayan sunrise trek from Garut on Viator",
+      "experienceCategory": "tour",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "viator",
+      "placeholderId": "VIATOR_PAPANDAYAN_SUNRISE",
+      "publicUrl": "https://www.viator.com/tours/Bandung/Local-Guide-Papandayan-Volcano-English-Speaking-Fluent/d24417-202467P4"
+    }
+  ],
+  "articleCommercialTier": "standard",
+  "articleCreatedDate": "2026-11-27T04:15:56.000Z",
+  "author": {
+    "_ref": "author-editorial-team",
+    "_type": "reference"
+  },
+  "bestSeason": "May to September",
+  "body": [
+    {
+      "_key": "gar-b1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s2",
+          "_type": "span",
+          "marks": [],
+          "text": "Is Garut worth visiting?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s4",
+          "_type": "span",
+          "marks": [],
+          "text": "Yes, if you want a volcano you can walk into without a midnight jeep convoy. Garut gives you the Papandayan crater, a lake temple reached by bamboo raft and hot springs at the end of every day, all within an hour or so of town. It is a domestic weekend escape, so it stays cheap and busy on Saturdays."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s6",
+          "_type": "span",
+          "marks": [],
+          "text": "Most foreign travellers who reach West Java stop at Bandung, see one crater and take the train east. Garut sits about two hours further south-east, in a ring of volcanoes, and almost no international itinerary includes it. The tension is simple: the town is low on polish and English, and the main sight starts in the dark and in the cold. This plan keeps the logistics light. It uses the train or a shuttle from Jakarta, sleeps in one base for three nights, puts the Papandayan trek on the only early morning, and leaves the last day free to continue to Bandung, Pangandaran or back to the capital."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s8",
+          "_type": "span",
+          "marks": [],
+          "text": "Who this trip is for, and who it is not"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s10",
+          "_type": "span",
+          "marks": [],
+          "text": "This route suits couples, friends and solo travellers who already have Jakarta or Bandung on their route and want three quiet nights with one easy volcano walk, some Sundanese history and a lot of warm water. It does not suit travellers who want beaches, nightlife or polished resorts, or anyone unable to walk two hours uphill on loose ground."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b11",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s12",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Good fit:"
+        },
+        {
+          "_key": "gar-s13",
+          "_type": "span",
+          "marks": [],
+          "text": " first volcano hikers, travellers who like trains, anyone who has done Bromo and wants a calmer crater, people who enjoy soaking in a hot pool after a long day."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b14",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s15",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Poor fit:"
+        },
+        {
+          "_key": "gar-s16",
+          "_type": "span",
+          "marks": [],
+          "text": " visitors with under a week in Indonesia, travellers who need English everywhere, families with toddlers on the trek day, anyone with heart or back problems, which the trek operator we link to lists as a reason not to join."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b17",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s18",
+          "_type": "span",
+          "marks": [],
+          "text": "Trip at a glance"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b19",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s20",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Duration:"
+        },
+        {
+          "_key": "gar-s21",
+          "_type": "span",
+          "marks": [],
+          "text": " 4 days, 3 nights, all in Garut."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b22",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s23",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Route:"
+        },
+        {
+          "_key": "gar-s24",
+          "_type": "span",
+          "marks": [],
+          "text": " Jakarta by train or shuttle to Leles or Garut, Cangkuang lake temple, Cipanas hot springs, the Papandayan crater, Darajat Pass, then on to Bandung, Pangandaran or Jakarta."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b25",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s26",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Pace:"
+        },
+        {
+          "_key": "gar-s27",
+          "_type": "span",
+          "marks": [],
+          "text": " relaxed, with one early start on day 2."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b28",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s29",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_key": "gar-s30",
+          "_type": "span",
+          "marks": [],
+          "text": " couples, friends, solo travellers, first volcano hikers."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b31",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s32",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Budget:"
+        },
+        {
+          "_key": "gar-s33",
+          "_type": "span",
+          "marks": [],
+          "text": " low. Entry fees are small, and the guided sunrise trek is the largest single cost."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b34",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s35",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Logistics:"
+        },
+        {
+          "_key": "gar-s36",
+          "_type": "span",
+          "marks": [],
+          "text": " easy to moderate. Land transport only, no flights or boats."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-t37",
+      "_type": "comparisonTable",
+      "caption": "Garut in four days at a glance. Travel times are working estimates.",
+      "columns": [
+        "Day",
+        "Main thing",
+        "Start",
+        "Travel"
+      ],
+      "rows": [
+        {
+          "_key": "gar-r38",
+          "cells": [
+            "1",
+            "Train from Jakarta, Cangkuang temple by raft, evening hot spring",
+            "Morning",
+            "Train or shuttle, about 4 to 5 hours"
+          ]
+        },
+        {
+          "_key": "gar-r39",
+          "cells": [
+            "2",
+            "Papandayan crater at sunrise and the Dead Forest",
+            "About 02:30",
+            "Car to the trailhead, about 1 hour"
+          ]
+        },
+        {
+          "_key": "gar-r40",
+          "cells": [
+            "3",
+            "Darajat Pass hot springs, Garut town",
+            "Late morning",
+            "About 25 km each way"
+          ]
+        },
+        {
+          "_key": "gar-r41",
+          "cells": [
+            "4",
+            "Onward to Bandung, Pangandaran or Jakarta",
+            "Your choice",
+            "Train or bus, 1.5 to 5 hours"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "gar-b42",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s43",
+          "_type": "span",
+          "marks": [],
+          "text": "Why this route makes sense"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b44",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s45",
+          "_type": "span",
+          "marks": [],
+          "text": "Garut works best from one base because every sight is a short drive from town. Three nights in the Cipanas hot-spring area, on the Tarogong side of Garut, means you unpack once, soak every evening, and only the trek day needs an alarm. Cangkuang comes on day 1 because it sits in Leles, on the way in from Jakarta."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b46",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s47",
+          "_type": "span",
+          "marks": [],
+          "text": "The trek comes early, on day 2, so a cloudy or rainy morning still leaves a spare day to try again. Darajat comes on day 3 because it is the easiest thing to drop if you need that spare morning on the volcano. The route ends with a free choice: Bandung is close by train, Pangandaran is the beach option further south-east, and Jakarta is a straight run back."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b48",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s49",
+          "_type": "span",
+          "marks": [],
+          "text": "How do you get to Garut from Jakarta or Bandung?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b50",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s51",
+          "_type": "span",
+          "marks": [],
+          "text": "From Jakarta, take a train or an executive shuttle: 12Go listed over 80 departures a day in late November 2026, shuttles taking about 4 to 5 hours and an economy train about 4 hours 50 minutes. From Bandung, a train to Cibatu takes about 1 hour 20 minutes, a bus 2 to 3 hours."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b52",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s53",
+          "_type": "span",
+          "marks": [],
+          "text": "The Jakarta options split into two kinds. Executive shuttles leave about every half hour in the morning and drop you in Garut town. Economy trains to Leles or Cibatu stop outside the centre, so you need a short car ride on arrival. KAI also runs the Papandayan train from Gambir to Garut station, which Tempo reported opening in January 2024, with a panoramic carriage that Metro TV listed at Rp 675,000 in July 2026. Timetables change, so check before you book."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-t54",
+      "_type": "comparisonTable",
+      "caption": "Ways to reach Garut, as seen on 12Go in late November 2026. Prices and times change, so confirm on the day.",
+      "columns": [
+        "From",
+        "Mode",
+        "Time",
+        "Arrives at",
+        "Note"
+      ],
+      "rows": [
+        {
+          "_key": "gar-r55",
+          "cells": [
+            "Jakarta",
+            "Executive shuttle bus",
+            "About 4 to 5 hours",
+            "Garut town",
+            "Frequent morning departures, from about $7"
+          ]
+        },
+        {
+          "_key": "gar-r56",
+          "cells": [
+            "Jakarta (Pasar Senen)",
+            "Economy train",
+            "About 4 hours 50 minutes",
+            "Leles, near Cangkuang",
+            "Cheapest, fewer departures"
+          ]
+        },
+        {
+          "_key": "gar-r57",
+          "cells": [
+            "Bandung (Kiaracondong)",
+            "Economy train",
+            "About 1 hour 20 minutes",
+            "Cibatu",
+            "Short car ride into town"
+          ]
+        },
+        {
+          "_key": "gar-r58",
+          "cells": [
+            "Bandung",
+            "Bus",
+            "About 2 to 3 hours",
+            "Garut town",
+            "Many departures a day"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "gar-b59",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s60",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 1: Jakarta to Leles, Cangkuang temple and a first hot spring"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b61",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s62",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "gar-s63",
+          "_type": "span",
+          "marks": [],
+          "text": " Leave Jakarta early. Compare "
+        },
+        {
+          "_key": "gar-s65",
+          "_type": "span",
+          "marks": [
+            "gar-m64"
+          ],
+          "text": "Jakarta to Garut trains and shuttles on 12Go"
+        },
+        {
+          "_key": "gar-s66",
+          "_type": "span",
+          "marks": [],
+          "text": ". If the economy train to Leles fits your day, take it: it drops you a short drive from Cangkuang. If you are already in Bandung, use "
+        },
+        {
+          "_key": "gar-s68",
+          "_type": "span",
+          "marks": [
+            "gar-m67"
+          ],
+          "text": "Bandung to Garut trains and buses on 12Go"
+        },
+        {
+          "_key": "gar-s69",
+          "_type": "span",
+          "marks": [],
+          "text": " instead and you arrive by late morning."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "gar-m64",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_JAKARTA_GARUT"
+        },
+        {
+          "_key": "gar-m67",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_BANDUNG_GARUT"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b70",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s71",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "gar-s72",
+          "_type": "span",
+          "marks": [],
+          "text": " Visit Candi Cangkuang. It is a small Hindu temple from the eighth century, according to Wikipedia, on an island in a lake, and you cross on a large bamboo raft that the official Indonesia tourism site says carries about 40 people at a time. Liputan6 listed the raft ticket at Rp 5,000 per person in December 2025. On the island, Kampung Pulo has kept six houses and one prayer house since the seventeenth century, and the same tourism site says no further buildings are allowed. Allow two to three hours."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b73",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s74",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "gar-s75",
+          "_type": "span",
+          "marks": [],
+          "text": " Drive into Garut and check in on the Cipanas side of town. Soak before dinner."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b76",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s77",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "gar-s78",
+          "_type": "span",
+          "marks": [],
+          "text": " Garut, 3 nights. Compare "
+        },
+        {
+          "_key": "gar-s80",
+          "_type": "span",
+          "marks": [
+            "gar-m79"
+          ],
+          "text": "Garut stays on Booking.com"
+        },
+        {
+          "_key": "gar-s81",
+          "_type": "span",
+          "marks": [],
+          "text": ", which showed 36 properties when we checked. Ask whether your hotel has its own hot-spring pool."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "gar-m79",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "BOOKING_GARUT"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b82",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s83",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "gar-s84",
+          "_type": "span",
+          "marks": [],
+          "text": " if the train arrives late, keep Cangkuang for day 3 and go straight to the hotel."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b85",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s86",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 2: The Papandayan crater at sunrise"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b87",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s88",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "gar-s89",
+          "_type": "span",
+          "marks": [],
+          "text": " This is the early day. The private trek we link to picks you up in Garut at about 02:30, drives about an hour to the trailhead, and walks around 30 minutes to a sunrise viewpoint, then crosses the crater area with its sulphur lake at about 07:30 and reaches the Dead Forest around 09:00. Since the trail reopened, the park asks visitors to pass through the crater area without stopping for long, so take your photos from the path and keep moving. Book the "
+        },
+        {
+          "_key": "gar-s91",
+          "_type": "span",
+          "marks": [
+            "gar-m90"
+          ],
+          "text": "private Papandayan sunrise trek from Garut on Viator"
+        },
+        {
+          "_key": "gar-s92",
+          "_type": "span",
+          "marks": [],
+          "text": " at least a few days ahead, since the operator takes one private group a day. Its listing says the price includes entry fees and a headlamp, and asks for moderate fitness for about two hours of uphill walking."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "gar-m90",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "VIATOR_PAPANDAYAN_SUNRISE"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b93",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s94",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "gar-s95",
+          "_type": "span",
+          "marks": [],
+          "text": " After Hutan Mati, the Dead Forest, a stand of bare trees that detikJabar says burned in the 2002 eruption, the trek heads down and is back in Garut at about 13:00. Rest."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b96",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s97",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "gar-s98",
+          "_type": "span",
+          "marks": [],
+          "text": " A long soak in Cipanas. Eat early and sleep."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b99",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s100",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "gar-s101",
+          "_type": "span",
+          "marks": [],
+          "text": " Papandayan is a nature park with its own entry fee. RRI, citing infogarut.id in February 2026, put it at IDR 200,000 for foreign visitors on weekdays and IDR 300,000 at weekends. Go on a weekday if you can: it costs less and the trails are quieter."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b102",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s103",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "gar-s104",
+          "_type": "span",
+          "marks": [],
+          "text": " after a blue sulphur glow appeared at Kawah Manuk on 23 and 24 September 2026, RRI reported that the Geological Agency advised against any activity or overnight stay within 500 metres of the active crater vents. The volcano stayed at alert Level I, the lowest. Antara reported on 11 October 2026 that the park had reopened its trail under monitoring, asking visitors to cross the crater area without lingering. These rules can change at short notice, so confirm with your guide and the park the day before. If the crater section is closed, the walk ends at the lower posts."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b105",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s106",
+          "_type": "span",
+          "marks": [],
+          "text": "What does it cost to climb Papandayan?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b107",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s108",
+          "_type": "span",
+          "marks": [],
+          "text": "For a foreign visitor, the park entry is IDR 200,000 on weekdays and IDR 300,000 at weekends, according to RRI citing infogarut.id in February 2026. Indonesian visitors pay IDR 20,000 and 30,000. A private guide and car cost much more than the ticket, so the trek is the main expense of this trip."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-t109",
+      "_type": "comparisonTable",
+      "caption": "Papandayan and Garut costs, as published. Fees can change, so treat these as working estimates.",
+      "columns": [
+        "Item",
+        "Price",
+        "Source"
+      ],
+      "rows": [
+        {
+          "_key": "gar-r110",
+          "cells": [
+            "Papandayan entry, foreign visitor, weekday",
+            "IDR 200,000",
+            "RRI citing infogarut.id, February 2026"
+          ]
+        },
+        {
+          "_key": "gar-r111",
+          "cells": [
+            "Papandayan entry, foreign visitor, weekend",
+            "IDR 300,000",
+            "RRI citing infogarut.id, February 2026"
+          ]
+        },
+        {
+          "_key": "gar-r112",
+          "cells": [
+            "Cangkuang raft crossing",
+            "Rp 5,000 per person",
+            "Liputan6, December 2025"
+          ]
+        },
+        {
+          "_key": "gar-r113",
+          "cells": [
+            "Cipanas public hot pool, adult",
+            "Rp 20,000",
+            "Orami, November 2024"
+          ]
+        },
+        {
+          "_key": "gar-r114",
+          "cells": [
+            "Cipanas private bath, up to 2 people",
+            "Rp 30,000 per room",
+            "Orami, November 2024"
+          ]
+        },
+        {
+          "_key": "gar-r115",
+          "cells": [
+            "Darajat Pass, age 10 and over",
+            "Rp 30,000",
+            "Orami, August 2024"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "gar-b116",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s117",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 3: Darajat Pass and Garut town"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b118",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s119",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "gar-s120",
+          "_type": "span",
+          "marks": [],
+          "text": " Sleep in. If cloud spoiled the sunrise yesterday, this is your spare morning for a second attempt."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b121",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s122",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "gar-s123",
+          "_type": "span",
+          "marks": [],
+          "text": " Drive up to Darajat Pass, a hot-water park on a hill about 25 km from the centre of Garut, according to Orami. It has warm pools and a warm-water play area, which makes it the easier choice for families. Orami listed entry at Rp 30,000 for anyone 10 or older in August 2024, and Liputan6 still gave a starting price of Rp 30,000 in December 2025."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b124",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s125",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "gar-s126",
+          "_type": "span",
+          "marks": [],
+          "text": " Back in town, look for dodol, the sticky sweet Garut is known for across Java, as a gift to take home."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b127",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s128",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Upgrade:"
+        },
+        {
+          "_key": "gar-s129",
+          "_type": "span",
+          "marks": [],
+          "text": " fit hikers can swap Darajat for a longer day on Papandayan to the edelweiss fields of Tegal Alun, via the Pondok Saladah camping ground at about 2,290 metres, which detikJabar describes. Hikers' reports suggest a full day on foot, so start early, hire a guide and check first that the upper trail is open."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b130",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s131",
+          "_type": "span",
+          "marks": [],
+          "text": "Which Garut hot spring should you choose?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b132",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s133",
+          "_type": "span",
+          "marks": [],
+          "text": "Choose Cipanas for an evening soak close to your hotel and Darajat Pass for a half day in the hills. Cipanas sits about 6 km from the centre and stays open until 23:00, according to Orami. Darajat is about 25 km out and better suited to families who want warm pools to play in."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-t134",
+      "_type": "comparisonTable",
+      "caption": "Cipanas or Darajat Pass, from Orami (2024) and Liputan6 (2025). Prices may have changed.",
+      "columns": [
+        "Feature",
+        "Cipanas",
+        "Darajat Pass"
+      ],
+      "rows": [
+        {
+          "_key": "gar-r135",
+          "cells": [
+            "Distance from Garut town",
+            "About 6 km",
+            "About 25 km"
+          ]
+        },
+        {
+          "_key": "gar-r136",
+          "cells": [
+            "Hours",
+            "06:00 to 23:00",
+            "Listed as open 24 hours"
+          ]
+        },
+        {
+          "_key": "gar-r137",
+          "cells": [
+            "Entry",
+            "Rp 20,000 adult, Rp 30,000 private bath for two",
+            "Rp 30,000 age 10 and over"
+          ]
+        },
+        {
+          "_key": "gar-r138",
+          "cells": [
+            "Best for",
+            "Evenings after the trek",
+            "A family half day in warm-water pools"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "gar-b139",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s140",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 4: On to Bandung, Pangandaran or back to Jakarta"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b141",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s142",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "gar-s143",
+          "_type": "span",
+          "marks": [],
+          "text": " Leave after breakfast. For Jakarta, compare "
+        },
+        {
+          "_key": "gar-s145",
+          "_type": "span",
+          "marks": [
+            "gar-m144"
+          ],
+          "text": "Garut to Jakarta trains and shuttles on 12Go"
+        },
+        {
+          "_key": "gar-s146",
+          "_type": "span",
+          "marks": [],
+          "text": ", which listed over 80 departures a day when we checked, mostly shuttles taking about 4 to 5 hours."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "gar-m144",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_GARUT_JAKARTA"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b147",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s148",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "gar-s149",
+          "_type": "span",
+          "marks": [],
+          "text": " For Bandung, the train from Cibatu takes about 1 hour 20 minutes. For the coast, Pangandaran is further south-east via Banjar, a longer travel day."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b150",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s151",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "gar-s152",
+          "_type": "span",
+          "marks": [],
+          "text": " weekend traffic out of Garut towards Bandung and Jakarta is heavy on Sunday afternoons, so leave in the morning or travel on a weekday."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b153",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s154",
+          "_type": "span",
+          "marks": [],
+          "text": "What to book early, and what to keep flexible"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b155",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s156",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Book early:"
+        },
+        {
+          "_key": "gar-s157",
+          "_type": "span",
+          "marks": [],
+          "text": " the Papandayan sunrise trek, because the operator takes one group a day; your weekend train seats; and your hotel if you arrive on a Friday or Saturday, when Garut fills with visitors from Bandung and Jakarta."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b158",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s159",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Keep flexible:"
+        },
+        {
+          "_key": "gar-s160",
+          "_type": "span",
+          "marks": [],
+          "text": " the Darajat afternoon, the Cangkuang visit if your train is late, and your onward ticket on day 4. Buy shuttles and local transport a day or two ahead, which is enough."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b161",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s162",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Stay connected:"
+        },
+        {
+          "_key": "gar-s163",
+          "_type": "span",
+          "marks": [],
+          "text": " an "
+        },
+        {
+          "_key": "gar-s165",
+          "_type": "span",
+          "marks": [
+            "gar-m164"
+          ],
+          "text": "Indonesia eSIM with Airalo"
+        },
+        {
+          "_key": "gar-s166",
+          "_type": "span",
+          "marks": [],
+          "text": " helps with ride-hailing apps, train apps and maps once you leave Jakarta."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "gar-m164",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "AIRALO_INDONESIA"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b167",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s168",
+          "_type": "span",
+          "marks": [],
+          "text": "Mistakes travellers make in Garut"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b169",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s170",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Treating Papandayan like a stroll."
+        },
+        {
+          "_key": "gar-s171",
+          "_type": "span",
+          "marks": [],
+          "text": " The crater trail is short but steep in places, the ground is loose and the air smells of sulphur. Bring walking shoes, a warm jacket and gloves, which the trek operator asks for, and a mask if you are sensitive to fumes."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b172",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s173",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Going on a Saturday."
+        },
+        {
+          "_key": "gar-s174",
+          "_type": "span",
+          "marks": [],
+          "text": " The weekend fee is higher, the trails are busier, and roads out of town are slow on Sunday."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b175",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s176",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Lingering at the craters."
+        },
+        {
+          "_key": "gar-s177",
+          "_type": "span",
+          "marks": [],
+          "text": " After the September 2026 blue glow, the Geological Agency advised against any activity within 500 metres of the active vents, and since the reopening the park asks visitors to cross the crater area without stopping for long. Keep to the path, keep walking and follow your guide."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b178",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s179",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Arriving without cash."
+        },
+        {
+          "_key": "gar-s180",
+          "_type": "span",
+          "marks": [],
+          "text": " Small entry fees, rafts and parking are paid in cash. Metro TV reported in July 2026 that visitors to Cipanas complained of being charged for parking without a ticket, so carry small notes and ask for a receipt."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b181",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s182",
+          "_type": "span",
+          "marks": [],
+          "text": "What to cut, adapt or upgrade"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b183",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s184",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Cut:"
+        },
+        {
+          "_key": "gar-s185",
+          "_type": "span",
+          "marks": [],
+          "text": " with only three days, drop Darajat Pass and keep Cangkuang, the trek and Cipanas."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b186",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s187",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Adapt for families:"
+        },
+        {
+          "_key": "gar-s188",
+          "_type": "span",
+          "marks": [],
+          "text": " children who can walk for two hours can do the crater with a guide, and RRI says children aged three and up can visit if they stay on the routes set by the park. Keep the sunrise for older children, and give the rest of the family the Darajat pools."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b189",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s190",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Upgrade:"
+        },
+        {
+          "_key": "gar-s191",
+          "_type": "span",
+          "marks": [],
+          "text": " camping at Pondok Saladah was still restricted in October 2026, according to Antara, so ask the park whether it has reopened before planning a night on the mountain. Otherwise, continue to the coast with the "
+        },
+        {
+          "_key": "gar-s193",
+          "_type": "span",
+          "marks": [
+            "gar-m192"
+          ],
+          "text": "5 days in Pangandaran"
+        },
+        {
+          "_key": "gar-s194",
+          "_type": "span",
+          "marks": [],
+          "text": " itinerary."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "gar-m192",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/5-days-pangandaran-green-canyon-batu-karas"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b195",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s196",
+          "_type": "span",
+          "marks": [],
+          "text": "Before you build this trip"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b197",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s198",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Season:"
+        },
+        {
+          "_key": "gar-s199",
+          "_type": "span",
+          "marks": [],
+          "text": " the drier months in the middle of the year usually give clearer mornings on the volcano. Expect rain on many afternoons in the wet season, roughly from November, and plan the trek for early in the day whatever the month."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b200",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s201",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Cold:"
+        },
+        {
+          "_key": "gar-s202",
+          "_type": "span",
+          "marks": [],
+          "text": " dawn on Papandayan is cold. RRI advises thick jackets, and the summit area reaches about 2,665 metres."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b203",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s204",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Language:"
+        },
+        {
+          "_key": "gar-s205",
+          "_type": "span",
+          "marks": [],
+          "text": " English is limited in Garut. A guide for the trek and a translation app for the rest go a long way."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b206",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s207",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Entry:"
+        },
+        {
+          "_key": "gar-s208",
+          "_type": "span",
+          "marks": [],
+          "text": " Indonesia's visa on arrival rules apply when you land in Jakarta. Check the latest official guidance before you fly."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b209",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s210",
+          "_type": "span",
+          "marks": [],
+          "text": "Final verdict: is Garut worth four days?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b211",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s212",
+          "_type": "span",
+          "marks": [],
+          "text": "Yes, if you are already in West Java and want a gentler volcano than Bromo with hot water at the end of every day. Garut is unpolished, cheap and mostly Indonesian, and that is its appeal. With under a week in Indonesia, skip it. With a few spare days around Bandung, it is the best short detour in the region."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gar-b213",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s214",
+          "_type": "span",
+          "marks": [],
+          "text": "Related itineraries"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "gar-b215",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "gar-s216",
+          "_type": "span",
+          "marks": [],
+          "text": "For the craters closer to Bandung, see "
+        },
+        {
+          "_key": "gar-s218",
+          "_type": "span",
+          "marks": [
+            "gar-m217"
+          ],
+          "text": "4 days in Bandung with Kawah Putih and Tangkuban Perahu"
+        },
+        {
+          "_key": "gar-s219",
+          "_type": "span",
+          "marks": [],
+          "text": ". To link Jakarta, Bandung, Yogyakarta and Bromo in one trip, read "
+        },
+        {
+          "_key": "gar-s221",
+          "_type": "span",
+          "marks": [
+            "gar-m220"
+          ],
+          "text": "10 days across Java"
+        },
+        {
+          "_key": "gar-s222",
+          "_type": "span",
+          "marks": [],
+          "text": ", and for the coast south-east of Garut, the "
+        },
+        {
+          "_key": "gar-s224",
+          "_type": "span",
+          "marks": [
+            "gar-m223"
+          ],
+          "text": "Pangandaran itinerary"
+        },
+        {
+          "_key": "gar-s225",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "gar-m217",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/4-days-bandung-kawah-putih-tangkuban-perahu"
+        },
+        {
+          "_key": "gar-m220",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/10-days-java-jakarta-bandung-yogyakarta-bromo"
+        },
+        {
+          "_key": "gar-m223",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/5-days-pangandaran-green-canyon-batu-karas"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "contentStatus": "live",
+  "destinationPrimary": "java",
+  "experienceTags": [
+    "volcano_hiking",
+    "sunrise",
+    "hot_springs",
+    "temples",
+    "train_travel"
+  ],
+  "faq": [
+    {
+      "_key": "gar-f226",
+      "answer": "Three or four days is enough. Plan one day for Cangkuang and arrival, one early day for the Papandayan crater, one spare day for Darajat Pass or a second sunrise attempt, and a fourth day to move on to Bandung, Pangandaran or Jakarta.",
+      "question": "How many days do you need in Garut?"
+    },
+    {
+      "_key": "gar-f227",
+      "answer": "Take an executive shuttle bus, about 4 to 5 hours to Garut town, or a train. 12Go listed over 80 departures a day in late November 2026. Economy trains stop at Leles or Cibatu outside the centre, so plan a short car ride at the end.",
+      "question": "How do you get from Jakarta to Garut?"
+    },
+    {
+      "_key": "gar-f228",
+      "answer": "RRI, citing infogarut.id in February 2026, put it at IDR 200,000 on weekdays and IDR 300,000 at weekends for foreign visitors. Indonesian visitors pay IDR 20,000 and 30,000. Fees can change, so check at the gate or with your guide.",
+      "question": "How much is the Papandayan entrance fee for foreigners?"
+    },
+    {
+      "_key": "gar-f229",
+      "answer": "It stayed at alert Level I, the lowest, after a blue sulphur glow at Kawah Manuk in September 2026. The Geological Agency advised against any activity within 500 metres of the active vents, and since the trail reopened the park asks visitors to cross the crater area without lingering. Go with a guide and check the rules the day before.",
+      "question": "Is Mount Papandayan safe to visit?"
+    },
+    {
+      "_key": "gar-f230",
+      "answer": "It is a longer walk but a calmer morning. Bromo is mostly a jeep ride and a short climb. On Papandayan you walk for about two hours uphill on loose ground, with sulphur steam near the craters, but with far fewer people at sunrise.",
+      "question": "Is Papandayan harder than Bromo?"
+    },
+    {
+      "_key": "gar-f231",
+      "answer": "Yes, with some planning. Darajat Pass has warm pools and a warm-water play area, Cangkuang has a raft crossing children enjoy, and RRI says children aged three and up can visit Papandayan on the routes set by the park. Keep the early sunrise trek for older children.",
+      "question": "Is Garut good for families?"
+    },
+    {
+      "_key": "gar-f232",
+      "answer": "You can, but it is tiring. Bandung to Garut is about 2 to 3 hours by road each way, and the Papandayan sunrise needs a pickup in Garut at about 02:30. Staying at least two nights in Garut makes the trek far easier.",
+      "question": "Can you visit Garut as a day trip from Bandung?"
+    }
+  ],
+  "focusKeyword": "Garut itinerary",
+  "heroImage": {
+    "_type": "image",
+    "alt": "Green crater lake below a steaming sulphur vent in the active crater of Mount Papandayan, Garut, West Java",
+    "asset": {
+      "_ref": "image-1370eecf76005fbe99e77ecb3488b939ee5e0cdd-3840x2161-jpg",
+      "_type": "reference"
+    },
+    "credit": "Photo: Raflinoer32, CC BY-SA 4.0, via Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Kawah_Papandayan,_Garut.jpg"
+  },
+  "intro": "Garut is West Java's volcano town, two hours past Bandung and missing from almost every foreign itinerary. This four-day plan takes the train or a shuttle from Jakarta, visits the Cangkuang lake temple by raft, walks into the Papandayan crater at sunrise and ends each day in a hot spring.",
+  "logisticsComplexity": "moderate",
+  "metaDescription": "A 4-day Garut itinerary from Jakarta or Bandung: the Papandayan crater at sunrise, Cangkuang temple by raft and Cipanas hot springs, with 2026 fees.",
+  "metaTitle": "Garut Itinerary: 4 Days, Papandayan Crater and Hot Springs",
+  "primaryAffiliatePartner": "12go",
+  "route": "Jakarta by train or shuttle to Leles and Cangkuang, Garut (3 nights) with Cipanas hot springs, the Papandayan crater at sunrise and Darajat Pass, then on to Bandung, Pangandaran or Jakarta",
+  "routeSummary": "Jakarta → Leles → Garut → Papandayan → Darajat → Bandung or Jakarta",
+  "secondaryAffiliatePartners": [
+    "viator",
+    "booking",
+    "airalo"
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "4-days-garut-papandayan-crater-cangkuang-hot-springs"
+  },
+  "title": "4 Days in Garut: Papandayan Crater, Cangkuang and West Java's Hot Springs",
+  "travelStylePrimary": "adventure_volcanoes",
+  "travelStyleSecondary": [
+    "culture_temples",
+    "wildlife_nature"
+  ],
+  "travellerTypes": [
+    "couples",
+    "friends",
+    "solo_travellers"
+  ],
+  "tripLengthBucket": "short_escape",
+  "tripLengthDays": 4,
+  "vibe": "balanced"
+}
