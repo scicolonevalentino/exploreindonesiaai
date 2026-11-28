@@ -23,7 +23,16 @@ import { findDestinationByValue } from "@/data/destinations";
 import { normalizeBookingHref } from "@/lib/booking";
 import { affiliatePartnerFor } from "@/lib/affiliate-tracking";
 import { trackEvent } from "@/lib/analytics-events";
-import { localizeTripHref, READING_MOODS_ID, SITE_URL, t, tripPath, type Lang } from "@/lib/i18n";
+import {
+  authorName,
+  labelForLang,
+  localizeTripHref,
+  SITE_URL,
+  t,
+  tripPath,
+  type Lang,
+} from "@/lib/i18n";
+import { SafeImg } from "@/components/SafeImg";
 
 // Shared itinerary article rendering for /trips/$slug (English) and
 // /id/trips/$slug (Indonesian). The route files own data loading, head() and
@@ -66,9 +75,8 @@ const READING_MOODS: Record<string, string[]> = {
 };
 const READING_MOOD_FALLBACK = ["A good read", "Settle in", "Worth a read"];
 
-function readingMoodPhrase(vibe: string | undefined, slug: string, lang: Lang): string {
-  const pool =
-    lang === "id" ? READING_MOODS_ID : (vibe && READING_MOODS[vibe]) || READING_MOOD_FALLBACK;
+function readingMoodPhrase(vibe: string | undefined, slug: string): string {
+  const pool = (vibe && READING_MOODS[vibe]) || READING_MOOD_FALLBACK;
   let h = 0;
   for (let i = 0; i < slug.length; i++) h = (h * 31 + slug.charCodeAt(i)) | 0;
   return pool[Math.abs(h) % pool.length];
@@ -262,7 +270,7 @@ export function TripArticleView({
 }) {
   const d = t(lang);
   const readingMinutes = useMemo(() => calcReadingTime(a.body), [a.body]);
-  const readingMood = useMemo(() => readingMoodPhrase(a.vibe, slug, lang), [a.vibe, slug, lang]);
+  const readingMood = useMemo(() => readingMoodPhrase(a.vibe, slug), [a.vibe, slug]);
   const jsonLd = useMemo(() => buildTripJsonLd(a, slug, lang), [a, slug, lang]);
 
   const linkMap = useMemo(() => {
@@ -525,8 +533,10 @@ export function TripArticleView({
             "radial-gradient(120% 80% at 20% 0%, rgba(56,189,248,0.22), transparent 60%), radial-gradient(120% 80% at 90% 100%, rgba(45,212,168,0.18), transparent 55%)",
         }}
       >
-        {heroImg && (
-          <img
+        {/* Indonesian pages always paint a photo: a missing or failing hero
+            falls back to the site poster instead of a bare gradient. */}
+        {(heroImg || lang === "id") && (
+          <SafeImg
             src={heroImg}
             alt={a.heroImage?.alt ?? a.title}
             className="absolute inset-0 w-full h-full object-cover opacity-70"
@@ -536,16 +546,14 @@ export function TripArticleView({
             decoding="async"
           />
         )}
-        {heroImg && (
+        {(heroImg || lang === "id") && (
           <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/40 to-black/80" />
         )}
         <div className="relative z-10 flex flex-col min-h-[60vh] sm:min-h-[72vh] p-6 sm:p-10">
-          {switchHref ? (
+          {/* On Indonesian pages the switch lives in the sticky top bar. */}
+          {switchHref && lang === "en" ? (
             <div className="flex items-center justify-between gap-3">
-              <Link
-                to={lang === "id" ? "/id/trips" : "/trips"}
-                className="text-sm text-white/80 hover:text-white"
-              >
+              <Link to="/trips" className="text-sm text-white/80 hover:text-white">
                 {d.allTrips}
               </Link>
               <LanguageSwitch current={lang} href={switchHref} />
@@ -560,8 +568,10 @@ export function TripArticleView({
           )}
           <div className="mx-auto max-w-4xl w-full text-center my-auto py-12">
             <p className="text-[11px] sm:text-xs font-medium uppercase tracking-[0.3em] mb-5 text-white/80">
-              {labelFor(TRIP_LENGTHS, a.tripLengthBucket)}
-              {a.destinationPrimary ? ` · ${labelFor(DESTINATIONS, a.destinationPrimary)}` : ""}
+              {labelForLang(TRIP_LENGTHS, a.tripLengthBucket, lang)}
+              {a.destinationPrimary
+                ? ` · ${labelForLang(DESTINATIONS, a.destinationPrimary, lang)}`
+                : ""}
             </p>
             <h1
               className="font-serif text-white text-4xl sm:text-6xl font-semibold leading-[1.05] tracking-tight"
@@ -590,11 +600,17 @@ export function TripArticleView({
                   <circle cx="12" cy="12" r="9" />
                   <path d="M12 7v5l3 2" />
                 </svg>
-                <span>{readingMood}</span>
-                <span className="text-white/45 font-normal">
-                  · {readingMinutes}
-                  {d.minUnit}
-                </span>
+                {lang === "id" ? (
+                  <span>{`${readingMinutes} menit baca`}</span>
+                ) : (
+                  <>
+                    <span>{readingMood}</span>
+                    <span className="text-white/45 font-normal">
+                      · {readingMinutes}
+                      {d.minUnit}
+                    </span>
+                  </>
+                )}
               </p>
             )}
             <div
@@ -640,7 +656,7 @@ export function TripArticleView({
                   <span>
                     {d.by}{" "}
                     <span style={{ color: "var(--navy-mid)", fontWeight: 600 }}>
-                      {a.author.name}
+                      {authorName(a.author.name, lang)}
                     </span>
                     {a.author.role ? `, ${a.author.role}` : ""}
                   </span>
@@ -668,10 +684,10 @@ export function TripArticleView({
           <CustomizeTripLink article={a} slug={slug} lang={lang} variant="top" />
 
           <div className="flex flex-wrap gap-2 mb-10">
-            {labelFor(TRAVEL_STYLES, a.travelStylePrimary) && (
-              <Tag>{labelFor(TRAVEL_STYLES, a.travelStylePrimary)}</Tag>
+            {labelForLang(TRAVEL_STYLES, a.travelStylePrimary, lang) && (
+              <Tag>{labelForLang(TRAVEL_STYLES, a.travelStylePrimary, lang)}</Tag>
             )}
-            {a.vibe && <Tag>{labelFor(VIBES, a.vibe)}</Tag>}
+            {a.vibe && <Tag>{labelForLang(VIBES, a.vibe, lang)}</Tag>}
             {a.bestSeason && (
               <Tag>
                 {`${d.best} `}
@@ -1178,9 +1194,9 @@ function RelatedItineraries({ items, lang }: { items: ArticleListItem[]; lang: L
                     className="text-[10px] font-semibold uppercase tracking-[0.2em] mb-2"
                     style={{ color: "var(--teal-link)" }}
                   >
-                    {labelFor(TRIP_LENGTHS, item.tripLengthBucket)}
+                    {labelForLang(TRIP_LENGTHS, item.tripLengthBucket, lang)}
                     {item.destinationPrimary
-                      ? ` · ${labelFor(DESTINATIONS, item.destinationPrimary)}`
+                      ? ` · ${labelForLang(DESTINATIONS, item.destinationPrimary, lang)}`
                       : ""}
                   </p>
                   <h3
@@ -1231,7 +1247,13 @@ const CUSTOMIZE_LINKS_AFTER: Record<string, string> = {
 // get no links until the builder can finish them.
 const CUSTOMIZE_MAX_DAYS = 15;
 
-function customizeHref(article: Article) {
+function customizeHref(article: Article, lang: Lang) {
+  if (lang === "id") {
+    const days = article.tripLengthDays ? ` ${article.tripLengthDays} hari` : "";
+    const route = article.route ? ` dengan rute: ${article.route}` : "";
+    const prompt = `Buatkan rencana liburan${days} di Indonesia${route}. Dasarnya itinerary "${article.title ?? ""}".`;
+    return `/p1?prompt=${encodeURIComponent(prompt)}`;
+  }
   const length = article.tripLengthDays ? `${article.tripLengthDays} day ` : "";
   const route = article.route ? ` with this route: ${article.route}` : "";
   const prompt = `Plan a ${length}trip in Indonesia${route}. Base it on the itinerary "${article.title ?? ""}".`;
@@ -1253,7 +1275,7 @@ function CustomizeTripLink({
   if ((article.tripLengthDays ?? 0) > CUSTOMIZE_MAX_DAYS) return null;
   const after = CUSTOMIZE_LINKS_AFTER[slug];
   if (after && new Date().toISOString().slice(0, 10) <= after) return null;
-  const href = customizeHref(article);
+  const href = customizeHref(article, lang);
   const onClick = () =>
     trackEvent("customize_trip_click", {
       item_slug: slug,

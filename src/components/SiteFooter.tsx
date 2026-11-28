@@ -18,6 +18,8 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import { openCookieSettings } from "@/lib/consent";
+import { chromeT, destinationName, type ChromeDict } from "@/lib/i18n";
+import { useLang } from "@/lib/use-lang";
 
 function useSiteSettings() {
   return useQuery({
@@ -30,18 +32,20 @@ function useSiteSettings() {
 const EMAIL_RE =
   /^(?!\.)(?!.*\.\.)[A-Za-z0-9._%+-]+(?<!\.)@[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?)*\.[A-Za-z]{2,}$/;
 
-function validateEmail(raw: string): string | null {
+function validateEmail(raw: string, c: ChromeDict): string | null {
   const value = raw.trim();
-  if (!value) return "Please enter your email address.";
-  if (value.length > 254) return "Email is too long.";
+  if (!value) return c.errEmpty;
+  if (value.length > 254) return c.errEmailLong;
   const [local, domain, ...rest] = value.split("@");
-  if (!local || !domain || rest.length > 0) return "Email must contain a single \u201C@\u201D.";
-  if (local.length > 64) return "The part before \u201C@\u201D is too long.";
-  if (!EMAIL_RE.test(value)) return "That email doesn't look right. Check for typos.";
+  if (!local || !domain || rest.length > 0) return c.errAt;
+  if (local.length > 64) return c.errLocal;
+  if (!EMAIL_RE.test(value)) return c.errEmail;
   return null;
 }
 
 function FooterBar() {
+  const lang = useLang();
+  const c = chromeT(lang);
   const { data: settings } = useSiteSettings();
   const [open, setOpen] = useState(false);
   const [name, setName] = useState("");
@@ -74,15 +78,15 @@ function FooterBar() {
 
   const nameError = (() => {
     const v = name.trim();
-    if (!v) return "Please enter your name.";
-    if (v.length > 100) return "Name is too long.";
+    if (!v) return c.errName;
+    if (v.length > 100) return c.errNameLong;
     return null;
   })();
-  const emailError = validateEmail(contactEmail);
+  const emailError = validateEmail(contactEmail, c);
   const msgError = (() => {
     const m = msg.trim();
-    if (m.length < 10) return "Please write at least 10 characters.";
-    if (m.length > 2000) return "Message is too long.";
+    if (m.length < 10) return c.errMsgShort;
+    if (m.length > 2000) return c.errMsgLong;
     return null;
   })();
   const validate = () => nameError ?? emailError ?? msgError;
@@ -113,11 +117,7 @@ function FooterBar() {
     } catch (err) {
       setStatus("error");
       const raw = err instanceof Error ? err.message : "";
-      setErrorMsg(
-        /too many/i.test(raw)
-          ? "Too many messages. Please try again in a minute."
-          : "Couldn't send your message. Please try again.",
-      );
+      setErrorMsg(/too many/i.test(raw) ? c.errTooMany : c.errSend);
     }
   };
 
@@ -128,20 +128,22 @@ function FooterBar() {
     >
       <div className="mx-auto max-w-6xl">
         <div className="mb-10">
-          <a href="/" aria-label="exploreindonesia.ai home" className="inline-block">
+          <a
+            href={lang === "id" ? "/id" : "/"}
+            aria-label={lang === "id" ? "Beranda exploreindonesia.ai" : "exploreindonesia.ai home"}
+            className="inline-block"
+          >
             <Logo className="text-xl sm:text-2xl" />
           </a>
-          <p className="mt-3 text-sm text-white/75">
-            AI itinerary planning, powered by real experiences.
-          </p>
+          <p className="mt-3 text-sm text-white/75">{c.footerTagline}</p>
         </div>
 
         {/* Mobile: 2-col grid so Plan + Quick Links sit side by side (Explore spans
             the full width above them) instead of stacking with dead space on the
             right. sm+ reverts to the original wrapped flex row. */}
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:flex sm:flex-row sm:flex-wrap sm:gap-x-16 lg:gap-x-24 text-sm">
-          <nav aria-label="Explore Indonesia destinations" className="col-span-2 sm:col-auto">
-            <p className="font-semibold text-white mb-4">Explore</p>
+          <nav aria-label={c.exploreAria} className="col-span-2 sm:col-auto">
+            <p className="font-semibold text-white mb-4">{c.explore}</p>
             <ul className="grid grid-cols-2 gap-x-6 gap-y-2.5">
               {DESTINATION_CONTENT.map((d) => (
                 <li key={d.slug}>
@@ -149,15 +151,15 @@ function FooterBar() {
                     href={`/destinations/${d.slug}`}
                     className="text-white/75 hover:text-white transition-colors"
                   >
-                    {d.name}
+                    {destinationName(d.slug, d.name, lang)}
                   </a>
                 </li>
               ))}
             </ul>
           </nav>
 
-          <nav aria-label="Plan your trip">
-            <p className="font-semibold text-white mb-4">Plan</p>
+          <nav aria-label={c.planAria}>
+            <p className="font-semibold text-white mb-4">{c.plan}</p>
             <ul className="space-y-2.5">
               <li>
                 {/* noindex page: rel=nofollow so a site-wide link doesn't point
@@ -167,17 +169,20 @@ function FooterBar() {
                   rel="nofollow"
                   className="text-white/75 hover:text-white transition-colors"
                 >
-                  Trip planner
+                  {c.tripPlanner}
                 </a>
               </li>
               <li>
                 <a href="/connect" className="text-white/75 hover:text-white transition-colors">
-                  Use in ChatGPT &amp; Claude
+                  {c.useInAi}
                 </a>
               </li>
               <li>
-                <a href="/trips" className="text-white/75 hover:text-white transition-colors">
-                  All itineraries
+                <a
+                  href={lang === "id" ? "/id/trips" : "/trips"}
+                  className="text-white/75 hover:text-white transition-colors"
+                >
+                  {c.allItineraries}
                 </a>
               </li>
               <li>
@@ -185,12 +190,12 @@ function FooterBar() {
                   href="/destinations"
                   className="text-white/75 hover:text-white transition-colors"
                 >
-                  All destinations
+                  {c.allDestinations}
                 </a>
               </li>
               <li>
                 <a href="/transport" className="text-white/75 hover:text-white transition-colors">
-                  Getting around
+                  {c.gettingAround}
                 </a>
               </li>
               {PUBLIC_AUTH_UI && (
@@ -201,37 +206,42 @@ function FooterBar() {
                     rel="nofollow"
                     className="text-white/75 hover:text-white transition-colors"
                   >
-                    My account
+                    {c.myAccount}
                   </a>
                 </li>
               )}
             </ul>
           </nav>
 
-          <nav aria-label="Quick links">
-            <p className="font-semibold text-white mb-4">Quick Links</p>
+          <nav aria-label={c.quickAria}>
+            <p className="font-semibold text-white mb-4">{c.quickLinks}</p>
             <ul className="space-y-2.5">
-              <li>
-                <a href="/visa-guide" className="text-white/75 hover:text-white transition-colors">
-                  Visa Guide
-                </a>
-              </li>
+              {lang === "en" && (
+                <li>
+                  <a
+                    href="/visa-guide"
+                    className="text-white/75 hover:text-white transition-colors"
+                  >
+                    {c.visaGuide}
+                  </a>
+                </li>
+              )}
               <li>
                 <a
                   href="/indonesia-travel-costs"
                   className="text-white/75 hover:text-white transition-colors"
                 >
-                  Travel Costs
+                  {c.travelCosts}
                 </a>
               </li>
               <li>
                 <a href="/privacy" className="text-white/75 hover:text-white transition-colors">
-                  Privacy
+                  {c.privacy}
                 </a>
               </li>
               <li>
                 <a href="/terms" className="text-white/75 hover:text-white transition-colors">
-                  Terms
+                  {c.terms}
                 </a>
               </li>
               <li>
@@ -240,7 +250,7 @@ function FooterBar() {
                   onClick={() => openCookieSettings()}
                   className="text-white/75 hover:text-white transition-colors"
                 >
-                  Cookie settings
+                  {c.cookieSettings}
                 </button>
               </li>
               <li>
@@ -256,30 +266,23 @@ function FooterBar() {
                       type="button"
                       className="text-white/75 hover:text-white transition-colors"
                     >
-                      Contact
+                      {c.contact}
                     </button>
                   </DialogTrigger>
                   <DialogContent className="sm:max-w-md">
                     {status === "done" ? (
                       <>
                         <DialogHeader>
-                          <DialogTitle className="sr-only">Message sent</DialogTitle>
-                          <DialogDescription className="sr-only">
-                            Your message has been received.
-                          </DialogDescription>
+                          <DialogTitle className="sr-only">{c.msgSent}</DialogTitle>
+                          <DialogDescription className="sr-only">{c.msgReceived}</DialogDescription>
                         </DialogHeader>
-                        <div className="py-6 text-center text-base text-foreground">
-                          Thanks for reaching out, we'll get back to you soon. 💚
-                        </div>
+                        <div className="py-6 text-center text-base text-foreground">{c.thanks}</div>
                       </>
                     ) : (
                       <>
                         <DialogHeader>
-                          <DialogTitle>Write to the founder</DialogTitle>
-                          <DialogDescription>
-                            Ideas, feedback, or want to support the project? Drop a note: it goes
-                            straight to the founder.
-                          </DialogDescription>
+                          <DialogTitle>{c.writeFounder}</DialogTitle>
+                          <DialogDescription>{c.writeFounderSub}</DialogDescription>
                         </DialogHeader>
 
                         <form onSubmit={onSubmit} noValidate className="flex flex-col gap-3 pt-2">
@@ -314,8 +317,8 @@ function FooterBar() {
                               value={name}
                               onChange={(e) => setName(e.target.value)}
                               onBlur={() => setTouched((t) => ({ ...t, name: true }))}
-                              placeholder="Your name"
-                              aria-label="Your name"
+                              placeholder={c.yourName}
+                              aria-label={c.yourName}
                               aria-invalid={(touched.name && !!nameError) || undefined}
                               className={`w-full px-4 py-2.5 rounded-md border bg-background text-sm outline-none focus:ring-2 focus:ring-ring ${
                                 touched.name && nameError
@@ -341,8 +344,8 @@ function FooterBar() {
                               value={contactEmail}
                               onChange={(e) => setContactEmail(e.target.value)}
                               onBlur={() => setTouched((t) => ({ ...t, email: true }))}
-                              placeholder="Your email"
-                              aria-label="Your email"
+                              placeholder={c.yourEmail}
+                              aria-label={c.yourEmail}
                               aria-invalid={(touched.email && !!emailError) || undefined}
                               className={`w-full px-4 py-2.5 rounded-md border bg-background text-sm outline-none focus:ring-2 focus:ring-ring ${
                                 touched.email && emailError
@@ -366,8 +369,8 @@ function FooterBar() {
                               value={msg}
                               onChange={(e) => setMsg(e.target.value)}
                               onBlur={() => setTouched((t) => ({ ...t, msg: true }))}
-                              placeholder="Your message…"
-                              aria-label="Your message"
+                              placeholder={c.yourMessagePh}
+                              aria-label={c.yourMessage}
                               aria-invalid={(touched.msg && !!msgError) || undefined}
                               className={`w-full px-4 py-2.5 rounded-md border bg-background text-sm outline-none focus:ring-2 focus:ring-ring resize-none ${
                                 touched.msg && msgError ? "border-red-500 ring-1 ring-red-400" : ""
@@ -396,7 +399,7 @@ function FooterBar() {
                             className="mt-1 px-5 py-2.5 rounded-md font-semibold text-white text-sm transition-opacity hover:opacity-90 disabled:opacity-70"
                             style={{ backgroundColor: "var(--blue-bright)" }}
                           >
-                            {status === "loading" ? "Sending…" : "Send message"}
+                            {status === "loading" ? c.sending : c.send}
                           </button>
                         </form>
                       </>
@@ -409,7 +412,7 @@ function FooterBar() {
                   href="https://www.instagram.com/exploreindonesia_ai/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Follow ExploreIndonesia.ai on Instagram"
+                  aria-label={c.instagramAria}
                   className="inline-flex items-center gap-2 text-white/75 hover:text-white transition-colors"
                 >
                   <Instagram className="w-4 h-4" aria-hidden="true" />
@@ -421,7 +424,10 @@ function FooterBar() {
         </div>
 
         <p className="mt-10 pt-6 border-t border-white/10 text-xs text-white/70 leading-relaxed">
-          {(settings?.footerText ?? `© ${new Date().getFullYear()} exploreindonesia.ai`)
+          {(lang === "id"
+            ? `© ${new Date().getFullYear()} ExploreIndonesia.ai · Itinerary perjalanan dan panduan pemesanan di Indonesia · Pengungkapan afiliasi: sebagian tautan di situs ini adalah tautan afiliasi.`
+            : (settings?.footerText ?? `© ${new Date().getFullYear()} exploreindonesia.ai`)
+          )
             .replace(/\s*We may earn a commission[^.]*\.\s*/gi, " ")
             .replace(/\s+/g, " ")
             .trim()}
