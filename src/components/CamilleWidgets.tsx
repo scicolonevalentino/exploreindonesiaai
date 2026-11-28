@@ -5,14 +5,16 @@
 //   It is functional and sets no cookies, but its floating bar covers the
 //   cookie banner buttons on mobile, so it only loads once the visitor has made
 //   a consent decision (any decision, accept or reject).
-// - Pretrip planner: loaded on trip articles (/trips/* and /id/trips/*). It
+// - Pretrip planner: rule in src/lib/pretrip-rule.ts (landing-page only until
+//   2026-12-25 because of experiment lock E-20261126-03; per route after). It
 //   mounts into [data-camille-pretrip] and no-ops elsewhere; not consent-gated.
 // Each script is injected at most once per page load; visibility is toggled
 // per route with a class on <html>.
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useRouterState } from "@tanstack/react-router";
 import { hasConsentDecision, onConsentChange } from "@/lib/consent";
+import { shouldLoadPretrip } from "@/lib/pretrip-rule";
 
 const HIDE_CLASS = "ei-hide-komo";
 const BANNER_SELECTOR = '[role="dialog"][aria-label="Cookie preferences"]';
@@ -25,10 +27,6 @@ function stripLang(p: string): string {
 function chatAllowed(pathname: string): boolean {
   const p = stripLang(pathname);
   return !(p === "/p1" || p === "/p1-home" || p.startsWith("/privacy") || p.startsWith("/terms"));
-}
-
-function isTripArticle(pathname: string): boolean {
-  return stripLang(pathname).startsWith("/trips/");
 }
 
 function injectScript(src: string) {
@@ -75,6 +73,8 @@ function labelLauncher(): () => void {
 
 export function CamilleWidgets() {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
+  // First-landing path, captured once (see pretrip-rule.ts for why it matters).
+  const landing = useRef(pathname);
   const [decided, setDecided] = useState(false);
 
   useEffect(() => {
@@ -115,7 +115,9 @@ export function CamilleWidgets() {
   }, [decided, bannerOpen, pathname]);
 
   useEffect(() => {
-    if (isTripArticle(pathname)) injectScript("https://www.camille.travel/pretrip.js");
+    if (shouldLoadPretrip(pathname, landing.current)) {
+      injectScript("https://www.camille.travel/pretrip.js");
+    }
   }, [pathname]);
 
   return (
