@@ -1038,7 +1038,7 @@ export const TRANSPORT_ROUTES: TransportRoute[] = [
         priceUsdText: "Around $5 to $15 per person (working estimate)",
         frequencyText: "Limited daily",
         bookingPartner: "12go",
-        bookingUrl: twelveGoRoute("medan/bukit-lawang"),
+        bookingUrl: TWELVEGO, // 12Go sells no shared shuttle on this route (2026-09-05 check), keep homepage
       },
     ],
     faqs: [
@@ -1094,7 +1094,7 @@ export const TRANSPORT_ROUTES: TransportRoute[] = [
         priceUsdText: "Around $3 to $20 per person (working estimate)",
         frequencyText: "Roughly hourly during the day",
         bookingPartner: "12go",
-        bookingUrl: twelveGoRoute("medan/parapat"),
+        bookingUrl: TWELVEGO, // 12Go sells only a private taxi here, not the bus/minivan described
       },
     ],
     faqs: [
