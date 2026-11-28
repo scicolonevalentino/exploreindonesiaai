@@ -14,7 +14,7 @@ export type SiteSettings = {
   defaultMetaDescription?: string;
 };
 
-export const ARTICLES_LIST_QUERY = groq`*[_type == "article" && contentStatus == "live"] | order(articleCreatedDate desc) {
+export const ARTICLES_LIST_QUERY = groq`*[_type == "article" && contentStatus == "live" && (!defined(language) || language == "en")] | order(articleCreatedDate desc) {
   _id,
   title,
   slug,
@@ -35,7 +35,7 @@ export const ARTICLES_LIST_QUERY = groq`*[_type == "article" && contentStatus ==
 }`;
 
 // Only live articles resolve: a draft or archived slug must answer 404, not 200.
-export const ARTICLE_BY_SLUG_QUERY = groq`*[_type == "article" && slug.current == $slug && contentStatus == "live"][0] {
+export const ARTICLE_BY_SLUG_QUERY = groq`*[_type == "article" && slug.current == $slug && contentStatus == "live" && (!defined(language) || language == "en")][0] {
   _id,
   _createdAt,
   _updatedAt,
@@ -63,11 +63,106 @@ export const ARTICLE_BY_SLUG_QUERY = groq`*[_type == "article" && slug.current =
   footerBanners,
   metaTitle,
   metaDescription,
-  focusKeyword
+  focusKeyword,
+  "idTwinSlug": *[
+    _type == "article" && language == "id" && contentStatus == "live"
+    && translationOf._ref == ^._id
+  ][0].slug.current
 }`;
 
 export const RELATED_ARTICLES_QUERY = groq`*[
   _type == "article"
+  && contentStatus == "live"
+  && (!defined(language) || language == "en")
+  && slug.current != $slug
+  && (
+    destinationPrimary == $destinationPrimary
+    || travelStylePrimary == $travelStylePrimary
+    || tripLengthBucket == $tripLengthBucket
+  )
+] | order(
+  select(destinationPrimary == $destinationPrimary => 0, 1) asc,
+  articleCreatedDate desc
+)[0...3] {
+  _id, title, slug, heroImage, route, tripLengthBucket,
+  destinationPrimary, travelStylePrimary, metaDescription
+}`;
+
+// ── Indonesian articles (/id/trips) ──────────────────────────
+// Indonesian itineraries are separate `article` docs with `language: "id"` and
+// `translationOf` -> the English doc. They are adapted, not literal (own slug,
+// own prices), and every English query above excludes them with
+// `(!defined(language) || language == "en")`. A twin is only linked when both
+// sides are live.
+
+export const ID_ARTICLES_LIST_QUERY = groq`*[
+  _type == "article" && language == "id" && contentStatus == "live"
+] | order(articleCreatedDate desc) {
+  _id,
+  title,
+  slug,
+  heroImage,
+  route,
+  tripLengthBucket,
+  tripLengthDays,
+  destinationPrimary,
+  destinationSecondary,
+  travelStylePrimary,
+  travelStyleSecondary,
+  travellerTypes,
+  vibe,
+  experienceTags,
+  bestSeason,
+  metaDescription,
+  articleCommercialTier
+}`;
+
+/** Count only; drives noindex and hreflang on /id and /id/trips. */
+export const ID_ARTICLES_COUNT_QUERY = groq`count(*[
+  _type == "article" && language == "id" && contentStatus == "live" && defined(slug.current)
+])`;
+
+export const ID_ARTICLE_BY_SLUG_QUERY = groq`*[
+  _type == "article" && language == "id" && slug.current == $slug && contentStatus == "live"
+][0] {
+  _id,
+  _createdAt,
+  _updatedAt,
+  articleCreatedDate,
+  language,
+  title,
+  slug,
+  heroImage,
+  intro,
+  body,
+  route,
+  tripLengthBucket,
+  tripLengthDays,
+  destinationPrimary,
+  destinationSecondary,
+  travelStylePrimary,
+  travelStyleSecondary,
+  travellerTypes,
+  vibe,
+  experienceTags,
+  bestSeason,
+  practicalInfo,
+  faq[]{ question, answer },
+  author->{ name, role, bio, sameAs, image, schemaType },
+  affiliateLinks,
+  footerBanners,
+  metaTitle,
+  metaDescription,
+  focusKeyword,
+  "enTwinSlug": *[
+    _type == "article" && _id == ^.translationOf._ref && contentStatus == "live"
+    && (!defined(language) || language == "en")
+  ][0].slug.current
+}`;
+
+export const ID_RELATED_ARTICLES_QUERY = groq`*[
+  _type == "article"
+  && language == "id"
   && contentStatus == "live"
   && slug.current != $slug
   && (
@@ -82,6 +177,19 @@ export const RELATED_ARTICLES_QUERY = groq`*[
   _id, title, slug, heroImage, route, tripLengthBucket,
   destinationPrimary, travelStylePrimary, metaDescription
 }`;
+
+/** Standalone twin lookups (EN doc id -> ID slug, ID doc id -> EN slug). */
+export const ID_TWIN_SLUG_QUERY = groq`*[
+  _type == "article" && language == "id" && contentStatus == "live" && translationOf._ref == $enId
+][0].slug.current`;
+
+export const EN_TWIN_SLUG_QUERY = groq`*[
+  _type == "article" && _id == $idId && language == "id"
+][0].translationOf->{
+  "slug": select(
+    contentStatus == "live" && (!defined(language) || language == "en") => slug.current
+  )
+}.slug`;
 
 // ── Supporting guides ────────────────────────────────────────
 // Standalone editorial pages (best-time, where-to-stay, things-to-do, decision
@@ -132,7 +240,7 @@ export const RELATED_GUIDES_QUERY = groq`*[
 
 // Itineraries a guide links to, by explicit slug list (live only).
 export const GUIDE_RELATED_TRIPS_QUERY = groq`*[
-  _type == "article" && contentStatus == "live" && slug.current in $slugs
+  _type == "article" && contentStatus == "live" && slug.current in $slugs && (!defined(language) || language == "en")
 ] {
   _id, title, slug, heroImage, route, tripLengthBucket, destinationPrimary, metaDescription
 }`;
@@ -276,6 +384,12 @@ export type ArticleAuthor = {
 };
 
 export type Article = ArticleListItem & {
+  /** Unset on English docs; "id" on Indonesian ones. */
+  language?: "en" | "id";
+  /** EN doc only: slug of the live Indonesian twin, if any. */
+  idTwinSlug?: string | null;
+  /** ID doc only: slug of the live English original, if any. */
+  enTwinSlug?: string | null;
   _createdAt?: string;
   _updatedAt?: string;
   articleCreatedDate?: string;

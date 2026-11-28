@@ -9,92 +9,45 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as VisaGuideRouteImport } from './routes/visa-guide'
-import { Route as TermsRouteImport } from './routes/terms'
-import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as PrototypeRouteImport } from './routes/prototype'
-import { Route as PrivacyRouteImport } from './routes/privacy'
-import { Route as P1HomeRouteImport } from './routes/p1-home'
-import { Route as P1RouteImport } from './routes/p1'
-import { Route as OgDotjpgRouteImport } from './routes/og[.]jpg'
-import { Route as LoginRouteImport } from './routes/login'
-import { Route as IndonesiaTravelCostsRouteImport } from './routes/indonesia-travel-costs'
-import { Route as ConnectRouteImport } from './routes/connect'
-import { Route as AccountRouteImport } from './routes/account'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as TripsIndexRouteImport } from './routes/trips.index'
-import { Route as TransportIndexRouteImport } from './routes/transport.index'
-import { Route as DestinationsIndexRouteImport } from './routes/destinations.index'
-import { Route as TripsSlugRouteImport } from './routes/trips.$slug'
-import { Route as TransportRouteRouteImport } from './routes/transport.$route'
-import { Route as OauthTokenRouteImport } from './routes/oauth.token'
-import { Route as OauthRegisterRouteImport } from './routes/oauth.register'
-import { Route as OauthOtpRouteImport } from './routes/oauth.otp'
-import { Route as OauthAuthorizeRouteImport } from './routes/oauth.authorize'
-import { Route as DestinationsDestinationRouteImport } from './routes/destinations.$destination'
-import { Route as AuthCallbackRouteImport } from './routes/auth.callback'
-import { Route as ApiMcpRouteImport } from './routes/api/mcp'
-import { Route as DotwellKnownOauthProtectedResourceRouteImport } from './routes/[.]well-known.oauth-protected-resource'
+import { Route as AccountRouteImport } from './routes/account'
+import { Route as ConnectRouteImport } from './routes/connect'
+import { Route as IndonesiaTravelCostsRouteImport } from './routes/indonesia-travel-costs'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as OgDotjpgRouteImport } from './routes/og[.]jpg'
+import { Route as P1RouteImport } from './routes/p1'
+import { Route as P1HomeRouteImport } from './routes/p1-home'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as PrototypeRouteImport } from './routes/prototype'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as TermsRouteImport } from './routes/terms'
+import { Route as VisaGuideRouteImport } from './routes/visa-guide'
 import { Route as DotwellKnownOauthAuthorizationServerRouteImport } from './routes/[.]well-known.oauth-authorization-server'
-import { Route as DestinationsDestinationSlugRouteImport } from './routes/destinations.$destination_.$slug'
-import { Route as ApiPublicMatchTripRouteImport } from './routes/api/public/match-trip'
-import { Route as ApiPublicLinkHealthRouteImport } from './routes/api/public/link-health'
-import { Route as ApiPublicBuildTripRouteImport } from './routes/api/public/build-trip'
+import { Route as DotwellKnownOauthProtectedResourceRouteImport } from './routes/[.]well-known.oauth-protected-resource'
+import { Route as ApiMcpRouteImport } from './routes/api/mcp'
+import { Route as AuthCallbackRouteImport } from './routes/auth.callback'
+import { Route as DestinationsIndexRouteImport } from './routes/destinations.index'
+import { Route as DestinationsDestinationRouteImport } from './routes/destinations.$destination'
+import { Route as IdIndexRouteImport } from './routes/id.index'
+import { Route as OauthAuthorizeRouteImport } from './routes/oauth.authorize'
+import { Route as OauthOtpRouteImport } from './routes/oauth.otp'
+import { Route as OauthRegisterRouteImport } from './routes/oauth.register'
+import { Route as OauthTokenRouteImport } from './routes/oauth.token'
+import { Route as TransportIndexRouteImport } from './routes/transport.index'
+import { Route as TransportRouteRouteImport } from './routes/transport.$route'
+import { Route as TripsIndexRouteImport } from './routes/trips.index'
+import { Route as TripsSlugRouteImport } from './routes/trips.$slug'
 import { Route as ApiAccountDeleteRouteImport } from './routes/api/account/delete'
+import { Route as ApiPublicBuildTripRouteImport } from './routes/api/public/build-trip'
+import { Route as ApiPublicLinkHealthRouteImport } from './routes/api/public/link-health'
+import { Route as ApiPublicMatchTripRouteImport } from './routes/api/public/match-trip'
+import { Route as DestinationsDestinationSlugRouteImport } from './routes/destinations.$destination_.$slug'
+import { Route as IdTripsIndexRouteImport } from './routes/id.trips.index'
+import { Route as IdTripsSlugRouteImport } from './routes/id.trips.$slug'
 
-const VisaGuideRoute = VisaGuideRouteImport.update({
-  id: '/visa-guide',
-  path: '/visa-guide',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const TermsRoute = TermsRouteImport.update({
-  id: '/terms',
-  path: '/terms',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
-  id: '/sitemap.xml',
-  path: '/sitemap.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PrototypeRoute = PrototypeRouteImport.update({
-  id: '/prototype',
-  path: '/prototype',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PrivacyRoute = PrivacyRouteImport.update({
-  id: '/privacy',
-  path: '/privacy',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const P1HomeRoute = P1HomeRouteImport.update({
-  id: '/p1-home',
-  path: '/p1-home',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const P1Route = P1RouteImport.update({
-  id: '/p1',
-  path: '/p1',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const OgDotjpgRoute = OgDotjpgRouteImport.update({
-  id: '/og.jpg',
-  path: '/og.jpg',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LoginRoute = LoginRouteImport.update({
-  id: '/login',
-  path: '/login',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const IndonesiaTravelCostsRoute = IndonesiaTravelCostsRouteImport.update({
-  id: '/indonesia-travel-costs',
-  path: '/indonesia-travel-costs',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ConnectRoute = ConnectRouteImport.update({
-  id: '/connect',
-  path: '/connect',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AccountRoute = AccountRouteImport.update({
@@ -102,59 +55,76 @@ const AccountRoute = AccountRouteImport.update({
   path: '/account',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ConnectRoute = ConnectRouteImport.update({
+  id: '/connect',
+  path: '/connect',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TripsIndexRoute = TripsIndexRouteImport.update({
-  id: '/trips/',
-  path: '/trips/',
+const IndonesiaTravelCostsRoute = IndonesiaTravelCostsRouteImport.update({
+  id: '/indonesia-travel-costs',
+  path: '/indonesia-travel-costs',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TransportIndexRoute = TransportIndexRouteImport.update({
-  id: '/transport/',
-  path: '/transport/',
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DestinationsIndexRoute = DestinationsIndexRouteImport.update({
-  id: '/destinations/',
-  path: '/destinations/',
+const OgDotjpgRoute = OgDotjpgRouteImport.update({
+  id: '/og.jpg',
+  path: '/og.jpg',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TripsSlugRoute = TripsSlugRouteImport.update({
-  id: '/trips/$slug',
-  path: '/trips/$slug',
+const P1Route = P1RouteImport.update({
+  id: '/p1',
+  path: '/p1',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TransportRouteRoute = TransportRouteRouteImport.update({
-  id: '/transport/$route',
-  path: '/transport/$route',
+const P1HomeRoute = P1HomeRouteImport.update({
+  id: '/p1-home',
+  path: '/p1-home',
   getParentRoute: () => rootRouteImport,
 } as any)
-const OauthTokenRoute = OauthTokenRouteImport.update({
-  id: '/oauth/token',
-  path: '/oauth/token',
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
-const OauthRegisterRoute = OauthRegisterRouteImport.update({
-  id: '/oauth/register',
-  path: '/oauth/register',
+const PrototypeRoute = PrototypeRouteImport.update({
+  id: '/prototype',
+  path: '/prototype',
   getParentRoute: () => rootRouteImport,
 } as any)
-const OauthOtpRoute = OauthOtpRouteImport.update({
-  id: '/oauth/otp',
-  path: '/oauth/otp',
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
-const OauthAuthorizeRoute = OauthAuthorizeRouteImport.update({
-  id: '/oauth/authorize',
-  path: '/oauth/authorize',
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DestinationsDestinationRoute = DestinationsDestinationRouteImport.update({
-  id: '/destinations/$destination',
-  path: '/destinations/$destination',
+const VisaGuideRoute = VisaGuideRouteImport.update({
+  id: '/visa-guide',
+  path: '/visa-guide',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DotwellKnownOauthAuthorizationServerRoute =
+  DotwellKnownOauthAuthorizationServerRouteImport.update({
+    id: '/.well-known/oauth-authorization-server',
+    path: '/.well-known/oauth-authorization-server',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const DotwellKnownOauthProtectedResourceRoute =
+  DotwellKnownOauthProtectedResourceRouteImport.update({
+    id: '/.well-known/oauth-protected-resource',
+    path: '/.well-known/oauth-protected-resource',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiMcpRoute = ApiMcpRouteImport.update({
+  id: '/api/mcp',
+  path: '/api/mcp',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AuthCallbackRoute = AuthCallbackRouteImport.update({
@@ -162,37 +132,64 @@ const AuthCallbackRoute = AuthCallbackRouteImport.update({
   path: '/auth/callback',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiMcpRoute = ApiMcpRouteImport.update({
-  id: '/api/mcp',
-  path: '/api/mcp',
+const DestinationsIndexRoute = DestinationsIndexRouteImport.update({
+  id: '/destinations/',
+  path: '/destinations/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DotwellKnownOauthProtectedResourceRoute =
-  DotwellKnownOauthProtectedResourceRouteImport.update({
-    id: '/.well-known/oauth-protected-resource',
-    path: '/.well-known/oauth-protected-resource',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const DotwellKnownOauthAuthorizationServerRoute =
-  DotwellKnownOauthAuthorizationServerRouteImport.update({
-    id: '/.well-known/oauth-authorization-server',
-    path: '/.well-known/oauth-authorization-server',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const DestinationsDestinationSlugRoute =
-  DestinationsDestinationSlugRouteImport.update({
-    id: '/destinations/$destination_/$slug',
-    path: '/destinations/$destination/$slug',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiPublicMatchTripRoute = ApiPublicMatchTripRouteImport.update({
-  id: '/api/public/match-trip',
-  path: '/api/public/match-trip',
+const DestinationsDestinationRoute = DestinationsDestinationRouteImport.update({
+  id: '/destinations/$destination',
+  path: '/destinations/$destination',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiPublicLinkHealthRoute = ApiPublicLinkHealthRouteImport.update({
-  id: '/api/public/link-health',
-  path: '/api/public/link-health',
+const IdIndexRoute = IdIndexRouteImport.update({
+  id: '/id/',
+  path: '/id/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OauthAuthorizeRoute = OauthAuthorizeRouteImport.update({
+  id: '/oauth/authorize',
+  path: '/oauth/authorize',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OauthOtpRoute = OauthOtpRouteImport.update({
+  id: '/oauth/otp',
+  path: '/oauth/otp',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OauthRegisterRoute = OauthRegisterRouteImport.update({
+  id: '/oauth/register',
+  path: '/oauth/register',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OauthTokenRoute = OauthTokenRouteImport.update({
+  id: '/oauth/token',
+  path: '/oauth/token',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TransportIndexRoute = TransportIndexRouteImport.update({
+  id: '/transport/',
+  path: '/transport/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TransportRouteRoute = TransportRouteRouteImport.update({
+  id: '/transport/$route',
+  path: '/transport/$route',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TripsIndexRoute = TripsIndexRouteImport.update({
+  id: '/trips/',
+  path: '/trips/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TripsSlugRoute = TripsSlugRouteImport.update({
+  id: '/trips/$slug',
+  path: '/trips/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAccountDeleteRoute = ApiAccountDeleteRouteImport.update({
+  id: '/api/account/delete',
+  path: '/api/account/delete',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiPublicBuildTripRoute = ApiPublicBuildTripRouteImport.update({
@@ -200,9 +197,30 @@ const ApiPublicBuildTripRoute = ApiPublicBuildTripRouteImport.update({
   path: '/api/public/build-trip',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiAccountDeleteRoute = ApiAccountDeleteRouteImport.update({
-  id: '/api/account/delete',
-  path: '/api/account/delete',
+const ApiPublicLinkHealthRoute = ApiPublicLinkHealthRouteImport.update({
+  id: '/api/public/link-health',
+  path: '/api/public/link-health',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicMatchTripRoute = ApiPublicMatchTripRouteImport.update({
+  id: '/api/public/match-trip',
+  path: '/api/public/match-trip',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DestinationsDestinationSlugRoute =
+  DestinationsDestinationSlugRouteImport.update({
+    id: '/destinations/$destination_/$slug',
+    path: '/destinations/$destination/$slug',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const IdTripsIndexRoute = IdTripsIndexRouteImport.update({
+  id: '/id/trips/',
+  path: '/id/trips/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IdTripsSlugRoute = IdTripsSlugRouteImport.update({
+  id: '/id/trips/$slug',
+  path: '/id/trips/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -232,6 +250,7 @@ export interface FileRoutesByFullPath {
   '/transport/$route': typeof TransportRouteRoute
   '/trips/$slug': typeof TripsSlugRoute
   '/destinations/': typeof DestinationsIndexRoute
+  '/id/': typeof IdIndexRoute
   '/transport/': typeof TransportIndexRoute
   '/trips/': typeof TripsIndexRoute
   '/api/account/delete': typeof ApiAccountDeleteRoute
@@ -239,6 +258,8 @@ export interface FileRoutesByFullPath {
   '/api/public/link-health': typeof ApiPublicLinkHealthRoute
   '/api/public/match-trip': typeof ApiPublicMatchTripRoute
   '/destinations/$destination/$slug': typeof DestinationsDestinationSlugRoute
+  '/id/trips/$slug': typeof IdTripsSlugRoute
+  '/id/trips/': typeof IdTripsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -266,6 +287,7 @@ export interface FileRoutesByTo {
   '/transport/$route': typeof TransportRouteRoute
   '/trips/$slug': typeof TripsSlugRoute
   '/destinations': typeof DestinationsIndexRoute
+  '/id': typeof IdIndexRoute
   '/transport': typeof TransportIndexRoute
   '/trips': typeof TripsIndexRoute
   '/api/account/delete': typeof ApiAccountDeleteRoute
@@ -273,6 +295,8 @@ export interface FileRoutesByTo {
   '/api/public/link-health': typeof ApiPublicLinkHealthRoute
   '/api/public/match-trip': typeof ApiPublicMatchTripRoute
   '/destinations/$destination/$slug': typeof DestinationsDestinationSlugRoute
+  '/id/trips/$slug': typeof IdTripsSlugRoute
+  '/id/trips': typeof IdTripsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -301,6 +325,7 @@ export interface FileRoutesById {
   '/transport/$route': typeof TransportRouteRoute
   '/trips/$slug': typeof TripsSlugRoute
   '/destinations/': typeof DestinationsIndexRoute
+  '/id/': typeof IdIndexRoute
   '/transport/': typeof TransportIndexRoute
   '/trips/': typeof TripsIndexRoute
   '/api/account/delete': typeof ApiAccountDeleteRoute
@@ -308,6 +333,8 @@ export interface FileRoutesById {
   '/api/public/link-health': typeof ApiPublicLinkHealthRoute
   '/api/public/match-trip': typeof ApiPublicMatchTripRoute
   '/destinations/$destination_/$slug': typeof DestinationsDestinationSlugRoute
+  '/id/trips/$slug': typeof IdTripsSlugRoute
+  '/id/trips/': typeof IdTripsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -337,6 +364,7 @@ export interface FileRouteTypes {
     | '/transport/$route'
     | '/trips/$slug'
     | '/destinations/'
+    | '/id/'
     | '/transport/'
     | '/trips/'
     | '/api/account/delete'
@@ -344,6 +372,8 @@ export interface FileRouteTypes {
     | '/api/public/link-health'
     | '/api/public/match-trip'
     | '/destinations/$destination/$slug'
+    | '/id/trips/$slug'
+    | '/id/trips/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -371,6 +401,7 @@ export interface FileRouteTypes {
     | '/transport/$route'
     | '/trips/$slug'
     | '/destinations'
+    | '/id'
     | '/transport'
     | '/trips'
     | '/api/account/delete'
@@ -378,6 +409,8 @@ export interface FileRouteTypes {
     | '/api/public/link-health'
     | '/api/public/match-trip'
     | '/destinations/$destination/$slug'
+    | '/id/trips/$slug'
+    | '/id/trips'
   id:
     | '__root__'
     | '/'
@@ -405,6 +438,7 @@ export interface FileRouteTypes {
     | '/transport/$route'
     | '/trips/$slug'
     | '/destinations/'
+    | '/id/'
     | '/transport/'
     | '/trips/'
     | '/api/account/delete'
@@ -412,6 +446,8 @@ export interface FileRouteTypes {
     | '/api/public/link-health'
     | '/api/public/match-trip'
     | '/destinations/$destination_/$slug'
+    | '/id/trips/$slug'
+    | '/id/trips/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -440,6 +476,7 @@ export interface RootRouteChildren {
   TransportRouteRoute: typeof TransportRouteRoute
   TripsSlugRoute: typeof TripsSlugRoute
   DestinationsIndexRoute: typeof DestinationsIndexRoute
+  IdIndexRoute: typeof IdIndexRoute
   TransportIndexRoute: typeof TransportIndexRoute
   TripsIndexRoute: typeof TripsIndexRoute
   ApiAccountDeleteRoute: typeof ApiAccountDeleteRoute
@@ -447,85 +484,17 @@ export interface RootRouteChildren {
   ApiPublicLinkHealthRoute: typeof ApiPublicLinkHealthRoute
   ApiPublicMatchTripRoute: typeof ApiPublicMatchTripRoute
   DestinationsDestinationSlugRoute: typeof DestinationsDestinationSlugRoute
+  IdTripsSlugRoute: typeof IdTripsSlugRoute
+  IdTripsIndexRoute: typeof IdTripsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/visa-guide': {
-      id: '/visa-guide'
-      path: '/visa-guide'
-      fullPath: '/visa-guide'
-      preLoaderRoute: typeof VisaGuideRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/terms': {
-      id: '/terms'
-      path: '/terms'
-      fullPath: '/terms'
-      preLoaderRoute: typeof TermsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap.xml': {
-      id: '/sitemap.xml'
-      path: '/sitemap.xml'
-      fullPath: '/sitemap.xml'
-      preLoaderRoute: typeof SitemapDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/prototype': {
-      id: '/prototype'
-      path: '/prototype'
-      fullPath: '/prototype'
-      preLoaderRoute: typeof PrototypeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/privacy': {
-      id: '/privacy'
-      path: '/privacy'
-      fullPath: '/privacy'
-      preLoaderRoute: typeof PrivacyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/p1-home': {
-      id: '/p1-home'
-      path: '/p1-home'
-      fullPath: '/p1-home'
-      preLoaderRoute: typeof P1HomeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/p1': {
-      id: '/p1'
-      path: '/p1'
-      fullPath: '/p1'
-      preLoaderRoute: typeof P1RouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/og.jpg': {
-      id: '/og.jpg'
-      path: '/og.jpg'
-      fullPath: '/og.jpg'
-      preLoaderRoute: typeof OgDotjpgRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/login': {
-      id: '/login'
-      path: '/login'
-      fullPath: '/login'
-      preLoaderRoute: typeof LoginRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/indonesia-travel-costs': {
-      id: '/indonesia-travel-costs'
-      path: '/indonesia-travel-costs'
-      fullPath: '/indonesia-travel-costs'
-      preLoaderRoute: typeof IndonesiaTravelCostsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/connect': {
-      id: '/connect'
-      path: '/connect'
-      fullPath: '/connect'
-      preLoaderRoute: typeof ConnectRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/account': {
@@ -535,102 +504,81 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AccountRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/connect': {
+      id: '/connect'
+      path: '/connect'
+      fullPath: '/connect'
+      preLoaderRoute: typeof ConnectRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/trips/': {
-      id: '/trips/'
-      path: '/trips'
-      fullPath: '/trips/'
-      preLoaderRoute: typeof TripsIndexRouteImport
+    '/indonesia-travel-costs': {
+      id: '/indonesia-travel-costs'
+      path: '/indonesia-travel-costs'
+      fullPath: '/indonesia-travel-costs'
+      preLoaderRoute: typeof IndonesiaTravelCostsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/transport/': {
-      id: '/transport/'
-      path: '/transport'
-      fullPath: '/transport/'
-      preLoaderRoute: typeof TransportIndexRouteImport
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/destinations/': {
-      id: '/destinations/'
-      path: '/destinations'
-      fullPath: '/destinations/'
-      preLoaderRoute: typeof DestinationsIndexRouteImport
+    '/og.jpg': {
+      id: '/og.jpg'
+      path: '/og.jpg'
+      fullPath: '/og.jpg'
+      preLoaderRoute: typeof OgDotjpgRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/trips/$slug': {
-      id: '/trips/$slug'
-      path: '/trips/$slug'
-      fullPath: '/trips/$slug'
-      preLoaderRoute: typeof TripsSlugRouteImport
+    '/p1': {
+      id: '/p1'
+      path: '/p1'
+      fullPath: '/p1'
+      preLoaderRoute: typeof P1RouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/transport/$route': {
-      id: '/transport/$route'
-      path: '/transport/$route'
-      fullPath: '/transport/$route'
-      preLoaderRoute: typeof TransportRouteRouteImport
+    '/p1-home': {
+      id: '/p1-home'
+      path: '/p1-home'
+      fullPath: '/p1-home'
+      preLoaderRoute: typeof P1HomeRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/oauth/token': {
-      id: '/oauth/token'
-      path: '/oauth/token'
-      fullPath: '/oauth/token'
-      preLoaderRoute: typeof OauthTokenRouteImport
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/oauth/register': {
-      id: '/oauth/register'
-      path: '/oauth/register'
-      fullPath: '/oauth/register'
-      preLoaderRoute: typeof OauthRegisterRouteImport
+    '/prototype': {
+      id: '/prototype'
+      path: '/prototype'
+      fullPath: '/prototype'
+      preLoaderRoute: typeof PrototypeRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/oauth/otp': {
-      id: '/oauth/otp'
-      path: '/oauth/otp'
-      fullPath: '/oauth/otp'
-      preLoaderRoute: typeof OauthOtpRouteImport
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/oauth/authorize': {
-      id: '/oauth/authorize'
-      path: '/oauth/authorize'
-      fullPath: '/oauth/authorize'
-      preLoaderRoute: typeof OauthAuthorizeRouteImport
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/destinations/$destination': {
-      id: '/destinations/$destination'
-      path: '/destinations/$destination'
-      fullPath: '/destinations/$destination'
-      preLoaderRoute: typeof DestinationsDestinationRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/auth/callback': {
-      id: '/auth/callback'
-      path: '/auth/callback'
-      fullPath: '/auth/callback'
-      preLoaderRoute: typeof AuthCallbackRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/mcp': {
-      id: '/api/mcp'
-      path: '/api/mcp'
-      fullPath: '/api/mcp'
-      preLoaderRoute: typeof ApiMcpRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/.well-known/oauth-protected-resource': {
-      id: '/.well-known/oauth-protected-resource'
-      path: '/.well-known/oauth-protected-resource'
-      fullPath: '/.well-known/oauth-protected-resource'
-      preLoaderRoute: typeof DotwellKnownOauthProtectedResourceRouteImport
+    '/visa-guide': {
+      id: '/visa-guide'
+      path: '/visa-guide'
+      fullPath: '/visa-guide'
+      preLoaderRoute: typeof VisaGuideRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/.well-known/oauth-authorization-server': {
@@ -640,25 +588,109 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DotwellKnownOauthAuthorizationServerRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/destinations/$destination_/$slug': {
-      id: '/destinations/$destination_/$slug'
-      path: '/destinations/$destination/$slug'
-      fullPath: '/destinations/$destination/$slug'
-      preLoaderRoute: typeof DestinationsDestinationSlugRouteImport
+    '/.well-known/oauth-protected-resource': {
+      id: '/.well-known/oauth-protected-resource'
+      path: '/.well-known/oauth-protected-resource'
+      fullPath: '/.well-known/oauth-protected-resource'
+      preLoaderRoute: typeof DotwellKnownOauthProtectedResourceRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/public/match-trip': {
-      id: '/api/public/match-trip'
-      path: '/api/public/match-trip'
-      fullPath: '/api/public/match-trip'
-      preLoaderRoute: typeof ApiPublicMatchTripRouteImport
+    '/api/mcp': {
+      id: '/api/mcp'
+      path: '/api/mcp'
+      fullPath: '/api/mcp'
+      preLoaderRoute: typeof ApiMcpRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/public/link-health': {
-      id: '/api/public/link-health'
-      path: '/api/public/link-health'
-      fullPath: '/api/public/link-health'
-      preLoaderRoute: typeof ApiPublicLinkHealthRouteImport
+    '/auth/callback': {
+      id: '/auth/callback'
+      path: '/auth/callback'
+      fullPath: '/auth/callback'
+      preLoaderRoute: typeof AuthCallbackRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/destinations/': {
+      id: '/destinations/'
+      path: '/destinations'
+      fullPath: '/destinations/'
+      preLoaderRoute: typeof DestinationsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/destinations/$destination': {
+      id: '/destinations/$destination'
+      path: '/destinations/$destination'
+      fullPath: '/destinations/$destination'
+      preLoaderRoute: typeof DestinationsDestinationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/id/': {
+      id: '/id/'
+      path: '/id'
+      fullPath: '/id/'
+      preLoaderRoute: typeof IdIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/oauth/authorize': {
+      id: '/oauth/authorize'
+      path: '/oauth/authorize'
+      fullPath: '/oauth/authorize'
+      preLoaderRoute: typeof OauthAuthorizeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/oauth/otp': {
+      id: '/oauth/otp'
+      path: '/oauth/otp'
+      fullPath: '/oauth/otp'
+      preLoaderRoute: typeof OauthOtpRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/oauth/register': {
+      id: '/oauth/register'
+      path: '/oauth/register'
+      fullPath: '/oauth/register'
+      preLoaderRoute: typeof OauthRegisterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/oauth/token': {
+      id: '/oauth/token'
+      path: '/oauth/token'
+      fullPath: '/oauth/token'
+      preLoaderRoute: typeof OauthTokenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/transport/': {
+      id: '/transport/'
+      path: '/transport'
+      fullPath: '/transport/'
+      preLoaderRoute: typeof TransportIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/transport/$route': {
+      id: '/transport/$route'
+      path: '/transport/$route'
+      fullPath: '/transport/$route'
+      preLoaderRoute: typeof TransportRouteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/trips/': {
+      id: '/trips/'
+      path: '/trips'
+      fullPath: '/trips/'
+      preLoaderRoute: typeof TripsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/trips/$slug': {
+      id: '/trips/$slug'
+      path: '/trips/$slug'
+      fullPath: '/trips/$slug'
+      preLoaderRoute: typeof TripsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/account/delete': {
+      id: '/api/account/delete'
+      path: '/api/account/delete'
+      fullPath: '/api/account/delete'
+      preLoaderRoute: typeof ApiAccountDeleteRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/public/build-trip': {
@@ -668,11 +700,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiPublicBuildTripRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/account/delete': {
-      id: '/api/account/delete'
-      path: '/api/account/delete'
-      fullPath: '/api/account/delete'
-      preLoaderRoute: typeof ApiAccountDeleteRouteImport
+    '/api/public/link-health': {
+      id: '/api/public/link-health'
+      path: '/api/public/link-health'
+      fullPath: '/api/public/link-health'
+      preLoaderRoute: typeof ApiPublicLinkHealthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/match-trip': {
+      id: '/api/public/match-trip'
+      path: '/api/public/match-trip'
+      fullPath: '/api/public/match-trip'
+      preLoaderRoute: typeof ApiPublicMatchTripRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/destinations/$destination_/$slug': {
+      id: '/destinations/$destination_/$slug'
+      path: '/destinations/$destination/$slug'
+      fullPath: '/destinations/$destination/$slug'
+      preLoaderRoute: typeof DestinationsDestinationSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/id/trips/': {
+      id: '/id/trips/'
+      path: '/id/trips'
+      fullPath: '/id/trips/'
+      preLoaderRoute: typeof IdTripsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/id/trips/$slug': {
+      id: '/id/trips/$slug'
+      path: '/id/trips/$slug'
+      fullPath: '/id/trips/$slug'
+      preLoaderRoute: typeof IdTripsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -706,6 +766,7 @@ const rootRouteChildren: RootRouteChildren = {
   TransportRouteRoute: TransportRouteRoute,
   TripsSlugRoute: TripsSlugRoute,
   DestinationsIndexRoute: DestinationsIndexRoute,
+  IdIndexRoute: IdIndexRoute,
   TransportIndexRoute: TransportIndexRoute,
   TripsIndexRoute: TripsIndexRoute,
   ApiAccountDeleteRoute: ApiAccountDeleteRoute,
@@ -713,6 +774,8 @@ const rootRouteChildren: RootRouteChildren = {
   ApiPublicLinkHealthRoute: ApiPublicLinkHealthRoute,
   ApiPublicMatchTripRoute: ApiPublicMatchTripRoute,
   DestinationsDestinationSlugRoute: DestinationsDestinationSlugRoute,
+  IdTripsSlugRoute: IdTripsSlugRoute,
+  IdTripsIndexRoute: IdTripsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

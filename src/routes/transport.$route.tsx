@@ -22,7 +22,7 @@ type RelatedTrip = {
   heroImage?: SanityImage;
 };
 const RELATED_TRIPS_QUERY = groq`*[
-  _type == "article" && contentStatus == "live" && slug.current in $slugs
+  _type == "article" && contentStatus == "live" && slug.current in $slugs && (!defined(language) || language == "en")
 ]{ _id, title, slug, heroImage }`;
 
 type LoaderData = {

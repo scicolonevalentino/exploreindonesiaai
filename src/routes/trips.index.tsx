@@ -16,6 +16,7 @@ import {
   labelFor,
   type ArticleListItem,
 } from "@/lib/sanity-queries";
+import { LanguageSwitch } from "@/components/LanguageSwitch";
 import { DESTINATION_CONTENT } from "@/data/destinations";
 import { socialImageMeta } from "@/lib/og";
 
@@ -258,9 +259,12 @@ function TripsInner() {
           <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/40 to-black/80" />
         )}
         <div className="relative z-10 mx-auto max-w-7xl">
-          <Link to="/" className="text-sm text-white/70 hover:text-white">
-            ← Home
-          </Link>
+          <div className="flex items-center justify-between gap-3">
+            <Link to="/" className="text-sm text-white/70 hover:text-white">
+              ← Home
+            </Link>
+            <LanguageSwitch current="en" href="/id/trips" />
+          </div>
           {/* GSC 2026-09-14: the H1 said "Explore all trips" — no "Indonesia",
               no "itineraries" — while the hub sat at position 58 for its own
               category term. The count is read off the live list rather than

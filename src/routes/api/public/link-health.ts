@@ -228,7 +228,7 @@ async function pool<T, R>(
 
 async function runAudit() {
   const articles = await sanity.fetch<Array<Record<string, unknown>>>(
-    `*[_type == "article"]{_id, title, "slug": slug.current, affiliateLinks, body}`,
+    `*[_type == "article" && (!defined(language) || language == "en")]{_id, title, "slug": slug.current, affiliateLinks, body}`,
   );
   const all: Link[] = [];
   for (const a of articles) all.push(...extractLinks(a));

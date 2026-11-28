@@ -14,6 +14,36 @@ type SitemapArticle = {
   destinationSecondary?: string[];
 };
 
+type SitemapIdArticle = {
+  slug?: string;
+  _updatedAt?: string;
+  enTwinSlug?: string | null;
+};
+
+// Indonesian itineraries (/id/trips/<slug>). `enTwinSlug` is set only when the
+// English original is live, and drives the xhtml:link alternates.
+const SITEMAP_ID_ARTICLES_QUERY = groq`*[
+  _type == "article" && language == "id" && contentStatus == "live" && defined(slug.current)
+] {
+  "slug": slug.current,
+  _updatedAt,
+  "enTwinSlug": *[
+    _type == "article" && _id == ^.translationOf._ref && contentStatus == "live"
+    && (!defined(language) || language == "en")
+  ][0].slug.current
+}`;
+
+type Alternate = { hreflang: string; path: string };
+
+/** en / id / x-default alternates for a twin pair. */
+function pairAlternates(enPath: string, idPath: string): Alternate[] {
+  return [
+    { hreflang: "en", path: enPath },
+    { hreflang: "id", path: idPath },
+    { hreflang: "x-default", path: enPath },
+  ];
+}
+
 type SitemapGuide = {
   slug?: string;
   destination?: string;
@@ -24,7 +54,7 @@ type SitemapGuide = {
 // they exist so a destination hub can inherit the freshest `_updatedAt` of the
 // articles it actually lists (same filter as ARTICLES_BY_DESTINATION_QUERY in
 // destinations.$destination.tsx).
-const SITEMAP_ARTICLES_QUERY = groq`*[_type == "article" && contentStatus == "live" && defined(slug.current)] {
+const SITEMAP_ARTICLES_QUERY = groq`*[_type == "article" && contentStatus == "live" && defined(slug.current) && (!defined(language) || language == "en")] {
   slug, _updatedAt, destinationPrimary, destinationSecondary
 }`;
 
@@ -47,10 +77,15 @@ function urlEntry(opts: {
   changefreq: string;
   priority: string;
   lastmod?: string;
+  alternates?: Alternate[];
 }): string {
   return [
     "  <url>",
     `    <loc>${BASE_URL}${opts.path}</loc>`,
+    ...(opts.alternates ?? []).map(
+      (a) =>
+        `    <xhtml:link rel="alternate" hreflang="${a.hreflang}" href="${BASE_URL}${a.path}"/>`,
+    ),
     opts.lastmod ? `    <lastmod>${opts.lastmod}</lastmod>` : null,
     `    <changefreq>${opts.changefreq}</changefreq>`,
     `    <priority>${opts.priority}</priority>`,
@@ -71,6 +106,19 @@ export const Route = createFileRoute("/sitemap.xml")({
           console.error("sitemap: failed to fetch articles", e);
         }
 
+        let idArticles: SitemapIdArticle[] = [];
+        try {
+          idArticles = await sanityClient.fetch<SitemapIdArticle[]>(SITEMAP_ID_ARTICLES_QUERY);
+        } catch (e) {
+          console.error("sitemap: failed to fetch Indonesian articles", e);
+        }
+        // English slug -> Indonesian twin slug (both live).
+        const idTwinByEnSlug = new Map<string, string>();
+        for (const a of idArticles) {
+          if (a.slug && a.enTwinSlug) idTwinByEnSlug.set(a.enTwinSlug, a.slug);
+        }
+        const hasId = idArticles.some((a) => !!a.slug);
+
         let guides: SitemapGuide[] = [];
         try {
           guides = await sanityClient.fetch<SitemapGuide[]>(SITEMAP_GUIDES_QUERY);
@@ -84,19 +132,48 @@ export const Route = createFileRoute("/sitemap.xml")({
         const newestArticle = latest(...articles.map((a) => a._updatedAt));
         const newestGuide = latest(...guides.map((g) => g._updatedAt));
 
+        const newestIdArticle = latest(...idArticles.map((a) => a._updatedAt));
+
         const staticEntries: Array<{
           path: string;
           changefreq: string;
           priority: string;
           lastmod?: string;
+          alternates?: Alternate[];
         }> = [
-          { path: "/", changefreq: "weekly", priority: "1.0", lastmod: PAGE_DATES.home },
+          {
+            path: "/",
+            changefreq: "weekly",
+            priority: "1.0",
+            lastmod: PAGE_DATES.home,
+            ...(hasId ? { alternates: pairAlternates("/", "/id") } : {}),
+          },
           {
             path: "/trips",
             changefreq: "weekly",
             priority: "0.9",
             lastmod: newestArticle,
+            ...(hasId ? { alternates: pairAlternates("/trips", "/id/trips") } : {}),
           },
+          // Indonesian hubs are listed only once there is Indonesian content.
+          ...(hasId
+            ? [
+                {
+                  path: "/id",
+                  changefreq: "weekly",
+                  priority: "0.8",
+                  lastmod: newestIdArticle,
+                  alternates: pairAlternates("/", "/id"),
+                },
+                {
+                  path: "/id/trips",
+                  changefreq: "weekly",
+                  priority: "0.8",
+                  lastmod: newestIdArticle,
+                  alternates: pairAlternates("/trips", "/id/trips"),
+                },
+              ]
+            : []),
           {
             path: "/destinations",
             changefreq: "weekly",
@@ -173,12 +250,33 @@ export const Route = createFileRoute("/sitemap.xml")({
         for (const a of articles) {
           const slug = a.slug?.current;
           if (!slug) continue;
+          const idTwin = idTwinByEnSlug.get(slug);
           urls.push(
             urlEntry({
               path: `/trips/${slug}`,
               changefreq: "monthly",
               priority: "0.8",
               lastmod: a._updatedAt,
+              ...(idTwin
+                ? { alternates: pairAlternates(`/trips/${slug}`, `/id/trips/${idTwin}`) }
+                : {}),
+            }),
+          );
+        }
+
+        for (const a of idArticles) {
+          if (!a.slug) continue;
+          urls.push(
+            urlEntry({
+              path: `/id/trips/${a.slug}`,
+              changefreq: "monthly",
+              priority: "0.7",
+              lastmod: a._updatedAt,
+              ...(a.enTwinSlug
+                ? {
+                    alternates: pairAlternates(`/trips/${a.enTwinSlug}`, `/id/trips/${a.slug}`),
+                  }
+                : {}),
             }),
           );
         }
@@ -199,7 +297,11 @@ export const Route = createFileRoute("/sitemap.xml")({
 
         const xml = [
           '<?xml version="1.0" encoding="UTF-8"?>',
-          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+          // xhtml namespace only when alternates are emitted, so the English-only
+          // sitemap stays byte-identical.
+          hasId
+            ? '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
+            : '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
           ...urls,
           "</urlset>",
         ].join("\n");

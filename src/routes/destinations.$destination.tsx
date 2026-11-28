@@ -29,6 +29,7 @@ import { TRANSPORT_ROUTES } from "@/data/routes";
 const ARTICLES_BY_DESTINATION_QUERY = groq`*[
   _type == "article"
   && contentStatus == "live"
+  && (!defined(language) || language == "en")
   && (destinationPrimary == $value || $value in destinationSecondary)
 ] | order(articleCreatedDate desc) {
   _id, title, slug, heroImage, route, tripLengthBucket, tripLengthDays,
