@@ -178,19 +178,6 @@ export const ID_RELATED_ARTICLES_QUERY = groq`*[
   destinationPrimary, travelStylePrimary, metaDescription
 }`;
 
-/** Standalone twin lookups (EN doc id -> ID slug, ID doc id -> EN slug). */
-export const ID_TWIN_SLUG_QUERY = groq`*[
-  _type == "article" && language == "id" && contentStatus == "live" && translationOf._ref == $enId
-][0].slug.current`;
-
-export const EN_TWIN_SLUG_QUERY = groq`*[
-  _type == "article" && _id == $idId && language == "id"
-][0].translationOf->{
-  "slug": select(
-    contentStatus == "live" && (!defined(language) || language == "en") => slug.current
-  )
-}.slug`;
-
 // ── Supporting guides ────────────────────────────────────────
 // Standalone editorial pages (best-time, where-to-stay, things-to-do, decision
 // guides) that sit under a destination at /destinations/<dest>/<slug>. Separate

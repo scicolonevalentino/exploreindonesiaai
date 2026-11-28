@@ -226,7 +226,7 @@ function ArticleInner() {
       lang="en"
       related={related}
       destGuides={destGuides}
-      switchHref={a.idTwinSlug ? tripPath("id", a.idTwinSlug) : "/id"}
+      switchHref={a.idTwinSlug ? tripPath("id", a.idTwinSlug) : undefined}
     />
   );
 }

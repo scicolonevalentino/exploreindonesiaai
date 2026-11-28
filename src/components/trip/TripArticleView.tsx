@@ -254,7 +254,8 @@ export function TripArticleView({
   related: ArticleListItem[];
   destGuides: GuideListItem[];
   /** Target of the EN/ID switcher (twin article, or the other language's home). */
-  switchHref: string;
+  /** Omit to render no switcher (EN articles without an ID twin keep main's markup). */
+  switchHref?: string;
 }) {
   const d = t(lang);
   const readingMinutes = useMemo(() => calcReadingTime(a.body), [a.body]);
@@ -534,15 +535,24 @@ export function TripArticleView({
           <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/40 to-black/80" />
         )}
         <div className="relative z-10 flex flex-col min-h-[60vh] sm:min-h-[72vh] p-6 sm:p-10">
-          <div className="flex items-center justify-between gap-3">
+          {switchHref ? (
+            <div className="flex items-center justify-between gap-3">
+              <Link
+                to={lang === "id" ? "/id/trips" : "/trips"}
+                className="text-sm text-white/80 hover:text-white"
+              >
+                {d.allTrips}
+              </Link>
+              <LanguageSwitch current={lang} href={switchHref} />
+            </div>
+          ) : (
             <Link
               to={lang === "id" ? "/id/trips" : "/trips"}
               className="text-sm text-white/80 hover:text-white"
             >
               {d.allTrips}
             </Link>
-            <LanguageSwitch current={lang} href={switchHref} />
-          </div>
+          )}
           <div className="mx-auto max-w-4xl w-full text-center my-auto py-12">
             <p className="text-[11px] sm:text-xs font-medium uppercase tracking-[0.3em] mb-5 text-white/80">
               {labelFor(TRIP_LENGTHS, a.tripLengthBucket)}
