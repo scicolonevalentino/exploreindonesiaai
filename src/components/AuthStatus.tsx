@@ -17,7 +17,7 @@ export function AuthStatus({ lang = "en" }: { lang?: Lang } = {}) {
   if (loading) return null;
 
   return (
-    <div className="fixed top-4 right-4 z-40 flex items-center gap-2">
+    <div className="absolute sm:fixed top-4 right-4 z-40 flex items-center gap-2">
       {user ? (
         <>
           <Link to="/account" className={pill}>

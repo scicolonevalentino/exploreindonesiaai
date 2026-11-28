@@ -1228,10 +1228,10 @@ function TripStage({
           Save & Download stays disabled until matching finishes. */}
       <div className="sticky bottom-3 sm:bottom-4 z-30 mx-auto max-w-6xl px-4 sm:px-6 pb-6 pt-2">
         <div
-          className="rounded-2xl border bg-white px-6 py-5 flex flex-wrap items-center justify-between gap-4 shadow-[0_8px_30px_-8px_rgba(6,45,42,0.35)]"
+          className="rounded-2xl border bg-white px-4 py-3 sm:px-6 sm:py-5 flex flex-wrap items-center justify-between gap-2 sm:gap-4 shadow-[0_8px_30px_-8px_rgba(6,45,42,0.35)]"
           style={{ borderColor: "var(--border-cream)" }}
         >
-          <div className="text-sm">
+          <div className="text-xs sm:text-sm">
             <span className="font-semibold">{B.experiencesAdded(totals.count)}</span>
             <span className="text-[var(--slate-muted)] mx-3">·</span>
             <span className="text-[var(--slate-muted)]">{B.estimatedTotal}</span>
@@ -1252,12 +1252,12 @@ function TripStage({
               </span>
             )}
           </div>
-          <div className="flex items-center gap-3">
+          <div className="flex w-full sm:w-auto items-center gap-2 sm:gap-3">
             <button
               type="button"
               onClick={editItinerary}
               disabled={saving}
-              className="inline-flex items-center gap-2 whitespace-nowrap font-semibold px-4 sm:px-6 py-3 rounded-full border-2 border-[var(--navy-deep)] text-[var(--navy-deep)] bg-transparent hover:bg-[var(--navy-deep)] hover:text-white transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
+              className="inline-flex items-center gap-2 whitespace-nowrap font-semibold px-4 sm:px-6 py-2 sm:py-3 rounded-full border-2 border-[var(--navy-deep)] text-[var(--navy-deep)] bg-transparent hover:bg-[var(--navy-deep)] hover:text-white transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
             >
               <ArrowLeft className="w-4 h-4" aria-hidden /> {B.edit}
             </button>
@@ -1265,7 +1265,7 @@ function TripStage({
               type="button"
               onClick={saveAndDownload}
               disabled={userLoading || saving || matching}
-              className="inline-flex items-center gap-2 whitespace-nowrap font-semibold px-4 sm:px-6 py-3 rounded-full text-white bg-[var(--blue-bright)] hover:bg-black transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
+              className="inline-flex items-center gap-2 flex-1 sm:flex-none justify-center whitespace-nowrap font-semibold px-4 sm:px-6 py-2 sm:py-3 rounded-full text-white bg-[var(--blue-bright)] hover:bg-black transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
             >
               {matching ? (
                 <>
