@@ -231,14 +231,14 @@ export function Hero({ showLanguageSwitch = false }: { showLanguageSwitch?: bool
         aria-hidden="true"
       />
 
-      <div className="absolute top-6 left-6 sm:top-8 sm:left-10 z-10">
+      <div className="absolute top-6 left-6 sm:top-8 sm:left-10 z-20">
         <Link to="/" aria-label="exploreindonesia.ai home" className="inline-block">
           <Logo />
         </Link>
       </div>
 
       {showLanguageSwitch && (
-        <div className="absolute top-6 right-6 sm:top-8 sm:right-10 z-10">
+        <div className="absolute top-6 right-6 sm:top-8 sm:right-10 z-20">
           <LanguageSwitch current="en" href="/id" />
         </div>
       )}
