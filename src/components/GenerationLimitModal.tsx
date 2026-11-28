@@ -16,16 +16,20 @@ import {
 } from "@/components/ui/dialog";
 import { recordProInterest } from "@/lib/supabase/generations";
 import { trackEvent } from "@/lib/analytics-events";
+import { limitT, type Lang } from "@/lib/i18n";
 
 export function GenerationLimitModal({
   open,
   onOpenChange,
   limit,
+  lang = "en",
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   limit: number;
+  lang?: Lang;
 }) {
+  const G = limitT(lang);
   const [raised, setRaised] = useState(false);
   const [busy, setBusy] = useState(false);
 
@@ -47,27 +51,25 @@ export function GenerationLimitModal({
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="sm:max-w-md" style={{ backgroundColor: "var(--cream)" }}>
+      <DialogContent
+        className="sm:max-w-md"
+        closeLabel={lang === "id" ? "Tutup" : undefined}
+        style={{ backgroundColor: "var(--cream)" }}
+      >
         {raised ? (
           <DialogHeader>
             <DialogTitle className="font-serif text-2xl" style={{ color: "var(--navy-deep)" }}>
-              You're on the list 🎉
+              {G.listTitle}
             </DialogTitle>
-            <DialogDescription>
-              We'll email you the moment Pro opens, unlimited trips and the power to edit and refine
-              any itinerary. Thanks for helping shape it. Your free trips refresh tomorrow.
-            </DialogDescription>
+            <DialogDescription>{G.listBody}</DialogDescription>
           </DialogHeader>
         ) : (
           <>
             <DialogHeader>
               <DialogTitle className="font-serif text-2xl" style={{ color: "var(--navy-deep)" }}>
-                You've reached today's free limit
+                {G.limitTitle}
               </DialogTitle>
-              <DialogDescription>
-                You've built {limit} trips today, you're clearly planning something good. Your free
-                trips refresh tomorrow.
-              </DialogDescription>
+              <DialogDescription>{G.limitBody(limit)}</DialogDescription>
             </DialogHeader>
 
             <div
@@ -78,12 +80,10 @@ export function GenerationLimitModal({
                 className="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider mb-1.5"
                 style={{ color: "#b58a3a" }}
               >
-                <Sparkles className="w-3 h-3" aria-hidden /> Coming soon · Pro
+                <Sparkles className="w-3 h-3" aria-hidden /> {G.proKicker}
               </p>
               <p className="text-sm" style={{ color: "var(--navy-deep)" }}>
-                Want to keep planning now? Pro gives you unlimited trips, the power to edit and
-                refine any itinerary, and a premium PDF. We're opening early access, be first in
-                line.
+                {G.proBody}
               </p>
             </div>
 
@@ -94,7 +94,7 @@ export function GenerationLimitModal({
                 disabled={busy}
                 className="inline-flex w-full items-center justify-center gap-2 font-semibold px-6 py-3 rounded-full text-white transition-all bg-[var(--blue-bright)] hover:bg-black disabled:opacity-60"
               >
-                {busy ? "Adding you…" : "Get early access to Pro"} <span aria-hidden>→</span>
+                {busy ? G.adding : G.earlyAccess} <span aria-hidden>→</span>
               </button>
               <button
                 type="button"
@@ -102,7 +102,7 @@ export function GenerationLimitModal({
                 className="text-sm font-medium self-center py-1"
                 style={{ color: "var(--slate-muted)" }}
               >
-                I'll come back tomorrow
+                {G.tomorrow}
               </button>
             </div>
           </>

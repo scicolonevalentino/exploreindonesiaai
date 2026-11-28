@@ -9,6 +9,7 @@
 
 import insightsData from "@/data/insights.json";
 import type { Insight, Trip } from "@/lib/trip/types";
+import { INSIGHT_TIP_ID } from "@/lib/trip/insights-id";
 
 const MAX_INSIGHTS = 3;
 
@@ -21,7 +22,7 @@ function matchesLocation(itineraryLocation: string, key: string, aliases: string
   return [key, ...aliases].some((needle) => hay.includes(needle.toLowerCase()));
 }
 
-export function selectInsights(trip: Trip): Insight[] {
+export function selectInsights(trip: Trip, lang: "en" | "id" = "en"): Insight[] {
   const out: Insight[] = [];
   const usedKeys = new Set<string>();
 
@@ -40,7 +41,7 @@ export function selectInsights(trip: Trip): Insight[] {
       out.push({
         day: item.day,
         destination: key.replace(/\b\w/g, (c) => c.toUpperCase()),
-        tip: first.tip,
+        tip: (lang === "id" && INSIGHT_TIP_ID[key]) || first.tip,
         label: first.label as Insight["label"],
       });
       usedKeys.add(key);

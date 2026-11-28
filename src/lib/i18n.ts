@@ -543,3 +543,355 @@ const CHROME_ID: ChromeDict = {
 export function chromeT(lang: Lang): ChromeDict {
   return lang === "id" ? CHROME_ID : CHROME_EN;
 }
+
+// ── Trip builder (/p1, /id/p1 and the builder embedded on / and /id) ──
+// Everything the builder shows after the first screen: loading, the built
+// trip, totals bar, modals, toasts and the PDF. English strings are the
+// pre-i18n copy verbatim so the English builder renders unchanged.
+
+/** Path of the standalone trip builder for a language ("/p1" or "/id/p1"). */
+export function builderPath(lang: Lang): string {
+  return lang === "id" ? "/id/p1" : "/p1";
+}
+
+type Slot = "Full day" | "Morning" | "Afternoon" | "Evening";
+
+const BUILDER_EN = {
+  heroKicker: "AI itinerary planning · Powered by real experiences",
+  heroTitle: "Have you planned your trip to Indonesia?",
+  heroMakeIt: "We make it ",
+  heroReady: "ready-to-book",
+  heroIntro:
+    "Paste an Indonesia itinerary from ChatGPT, a blog, or your own notes. We turn it into a structured, day-by-day trip with bookable stays, transfers, tours, and experiences.",
+  micError: "Couldn't hear you. Check microphone permission and try again.",
+  uploadTruncated: "That itinerary was long, so we used the first part. Edit it above if needed.",
+  uploadFailed: "Couldn't read that file. Try pasting the text.",
+  fallbackTitle: "Your Indonesia Trip",
+  buildFailed: "Couldn't build your trip right now, please try again.",
+  somethingWrong: "Something went wrong",
+  refusalDefault: "That doesn't look like a trip. Tell me where in Indonesia you'd like to go.",
+  matchingUnavailable: "Matching unavailable, try again later",
+  savedDownloading: "Saved to your trips ✓, your download is starting.",
+  pdfFailed: "Couldn't generate the PDF, try again.",
+  autoSaveFailed: "Couldn't save automatically, hit Save & Download again.",
+  saveFailedDownloading: "Couldn't save to your account, downloading anyway.",
+  wallTitle: "Keep planning — it's free",
+  wallDescription:
+    "You've used today's free trips. Create a free account to keep building itineraries and save them all in one place.",
+  buildingKicker: "02 · Assembling",
+  buildingTitle: "Building your trip…",
+  steps: [
+    { num: 1, title: "Your plan", sub: "as you wrote it" },
+    { num: 2, title: "Reading", sub: "day by day" },
+    { num: 3, title: "Grouping", sub: "what fits together" },
+    { num: 4, title: "Designing", sub: "your itinerary" },
+    { num: 5, title: "Finding", sub: "real experiences" },
+  ],
+  stepLabel: "Step",
+  progressMsgs: [
+    "Reading your trip line by line…",
+    "Grouping activities into days…",
+    "Checking routes, timing and geography…",
+    "Writing your day-by-day plan…",
+    "Almost there, polishing the details…",
+  ],
+  usuallyMinute: "This usually takes about a minute",
+  buildingAria: "Building your trip",
+  edit: "Edit",
+  editSuffix: " itinerary",
+  matchingKicker: "Your trip · Matching live prices…",
+  readyKicker: "Your trip · Ready to book",
+  statDays: "Days",
+  statExperiences: "Experiences",
+  statRecommended: "Recommended",
+  statInsights: "Local insights",
+  viewDay: "Day by day",
+  viewMap: "Map",
+  loadingMap: "Loading map…",
+  experiencesAdded: (n: number) => `${n} experiences added`,
+  estimatedTotal: "Estimated total ",
+  stillUpdating: "still updating",
+  finalizingPrices: "Finalizing prices…",
+  saving: "Saving…",
+  saveDownload: "Save & Download",
+  insuranceKicker: "Optional but highly recommended",
+  insuranceTitle: "Protect your trip with travel insurance",
+  insuranceBody:
+    "Indonesia means scooters, boats, volcanoes and remote islands. EKTA covers medical emergencies, trip cancellations and lost luggage, with cover you can buy online in minutes before you fly.",
+  insuranceCta: "Get covered with EKTA",
+  insightAiBlindSpot: "AI assistants get this wrong",
+  insightLocal: "Local knowledge",
+  insightEasyToMiss: "Easy to miss",
+  day: "Day",
+  dayN: (n: number) => `Day ${n}`,
+  slot: {
+    "Full day": "Full day",
+    Morning: "Morning",
+    Afternoon: "Afternoon",
+    Evening: "Evening",
+  } as Record<Slot, string>,
+  onTheSpot: "On the spot · Grab / Gojek",
+  goodToKnow: "Good to know",
+  recommended: "Recommended",
+  matching: "● Matching…",
+  from: "from",
+  seePrice: "See price on site",
+  bookNowOn: (esim: boolean, p: string) => `${esim ? "Buy" : "Book"} now on ${p}`,
+  bookOn: (esim: boolean, p: string) => `${esim ? "Buy" : "Book"} on ${p}`,
+  added: "✓ Added to trip",
+  addToTrip: "+ Add to trip",
+  notBookable: "Not bookable online",
+  mapAria: (n: number, labels: string) => `Map of your trip with ${n} stops: ${labels}.`,
+  pinAria: (label: string, n: number) =>
+    `${label}, ${n} bookable ${n === 1 ? "experience" : "experiences"}`,
+  myTrips: "My trips",
+  signOut: "Sign out",
+  logIn: "Log in",
+  signUp: "Sign up",
+  pdfStats: (days: number, bookable: number, rec: number, ins: number) =>
+    `${days} days   |   ${bookable} bookable   |   ${rec} recommended   |   ${ins} local insights`,
+  pdfDay: (n: number) => `DAY ${n}`,
+  pdfRecommended: "[Recommended]  ",
+  pdfAdded: "[Added]  ",
+  pdfFrom: (cur: string, price: number) => `  from ${cur} ${price}`,
+  pdfLocalInsight: (d: string) => `Local insight - ${d}`,
+  pdfFooter: "Built with exploreindonesia.ai  -  prices are live at time of booking.",
+};
+
+export type BuilderDict = typeof BUILDER_EN;
+
+const BUILDER_ID: BuilderDict = {
+  heroKicker: "Perencana itinerary AI · Dengan pengalaman nyata",
+  heroTitle: "Sudah punya rencana liburan di Indonesia?",
+  heroMakeIt: "Kami bikin jadi ",
+  heroReady: "siap dipesan",
+  heroIntro:
+    "Tempel itinerary Indonesia dari ChatGPT, blog, atau catatanmu sendiri. Kami ubah jadi rencana harian yang rapi, lengkap dengan penginapan, transfer, tur, dan pengalaman yang bisa langsung dipesan.",
+  micError: "Suaramu belum terdengar. Cek izin mikrofon, lalu coba lagi.",
+  uploadTruncated:
+    "Itinerary-nya panjang, jadi kami pakai bagian awalnya. Sunting di atas kalau perlu.",
+  uploadFailed: "File itu belum bisa dibaca. Coba tempel teksnya saja.",
+  fallbackTitle: "Perjalananmu di Indonesia",
+  buildFailed: "Perjalananmu belum bisa disusun sekarang, coba lagi ya.",
+  somethingWrong: "Ada yang tidak beres, coba lagi ya.",
+  refusalDefault:
+    "Sepertinya ini bukan rencana perjalanan. Ceritakan ke mana kamu ingin pergi di Indonesia.",
+  matchingUnavailable: "Pencocokan belum tersedia, coba lagi nanti",
+  savedDownloading: "Tersimpan di perjalananmu ✓, unduhan dimulai.",
+  pdfFailed: "PDF belum bisa dibuat, coba lagi ya.",
+  autoSaveFailed: "Gagal menyimpan otomatis, ketuk Simpan & Unduh lagi.",
+  saveFailedDownloading: "Gagal menyimpan ke akunmu, tapi PDF tetap diunduh.",
+  wallTitle: "Lanjut merencanakan, gratis kok",
+  wallDescription:
+    "Jatah perjalanan gratis hari ini sudah habis. Buat akun gratis supaya kamu bisa terus menyusun itinerary dan menyimpan semuanya di satu tempat.",
+  buildingKicker: "02 · Menyusun",
+  buildingTitle: "Menyusun perjalananmu…",
+  steps: [
+    { num: 1, title: "Rencanamu", sub: "sesuai tulisanmu" },
+    { num: 2, title: "Membaca", sub: "hari demi hari" },
+    { num: 3, title: "Mengelompokkan", sub: "yang cocok digabung" },
+    { num: 4, title: "Merancang", sub: "itinerary kamu" },
+    { num: 5, title: "Mencari", sub: "pengalaman nyata" },
+  ],
+  stepLabel: "Langkah",
+  progressMsgs: [
+    "Membaca rencanamu baris demi baris…",
+    "Mengelompokkan aktivitas per hari…",
+    "Mengecek rute, waktu, dan jarak…",
+    "Menulis rencana harianmu…",
+    "Hampir selesai, merapikan detailnya…",
+  ],
+  usuallyMinute: "Biasanya sekitar satu menit",
+  buildingAria: "Menyusun perjalananmu",
+  edit: "Ubah",
+  editSuffix: " itinerary",
+  matchingKicker: "Perjalananmu · Mencocokkan harga terkini…",
+  readyKicker: "Perjalananmu · Siap dipesan",
+  statDays: "Hari",
+  statExperiences: "Pengalaman",
+  statRecommended: "Rekomendasi",
+  statInsights: "Info lokal",
+  viewDay: "Per hari",
+  viewMap: "Peta",
+  loadingMap: "Memuat peta…",
+  experiencesAdded: (n: number) => `${n} pengalaman ditambahkan`,
+  estimatedTotal: "Perkiraan total ",
+  stillUpdating: "masih diperbarui",
+  finalizingPrices: "Memuat harga…",
+  saving: "Menyimpan…",
+  saveDownload: "Simpan & Unduh",
+  insuranceKicker: "Opsional, tapi sangat disarankan",
+  insuranceTitle: "Lindungi perjalananmu dengan asuransi perjalanan",
+  insuranceBody:
+    "Di Indonesia ada skuter, kapal, gunung berapi, dan pulau terpencil. EKTA menanggung darurat medis, pembatalan perjalanan, dan bagasi hilang, dan bisa kamu beli online dalam beberapa menit sebelum berangkat.",
+  insuranceCta: "Lindungi dengan EKTA",
+  insightAiBlindSpot: "Asisten AI sering keliru soal ini",
+  insightLocal: "Info orang lokal",
+  insightEasyToMiss: "Mudah terlewat",
+  day: "Hari",
+  dayN: (n: number) => `Hari ${n}`,
+  slot: { "Full day": "Seharian", Morning: "Pagi", Afternoon: "Siang", Evening: "Malam" },
+  onTheSpot: "Di lokasi · Grab / Gojek",
+  goodToKnow: "Perlu diketahui",
+  recommended: "Rekomendasi",
+  matching: "● Mencocokkan…",
+  from: "mulai",
+  seePrice: "Lihat harga di situsnya",
+  bookNowOn: (esim: boolean, p: string) => `${esim ? "Beli" : "Pesan"} di ${p}`,
+  bookOn: (esim: boolean, p: string) => `${esim ? "Beli" : "Pesan"} di ${p}`,
+  added: "✓ Sudah ditambahkan",
+  addToTrip: "+ Tambahkan ke perjalanan",
+  notBookable: "Tidak bisa dipesan online",
+  mapAria: (n: number, labels: string) => `Peta perjalananmu dengan ${n} titik: ${labels}.`,
+  pinAria: (label: string, n: number) => `${label}, ${n} pengalaman yang bisa dipesan`,
+  myTrips: "Perjalananku",
+  signOut: "Keluar",
+  logIn: "Masuk",
+  signUp: "Daftar",
+  pdfStats: (days: number, bookable: number, rec: number, ins: number) =>
+    `${days} hari   |   ${bookable} bisa dipesan   |   ${rec} rekomendasi   |   ${ins} info lokal`,
+  pdfDay: (n: number) => `HARI ${n}`,
+  pdfRecommended: "[Rekomendasi]  ",
+  pdfAdded: "[Ditambahkan]  ",
+  pdfFrom: (cur: string, price: number) => `  mulai ${cur} ${price}`,
+  pdfLocalInsight: (d: string) => `Info lokal - ${d}`,
+  pdfFooter: "Dibuat dengan exploreindonesia.ai. Harga mengikuti harga terkini saat kamu memesan.",
+};
+
+export function builderT(lang: Lang): BuilderDict {
+  return lang === "id" ? BUILDER_ID : BUILDER_EN;
+}
+
+/** Slot label ("Morning" -> "Pagi"); unknown values pass through. */
+export function slotLabel(slot: string, lang: Lang): string {
+  return builderT(lang).slot[slot as Slot] ?? slot;
+}
+
+// Server-produced reasons for unmatched items (match.server.ts, match-trip
+// fallback). Translated at display time so matching stays language-free.
+const NO_MATCH_ID: Record<string, string> = {
+  "Book on the spot via the app (Grab/Gojek)":
+    "Pesan langsung di lokasi lewat aplikasi (Grab/Gojek)",
+  "arrange locally": "atur langsung di lokasi",
+  "No bookable product found, search the partner site directly":
+    "Belum ada produk yang bisa dipesan, cari langsung di situs partner",
+  "Matching failed, try again": "Pencocokan gagal, coba lagi",
+  "Matching unavailable, try again later": "Pencocokan belum tersedia, coba lagi nanti",
+};
+
+export function noMatchReasonLabel(reason: string, lang: Lang): string {
+  return lang === "id" ? (NO_MATCH_ID[reason] ?? reason) : reason;
+}
+
+const AUTH_EN = {
+  defaultTitle: "Save your itinerary",
+  defaultDescription: "Create a free account to download the PDF and keep your trips in one place.",
+  consentRequired: "Please agree to the Privacy Policy and Terms to continue.",
+  googleFailed: "Google sign-in didn't start, please try again.",
+  codeFailed: "That code didn't work — check it and try again.",
+  enterCode: "Enter your code 📩",
+  codeSentPre: "We emailed a 6-digit code to ",
+  codeSentPost:
+    ". Enter it below to finish — no need to leave this page. (The email also has a magic link if you prefer.)",
+  codeAria: "6-digit code",
+  verifying: "Verifying…",
+  verify: "Verify & continue",
+  differentEmail: "Use a different email",
+  connecting: "Connecting…",
+  google: "Continue with Google",
+  orEmail: "or with your email",
+  firstNamePh: "Name",
+  firstNameAria: "First name",
+  lastNamePh: "Last name",
+  lastNameAria: "Last name",
+  emailPh: "you@email.com",
+  emailAria: "Email address",
+  phone: "Mobile phone (optional)",
+  consentAria: "Agree to Privacy Policy and Terms",
+  agreePre: "I agree to the",
+  privacy: "Privacy Policy",
+  and: "and",
+  terms: "Terms",
+  marketingAria: "Receive travel tips and offers",
+  marketing: "Receive news about exclusive itinerary ideas & hidden gems.",
+  sending: "Sending…",
+  sendLink: "Email me a secure link",
+  freeNote: "🔒 Free account, no credit card ever, delete anytime.",
+};
+
+export type AuthDict = typeof AUTH_EN;
+
+const AUTH_ID: AuthDict = {
+  defaultTitle: "Simpan itinerary kamu",
+  defaultDescription:
+    "Buat akun gratis untuk mengunduh PDF dan menyimpan semua perjalananmu di satu tempat.",
+  consentRequired: "Centang persetujuan Kebijakan Privasi dan Ketentuan dulu untuk lanjut.",
+  googleFailed: "Login Google belum berhasil dimulai, coba lagi ya.",
+  codeFailed: "Kodenya tidak cocok. Cek lagi, lalu coba ulang.",
+  enterCode: "Masukkan kodenya 📩",
+  codeSentPre: "Kami sudah mengirim kode 6 digit ke ",
+  codeSentPost:
+    ". Masukkan di bawah untuk menyelesaikan, kamu tidak perlu meninggalkan halaman ini. (Di email juga ada magic link kalau kamu lebih suka.)",
+  codeAria: "Kode 6 digit",
+  verifying: "Memverifikasi…",
+  verify: "Verifikasi & lanjut",
+  differentEmail: "Pakai email lain",
+  connecting: "Menghubungkan…",
+  google: "Lanjut dengan Google",
+  orEmail: "atau pakai email",
+  firstNamePh: "Nama depan",
+  firstNameAria: "Nama depan",
+  lastNamePh: "Nama belakang",
+  lastNameAria: "Nama belakang",
+  emailPh: "kamu@email.com",
+  emailAria: "Alamat email",
+  phone: "Nomor HP (opsional)",
+  consentAria: "Setuju dengan Kebijakan Privasi dan Ketentuan",
+  agreePre: "Saya setuju dengan",
+  privacy: "Kebijakan Privasi",
+  and: "dan",
+  terms: "Ketentuan",
+  marketingAria: "Terima tips dan penawaran perjalanan",
+  marketing: "Kirimi saya kabar soal ide itinerary eksklusif dan tempat tersembunyi.",
+  sending: "Mengirim…",
+  sendLink: "Kirim link aman ke email saya",
+  freeNote: "🔒 Akun gratis, tanpa kartu kredit, bisa dihapus kapan saja.",
+};
+
+export function authT(lang: Lang): AuthDict {
+  return lang === "id" ? AUTH_ID : AUTH_EN;
+}
+
+const LIMIT_EN = {
+  listTitle: "You're on the list 🎉",
+  listBody:
+    "We'll email you the moment Pro opens, unlimited trips and the power to edit and refine any itinerary. Thanks for helping shape it. Your free trips refresh tomorrow.",
+  limitTitle: "You've reached today's free limit",
+  limitBody: (n: number) =>
+    `You've built ${n} trips today, you're clearly planning something good. Your free trips refresh tomorrow.`,
+  proKicker: "Coming soon · Pro",
+  proBody:
+    "Want to keep planning now? Pro gives you unlimited trips, the power to edit and refine any itinerary, and a premium PDF. We're opening early access, be first in line.",
+  adding: "Adding you…",
+  earlyAccess: "Get early access to Pro",
+  tomorrow: "I'll come back tomorrow",
+};
+
+const LIMIT_ID: typeof LIMIT_EN = {
+  listTitle: "Kamu sudah masuk daftar 🎉",
+  listBody:
+    "Kami akan kirim email begitu Pro dibuka: perjalanan tanpa batas dan bebas mengubah serta menyempurnakan itinerary apa pun. Terima kasih sudah ikut membentuknya. Jatah gratismu terisi lagi besok.",
+  limitTitle: "Jatah gratis hari ini sudah habis",
+  limitBody: (n: number) =>
+    `Hari ini kamu sudah menyusun ${n} perjalanan, sepertinya ada rencana seru nih. Jatah gratismu terisi lagi besok.`,
+  proKicker: "Segera hadir · Pro",
+  proBody:
+    "Mau lanjut merencanakan sekarang? Dengan Pro kamu bisa menyusun perjalanan tanpa batas, mengubah dan menyempurnakan itinerary apa pun, plus PDF premium. Akses awal sedang dibuka, jadilah yang pertama.",
+  adding: "Menambahkanmu…",
+  earlyAccess: "Dapatkan akses awal Pro",
+  tomorrow: "Aku balik lagi besok",
+};
+
+export function limitT(lang: Lang) {
+  return lang === "id" ? LIMIT_ID : LIMIT_EN;
+}

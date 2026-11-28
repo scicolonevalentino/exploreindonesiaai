@@ -39,15 +39,30 @@ export const Route = createFileRoute("/api/public/build-trip")({
   server: {
     handlers: {
       POST: async ({ request }) => {
+        // The Indonesian builder sends lang:"id". Peek at it before validation
+        // so even the early error messages come back in the visitor's language.
+        const body: unknown = await request.json().catch(() => undefined);
+        const isId =
+          typeof body === "object" && body !== null && (body as { lang?: unknown }).lang === "id";
+
         const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
         if (rateLimited(ip)) {
-          return json({ error: "Too many requests, try again in a minute." }, 429);
+          return json(
+            {
+              error: isId
+                ? "Terlalu banyak permintaan, coba lagi dalam semenit."
+                : "Too many requests, try again in a minute.",
+            },
+            429,
+          );
         }
 
         let prefs;
         try {
-          prefs = TripPreferencesSchema.parse(await request.json());
+          if (body === undefined) throw new Error("Invalid JSON body");
+          prefs = TripPreferencesSchema.parse(body);
         } catch (err) {
+          if (isId) return json({ error: "Permintaan tidak valid, coba lagi ya." }, 400);
           const message = err instanceof z.ZodError ? err.issues[0]?.message : "Invalid JSON body";
           return json({ error: message ?? "Invalid request" }, 400);
         }
@@ -61,7 +76,9 @@ export const Route = createFileRoute("/api/public/build-trip")({
         if (!hasAnyInput) {
           return json(
             {
-              error: "Tell us something about your trip, describe it or paste an itinerary.",
+              error: isId
+                ? "Ceritakan sedikit tentang perjalananmu, jelaskan rencananya atau tempel itinerary."
+                : "Tell us something about your trip, describe it or paste an itinerary.",
             },
             400,
           );
@@ -72,7 +89,14 @@ export const Route = createFileRoute("/api/public/build-trip")({
         // guard in generate.server.ts (it can emit a refusal mid-stream).
         const screen = screenInput(prefs);
         if (!screen.ok) {
-          return json({ error: screen.message }, 400);
+          return json(
+            {
+              error: isId
+                ? "Yuk, bahas perjalanannya saja. Ceritakan rencanamu di Indonesia tanpa kata-kata kasar."
+                : screen.message,
+            },
+            400,
+          );
         }
 
         // Stream the itinerary as Server-Sent Events.
@@ -120,12 +144,15 @@ export const Route = createFileRoute("/api/public/build-trip")({
               // and free; never let a lookup hiccup fail the build.
               let insights: ReturnType<typeof selectInsights> = [];
               try {
-                insights = selectInsights({
-                  title: meta?.title ?? "Your Indonesia Trip",
-                  summary: meta?.summary ?? "",
-                  days: meta?.days || items.reduce((m, i) => Math.max(m, i.day), 0),
-                  items,
-                });
+                insights = selectInsights(
+                  {
+                    title: meta?.title ?? "Your Indonesia Trip",
+                    summary: meta?.summary ?? "",
+                    days: meta?.days || items.reduce((m, i) => Math.max(m, i.day), 0),
+                    items,
+                  },
+                  prefs.lang,
+                );
               } catch {
                 insights = [];
               }

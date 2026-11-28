@@ -5,12 +5,14 @@
 import { Link } from "@tanstack/react-router";
 import { useUser } from "@/lib/supabase/useUser";
 import { getSupabaseBrowserClient } from "@/lib/supabase/client";
+import { builderT, type Lang } from "@/lib/i18n";
 
 // Colors live in classes (not inline style) so hover states can override them.
 const pill =
   "inline-flex items-center gap-1.5 rounded-full border border-[var(--border-cream)] bg-white px-4 py-2 text-sm font-semibold text-[var(--navy-deep)] shadow-sm transition-colors hover:bg-[var(--navy-deep)] hover:text-white";
 
-export function AuthStatus() {
+export function AuthStatus({ lang = "en" }: { lang?: Lang } = {}) {
+  const B = builderT(lang);
   const { user, loading } = useUser();
   if (loading) return null;
 
@@ -19,26 +21,26 @@ export function AuthStatus() {
       {user ? (
         <>
           <Link to="/account" className={pill}>
-            My trips
+            {B.myTrips}
           </Link>
           <button
             type="button"
             onClick={() => void getSupabaseBrowserClient().auth.signOut()}
             className="text-xs font-medium text-[var(--slate-muted)] underline-offset-2 hover:underline"
           >
-            Sign out
+            {B.signOut}
           </button>
         </>
       ) : (
         <>
           <Link to="/login" className={pill}>
-            Log in
+            {B.logIn}
           </Link>
           <Link
             to="/login"
             className="inline-flex items-center gap-1.5 rounded-full bg-[var(--blue-bright)] px-4 py-2 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-black"
           >
-            Sign up
+            {B.signUp}
           </Link>
         </>
       )}

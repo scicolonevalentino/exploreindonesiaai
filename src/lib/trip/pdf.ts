@@ -9,6 +9,7 @@
 // ~400 KB library stays out of the initial bundle and only downloads when a
 // visitor actually exports a PDF.
 import type { Insight, ItineraryItem, Trip } from "@/lib/trip/types";
+import { builderT, noMatchReasonLabel, slotLabel, type Lang } from "@/lib/i18n";
 
 const NAVY: [number, number, number] = [6, 45, 42];
 const TEAL: [number, number, number] = [20, 184, 166];
@@ -51,7 +52,13 @@ function t(s: string): string {
     .trim();
 }
 
-export async function downloadItineraryPdf(trip: Trip, added: Set<string>, insights: Insight[]) {
+export async function downloadItineraryPdf(
+  trip: Trip,
+  added: Set<string>,
+  insights: Insight[],
+  lang: Lang = "en",
+) {
+  const B = builderT(lang);
   const { jsPDF } = await import("jspdf");
   const doc = new jsPDF({ unit: "pt", format: "a4" });
   const pageW = doc.internal.pageSize.getWidth();
@@ -119,13 +126,7 @@ export async function downloadItineraryPdf(trip: Trip, added: Set<string>, insig
   doc.setFontSize(9);
   doc.setTextColor(...TEAL);
   ensure(16);
-  doc.text(
-    t(
-      `${trip.days} days   |   ${bookable} bookable   |   ${recommended} recommended   |   ${insights.length} local insights`,
-    ),
-    margin,
-    y,
-  );
+  doc.text(t(B.pdfStats(trip.days, bookable, recommended, insights.length)), margin, y);
   y += 18;
 
   /* -------------------------------- days --------------------------------- */
@@ -141,10 +142,10 @@ export async function downloadItineraryPdf(trip: Trip, added: Set<string>, insig
     doc.setFont("helvetica", "bold");
     doc.setFontSize(9);
     doc.setTextColor(255, 255, 255);
-    doc.text(`DAY ${day}`, margin + 8, y + 1.5);
+    doc.text(B.pdfDay(day), margin + 8, y + 1.5);
     doc.setTextColor(...NAVY);
     doc.setFontSize(12);
-    doc.text(t(items[0]?.location ?? `Day ${day}`), margin + 64, y + 2);
+    doc.text(t(items[0]?.location ?? B.dayN(day)), margin + 64, y + 2);
     y += 16;
     doc.setDrawColor(...HAIRLINE);
     doc.line(margin, y, pageW - margin, y);
@@ -153,9 +154,9 @@ export async function downloadItineraryPdf(trip: Trip, added: Set<string>, insig
     for (const item of items) {
       const idx = items.indexOf(item);
       const isAdded = added.has(`${day}-${idx}`);
-      const slot = item.time ? `${item.time}  -  ` : "";
-      const rec = item.suggested ? "[Recommended]  " : "";
-      const check = isAdded ? "[Added]  " : "";
+      const slot = item.time ? `${slotLabel(item.time, lang)}  -  ` : "";
+      const rec = item.suggested ? B.pdfRecommended : "";
+      const check = isAdded ? B.pdfAdded : "";
       ensure(30);
       para(`${check}${rec}${slot}${item.title}`, {
         size: 10.5,
@@ -170,10 +171,9 @@ export async function downloadItineraryPdf(trip: Trip, added: Set<string>, insig
         // Partner-colored "Book now" button with a real clickable link.
         const rgb = item.partner ? (PARTNER_RGB[item.partner] ?? TEAL) : TEAL;
         const name = item.partner ? (PARTNER_NAME[item.partner] ?? item.partner) : "partner";
-        const price =
-          item.price !== undefined ? `  from ${item.currency ?? "USD"} ${item.price}` : "";
-        const verb = item.category === "esim" ? "Buy" : "Book"; // eSIM is bought
-        const label = t(`${verb} now on ${name}${price}`);
+        const price = item.price !== undefined ? B.pdfFrom(item.currency ?? "USD", item.price) : "";
+        // eSIM is bought, not booked.
+        const label = t(`${B.bookNowOn(item.category === "esim", name)}${price}`);
         doc.setFont("helvetica", "bold");
         doc.setFontSize(9);
         const w = Math.min(doc.getTextWidth(label) + 22, contentW);
@@ -187,7 +187,11 @@ export async function downloadItineraryPdf(trip: Trip, added: Set<string>, insig
         doc.link(margin, y - 2, w, h, { url: item.deepLink });
         y += h + 8;
       } else if (item.type === "bookable" && item.noMatchReason) {
-        para(item.noMatchReason, { size: 8, color: [160, 160, 160], gap: 6 });
+        para(noMatchReasonLabel(item.noMatchReason, lang), {
+          size: 8,
+          color: [160, 160, 160],
+          gap: 6,
+        });
       } else {
         y += 6;
       }
@@ -197,7 +201,7 @@ export async function downloadItineraryPdf(trip: Trip, added: Set<string>, insig
     for (const ins of insights.filter((i) => i.day === day)) {
       doc.setFont("helvetica", "bold");
       doc.setFontSize(8.5);
-      const head = t(`Local insight - ${ins.destination}`);
+      const head = t(B.pdfLocalInsight(ins.destination));
       const body = doc.splitTextToSize(t(ins.tip), contentW - 20) as string[];
       const boxH = 16 + body.length * 11 + 8;
       ensure(boxH + 6);
@@ -222,7 +226,7 @@ export async function downloadItineraryPdf(trip: Trip, added: Set<string>, insig
   doc.setDrawColor(...HAIRLINE);
   doc.line(margin, y, pageW - margin, y);
   y += 12;
-  para("Built with exploreindonesia.ai  -  prices are live at time of booking.", {
+  para(B.pdfFooter, {
     size: 8,
     color: MUTED,
   });

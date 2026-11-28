@@ -165,7 +165,7 @@ function FooterBar() {
                 {/* noindex page: rel=nofollow so a site-wide link doesn't point
                     crawlers at something that can never rank. */}
                 <a
-                  href="/p1"
+                  href={lang === "id" ? "/id/p1" : "/p1"}
                   rel="nofollow"
                   className="text-white/75 hover:text-white transition-colors"
                 >

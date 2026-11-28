@@ -77,6 +77,9 @@ export const TripPreferencesSchema = z.object({
   pace: z.enum(["relaxed", "balanced", "packed"]).optional(),
   notes: z.string().max(4000).optional(),
   existingItinerary: z.string().max(20000).optional(),
+  // UI language of the builder that sent the request. "id" makes the model
+  // write user-facing text in Bahasa Indonesia; absent means English.
+  lang: z.enum(["en", "id"]).optional(),
 });
 
 export type TripPreferences = z.infer<typeof TripPreferencesSchema>;

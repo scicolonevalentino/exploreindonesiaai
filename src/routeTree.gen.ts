@@ -29,6 +29,7 @@ import { Route as AuthCallbackRouteImport } from './routes/auth.callback'
 import { Route as DestinationsIndexRouteImport } from './routes/destinations.index'
 import { Route as DestinationsDestinationRouteImport } from './routes/destinations.$destination'
 import { Route as IdIndexRouteImport } from './routes/id.index'
+import { Route as IdP1RouteImport } from './routes/id.p1'
 import { Route as OauthAuthorizeRouteImport } from './routes/oauth.authorize'
 import { Route as OauthOtpRouteImport } from './routes/oauth.otp'
 import { Route as OauthRegisterRouteImport } from './routes/oauth.register'
@@ -147,6 +148,11 @@ const IdIndexRoute = IdIndexRouteImport.update({
   path: '/id/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const IdP1Route = IdP1RouteImport.update({
+  id: '/id/p1',
+  path: '/id/p1',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const OauthAuthorizeRoute = OauthAuthorizeRouteImport.update({
   id: '/oauth/authorize',
   path: '/oauth/authorize',
@@ -243,6 +249,7 @@ export interface FileRoutesByFullPath {
   '/api/mcp': typeof ApiMcpRoute
   '/auth/callback': typeof AuthCallbackRoute
   '/destinations/$destination': typeof DestinationsDestinationRoute
+  '/id/p1': typeof IdP1Route
   '/oauth/authorize': typeof OauthAuthorizeRoute
   '/oauth/otp': typeof OauthOtpRoute
   '/oauth/register': typeof OauthRegisterRoute
@@ -280,6 +287,7 @@ export interface FileRoutesByTo {
   '/api/mcp': typeof ApiMcpRoute
   '/auth/callback': typeof AuthCallbackRoute
   '/destinations/$destination': typeof DestinationsDestinationRoute
+  '/id/p1': typeof IdP1Route
   '/oauth/authorize': typeof OauthAuthorizeRoute
   '/oauth/otp': typeof OauthOtpRoute
   '/oauth/register': typeof OauthRegisterRoute
@@ -318,6 +326,7 @@ export interface FileRoutesById {
   '/api/mcp': typeof ApiMcpRoute
   '/auth/callback': typeof AuthCallbackRoute
   '/destinations/$destination': typeof DestinationsDestinationRoute
+  '/id/p1': typeof IdP1Route
   '/oauth/authorize': typeof OauthAuthorizeRoute
   '/oauth/otp': typeof OauthOtpRoute
   '/oauth/register': typeof OauthRegisterRoute
@@ -357,6 +366,7 @@ export interface FileRouteTypes {
     | '/api/mcp'
     | '/auth/callback'
     | '/destinations/$destination'
+    | '/id/p1'
     | '/oauth/authorize'
     | '/oauth/otp'
     | '/oauth/register'
@@ -394,6 +404,7 @@ export interface FileRouteTypes {
     | '/api/mcp'
     | '/auth/callback'
     | '/destinations/$destination'
+    | '/id/p1'
     | '/oauth/authorize'
     | '/oauth/otp'
     | '/oauth/register'
@@ -431,6 +442,7 @@ export interface FileRouteTypes {
     | '/api/mcp'
     | '/auth/callback'
     | '/destinations/$destination'
+    | '/id/p1'
     | '/oauth/authorize'
     | '/oauth/otp'
     | '/oauth/register'
@@ -469,6 +481,7 @@ export interface RootRouteChildren {
   ApiMcpRoute: typeof ApiMcpRoute
   AuthCallbackRoute: typeof AuthCallbackRoute
   DestinationsDestinationRoute: typeof DestinationsDestinationRoute
+  IdP1Route: typeof IdP1Route
   OauthAuthorizeRoute: typeof OauthAuthorizeRoute
   OauthOtpRoute: typeof OauthOtpRoute
   OauthRegisterRoute: typeof OauthRegisterRoute
@@ -630,6 +643,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IdIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/id/p1': {
+      id: '/id/p1'
+      path: '/id/p1'
+      fullPath: '/id/p1'
+      preLoaderRoute: typeof IdP1RouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/oauth/authorize': {
       id: '/oauth/authorize'
       path: '/oauth/authorize'
@@ -759,6 +779,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiMcpRoute: ApiMcpRoute,
   AuthCallbackRoute: AuthCallbackRoute,
   DestinationsDestinationRoute: DestinationsDestinationRoute,
+  IdP1Route: IdP1Route,
   OauthAuthorizeRoute: OauthAuthorizeRoute,
   OauthOtpRoute: OauthOtpRoute,
   OauthRegisterRoute: OauthRegisterRoute,

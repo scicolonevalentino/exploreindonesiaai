@@ -18,6 +18,7 @@ import type { GeometryCollection, Topology } from "topojson-specification";
 import type { Feature, Geometry } from "geojson";
 import topoData from "@/data/indonesia-topo.json";
 import type { Stop, StopExperience } from "@/lib/trip/places";
+import { builderT, slotLabel, type Lang } from "@/lib/i18n";
 
 // Decode the Indonesia coastline once, at module load — pure data, no per-render
 // cost. Provinces are all filled the same colour, so we treat them as one mass.
@@ -91,7 +92,9 @@ export default function TripMap({
   stops,
   onJump,
   onBook,
+  lang = "en",
 }: {
+  lang?: Lang;
   stops: Stop[];
   onJump?: (day: number) => void;
   onBook?: (exp: StopExperience) => void;
@@ -184,9 +187,7 @@ export default function TripMap({
         className="block h-auto rounded-2xl border"
         style={{ borderColor: "var(--border-cream)", background: C.sea }}
         role="img"
-        aria-label={`Map of your trip with ${stops.length} stops: ${stops
-          .map((s) => s.label)
-          .join(", ")}.`}
+        aria-label={builderT(lang).mapAria(stops.length, stops.map((s) => s.label).join(", "))}
       >
         <g>
           {LAND.map((f, i) => {
@@ -242,9 +243,7 @@ export default function TripMap({
             >
               <button
                 type="button"
-                aria-label={`${s.label}, ${s.experiences.length} bookable ${
-                  s.experiences.length === 1 ? "experience" : "experiences"
-                }`}
+                aria-label={builderT(lang).pinAria(s.label, s.experiences.length)}
                 onClick={() => setPinned((p) => (p === i ? null : i))}
                 className="grid place-items-center rounded-full font-medium transition-transform hover:scale-110 focus:outline-none focus-visible:ring-2"
                 style={{
@@ -300,8 +299,8 @@ export default function TripMap({
                               {e.title}
                             </div>
                             <div className="mt-0.5 text-[11px] text-[var(--slate-muted)]">
-                              Day {e.day}
-                              {e.time ? ` · ${e.time}` : ""}
+                              {builderT(lang).dayN(e.day)}
+                              {e.time ? ` · ${slotLabel(e.time, lang)}` : ""}
                               {price ? ` · ${price}` : ""}
                             </div>
                           </div>

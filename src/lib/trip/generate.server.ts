@@ -70,6 +70,18 @@ Rules:
 - Descriptions: 1-2 concrete sentences. Realistic timing, travel times, and geography (don't zigzag between regions).
 - House style: NEVER use em dashes or en dashes (the "—" or "–" characters) in title, summary, or description. Use commas, or split into short sentences, instead.`;
 
+// Appended to the system prompt when the request comes from the Indonesian
+// builder. Only user-facing prose changes language; the JSON keys, the enum
+// values ("time", "type", "category") and searchQuery stay English because the
+// UI and the partner matching depend on them.
+const INDONESIAN_OUTPUT = `
+
+LANGUAGE: the user is on the Indonesian site. Write "title", "summary", "description" (meta and items) and any refusal "reason" in natural, friendly Bahasa Indonesia, addressing the user as "kamu" (never "Anda"), the way a well-travelled Indonesian friend would write. Keep place names, landmark names, airline/ferry/partner brand and product names as they are (e.g. "Borobudur", "Malioboro", "Grab", "Gojek"). Keep prices and currency amounts exactly as numbers with their currency (e.g. "IDR 25.000" or "Rp25.000"). The house style still applies: no em dashes or en dashes. Everything else stays as specified above: JSON keys, "time" values ("Morning", "Afternoon", "Evening", "Full day"), "type", "category" and "suggested" stay in English, and "searchQuery" stays a precise ENGLISH marketplace search phrase.`;
+
+export function systemPromptFor(lang: TripPreferences["lang"]): string {
+  return lang === "id" ? SYSTEM_PROMPT + INDONESIAN_OUTPUT : SYSTEM_PROMPT;
+}
+
 // Parse one NDJSON line into a TripPart, or null to skip (fences, blanks, a
 // truncated final line, or an item that fails validation).
 function parseLine(raw: string): TripPart | null {
@@ -128,6 +140,9 @@ function parseLine(raw: string): TripPart | null {
 export async function* streamTripParts(prefs: TripPreferences): AsyncGenerator<TripPart> {
   const apiKey = process.env.ANTHROPIC_API_KEY;
   if (!apiKey) throw new GenerationFailedError("ANTHROPIC_API_KEY is not configured");
+  // The language travels in the system prompt; the user turn stays exactly the
+  // trip input (unchanged for English requests, which never carry lang).
+  const { lang, ...userPrefs } = prefs;
 
   const res = await fetch("https://api.anthropic.com/v1/messages", {
     method: "POST",
@@ -140,8 +155,8 @@ export async function* streamTripParts(prefs: TripPreferences): AsyncGenerator<T
       model: "claude-sonnet-4-6",
       max_tokens: 16000,
       stream: true,
-      system: SYSTEM_PROMPT,
-      messages: [{ role: "user", content: JSON.stringify(prefs) }],
+      system: systemPromptFor(lang),
+      messages: [{ role: "user", content: JSON.stringify(userPrefs) }],
     }),
   });
 

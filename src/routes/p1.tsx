@@ -49,6 +49,7 @@ import { GenerationLimitModal } from "@/components/GenerationLimitModal";
 import { AuthStatus } from "@/components/AuthStatus";
 import { PUBLIC_AUTH_UI } from "@/lib/public-auth-ui";
 import { toast } from "sonner";
+import { builderT, noMatchReasonLabel, slotLabel, type Lang } from "@/lib/i18n";
 
 // localStorage key for stashing a freshly built trip when a signed-out visitor
 // clicks the CTA — restored + auto-saved after they complete the magic link.
@@ -130,14 +131,13 @@ const DEFAULT_THUMB = { Icon: Camera, grad: "linear-gradient(135deg,#0a8a6e,#065
 // a whole-day tour sits above any stray Morning/Afternoon items.
 const SLOT_ORDER = ["Full day", "Morning", "Afternoon", "Evening"] as const;
 
-const INSIGHT_LABEL: Record<InsightLabel, { text: string; bg: string; fg: string }> = {
-  ai_blind_spot: {
-    text: "AI assistants get this wrong",
-    bg: "var(--gold-warm)",
-    fg: "var(--navy-deep)",
-  },
-  local_knowledge: { text: "Local knowledge", bg: "var(--blue-bright)", fg: "#ffffff" },
-  easy_to_miss: { text: "Easy to miss", bg: "var(--navy-deep)", fg: "#ffffff" },
+const INSIGHT_LABEL: Record<
+  InsightLabel,
+  { key: "insightAiBlindSpot" | "insightLocal" | "insightEasyToMiss"; bg: string; fg: string }
+> = {
+  ai_blind_spot: { key: "insightAiBlindSpot", bg: "var(--gold-warm)", fg: "var(--navy-deep)" },
+  local_knowledge: { key: "insightLocal", bg: "var(--blue-bright)", fg: "#ffffff" },
+  easy_to_miss: { key: "insightEasyToMiss", bg: "var(--navy-deep)", fg: "#ffffff" },
 };
 
 /* -------------------------------------------------------------------------- */
@@ -181,7 +181,7 @@ type Stage = "input" | "building" | "trip";
 export function P1Page({
   embedded = false,
   lang = "en",
-}: { embedded?: boolean; lang?: "en" | "id" } = {}) {
+}: { embedded?: boolean; lang?: Lang } = {}) {
   const [stage, setStage] = useState<Stage>("input");
   const [prompt, setPrompt] = useState("");
   const [trip, setTrip] = useState<Trip | null>(null);
@@ -195,6 +195,7 @@ export function P1Page({
   const restoredRef = useRef(false);
   const komoStartedRef = useRef(false);
   const rootRef = useRef<HTMLDivElement>(null);
+  const B = builderT(lang);
 
   useEffect(() => {
     if (embedded) {
@@ -251,12 +252,15 @@ export function P1Page({
         prompt: stash.prompt ?? "",
       })
         .then(() => {
-          toast.success("Saved to your trips ✓, your download is starting.");
-          downloadItineraryPdf(stash.trip, new Set(stash.added ?? []), stash.insights ?? []).catch(
-            () => toast.error("Couldn't generate the PDF, try again."),
-          );
+          toast.success(B.savedDownloading);
+          downloadItineraryPdf(
+            stash.trip,
+            new Set(stash.added ?? []),
+            stash.insights ?? [],
+            lang,
+          ).catch(() => toast.error(B.pdfFailed));
         })
-        .catch(() => toast.error("Couldn't save automatically, hit Save & Download again."));
+        .catch(() => toast.error(B.autoSaveFailed));
     } catch {
       // Corrupt stash — drop it silently.
     }
@@ -324,7 +328,7 @@ export function P1Page({
     setInsights([]);
 
     let meta: { title: string; summary: string; days: number } = {
-      title: "Your Indonesia Trip",
+      title: B.fallbackTitle,
       summary: "",
       days: 0,
     };
@@ -334,16 +338,16 @@ export function P1Page({
       const res = await fetch("/api/public/build-trip", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ prompt: submitted }),
+        // English keeps the exact pre-i18n body; Indonesian adds lang so the
+        // model writes the user-facing text in Bahasa Indonesia.
+        body: JSON.stringify(lang === "id" ? { prompt: submitted, lang } : { prompt: submitted }),
       });
 
       // Validation / rate-limit errors come back as plain JSON, not a stream.
       if (!res.ok || !res.body) {
         const data = (await res.json().catch(() => ({}))) as { error?: string };
         throw new Error(
-          data.error === "generation_failed"
-            ? "Couldn't build your trip right now, please try again."
-            : (data.error ?? "Something went wrong"),
+          data.error === "generation_failed" ? B.buildFailed : (data.error ?? B.somethingWrong),
         );
       }
 
@@ -389,9 +393,7 @@ export function P1Page({
             setInsights(got);
             if (got.length) trackEvent("insights_shown", { count: got.length });
           } else if (msg.type === "refusal") {
-            refusalReason =
-              msg.reason ||
-              "That doesn't look like a trip. Tell me where in Indonesia you'd like to go.";
+            refusalReason = msg.reason || B.refusalDefault;
           } else if (msg.type === "error") {
             streamError = true;
           }
@@ -405,7 +407,7 @@ export function P1Page({
         throw new Error(refusalReason);
       }
       if (streamError || collected.length === 0) {
-        throw new Error("Couldn't build your trip right now, please try again.");
+        throw new Error(B.buildFailed);
       }
       trackEvent("trip_generated", { days: meta.days, items: collected.length });
       // Count this completed build against the right daily allowance (server
@@ -431,7 +433,7 @@ export function P1Page({
               ? {
                   ...it,
                   matchStatus: "no_match",
-                  noMatchReason: "Matching unavailable, try again later",
+                  noMatchReason: B.matchingUnavailable,
                 }
               : it,
           ),
@@ -439,7 +441,7 @@ export function P1Page({
       }
       setMatching(false);
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Something went wrong");
+      setError(err instanceof Error ? err.message : B.somethingWrong);
       setStage("input");
     }
   }
@@ -450,7 +452,7 @@ export function P1Page({
       className={embedded ? "flex flex-col" : "min-h-screen flex flex-col"}
       style={{ backgroundColor: "#faf9f5" }}
     >
-      {PUBLIC_AUTH_UI && !embedded && <AuthStatus />}
+      {PUBLIC_AUTH_UI && !embedded && <AuthStatus lang={lang} />}
       {stage === "input" && (
         <InputStage
           value={prompt}
@@ -461,7 +463,7 @@ export function P1Page({
           lang={lang}
         />
       )}
-      {stage === "building" && <BuildingStage />}
+      {stage === "building" && <BuildingStage lang={lang} />}
       {stage === "trip" && trip && (
         <TripStage
           trip={trip}
@@ -469,19 +471,22 @@ export function P1Page({
           insights={insights}
           prompt={prompt}
           onEdit={() => setStage("input")}
+          lang={lang}
         />
       )}
       <GenerationLimitModal
         open={limitOpen}
         onOpenChange={setLimitOpen}
         limit={DAILY_GENERATION_LIMIT}
+        lang={lang}
       />
       <AuthSaveModal
         open={signupWallOpen}
         onOpenChange={setSignupWallOpen}
         onBeforeAuth={() => {}}
-        title="Keep planning — it's free"
-        description="You've used today's free trips. Create a free account to keep building itineraries and save them all in one place."
+        title={B.wallTitle}
+        description={B.wallDescription}
+        lang={lang}
       />
     </div>
   );
@@ -544,6 +549,7 @@ function InputStage({
   lang?: "en" | "id";
 }) {
   const L = INPUT_COPY[lang];
+  const B = builderT(lang);
   const trimmedLength = value.trim().length;
   const canSubmit = trimmedLength >= MIN_PASTE_LENGTH;
 
@@ -555,9 +561,9 @@ function InputStage({
   });
   useEffect(() => {
     if (micStatus === "error") {
-      toast.error("Couldn't hear you. Check microphone permission and try again.");
+      toast.error(B.micError);
     }
-  }, [micStatus]);
+  }, [micStatus, B]);
 
   // Upload an itinerary file (Word/Excel). Parsed in-browser via the lazily
   // imported extractor; only the resulting text is placed into the textarea so
@@ -583,12 +589,10 @@ function InputStage({
       setUploadedName(res.filename);
       trackEvent("itinerary_uploaded", { kind: res.kind, truncated: res.truncated });
       if (res.truncated) {
-        toast.info("That itinerary was long, so we used the first part. Edit it above if needed.");
+        toast.info(B.uploadTruncated);
       }
     } catch (err) {
-      setUploadError(
-        err instanceof Error ? err.message : "Couldn't read that file. Try pasting the text.",
-      );
+      setUploadError(err instanceof Error ? err.message : B.uploadFailed);
     } finally {
       setUploading(false);
       if (fileInputRef.current) fileInputRef.current.value = ""; // allow re-uploading the same file
@@ -620,23 +624,23 @@ function InputStage({
               className="text-xs sm:text-sm font-semibold uppercase tracking-[0.22em] mb-6"
               style={{ color: "var(--blue-ice)" }}
             >
-              AI itinerary planning · Powered by real experiences
+              {B.heroKicker}
             </p>
             <h1
               className="text-4xl sm:text-6xl md:text-7xl font-bold leading-[1.05] mb-4"
               style={{ fontFamily: "var(--font-serif)" }}
             >
-              Have you planned your trip to Indonesia?
+              {B.heroTitle}
             </h1>
             <p
               className="text-4xl sm:text-6xl md:text-7xl italic leading-[1.05] mb-10"
               style={{ fontFamily: "var(--font-serif)", color: "var(--gold-warm)" }}
             >
-              We make it <span className="whitespace-nowrap">ready-to-book</span>
+              {B.heroMakeIt}
+              <span className="whitespace-nowrap">{B.heroReady}</span>
             </p>
             <p className="text-base sm:text-lg max-w-2xl mx-auto text-white/80 mb-10">
-              Paste an Indonesia itinerary from ChatGPT, a blog, or your own notes. We turn it into
-              a structured, day-by-day trip with bookable stays, transfers, tours, and experiences.
+              {B.heroIntro}
             </p>
           </>
         )}
@@ -814,23 +818,10 @@ function InputStage({
 
 /* ---- Stage 2: Building (prototype assembling screen, real async) ---- */
 
-const STEPS = [
-  { num: 1, title: "Your plan", sub: "as you wrote it" },
-  { num: 2, title: "Reading", sub: "day by day" },
-  { num: 3, title: "Grouping", sub: "what fits together" },
-  { num: 4, title: "Designing", sub: "your itinerary" },
-  { num: 5, title: "Finding", sub: "real experiences" },
-];
-
-const PROGRESS_MSGS = [
-  "Reading your trip line by line…",
-  "Grouping activities into days…",
-  "Checking routes, timing and geography…",
-  "Writing your day-by-day plan…",
-  "Almost there, polishing the details…",
-];
-
-function BuildingStage() {
+function BuildingStage({ lang }: { lang: Lang }) {
+  const B = builderT(lang);
+  const STEPS = B.steps;
+  const PROGRESS_MSGS = B.progressMsgs;
   // Generation takes ~30-60s; advance steps on a timer but never claim "done" —
   // the parent switches stage when the real response lands.
   const [activeStep, setActiveStep] = useState(0);
@@ -841,7 +832,7 @@ function BuildingStage() {
       setActiveStep((s) => Math.min(s + 1, STEPS.length - 1));
     }, STEP_MS);
     return () => clearInterval(timer);
-  }, []);
+  }, [STEPS.length]);
 
   const pct = ((activeStep + 1) / (STEPS.length + 1)) * 100;
 
@@ -857,13 +848,13 @@ function BuildingStage() {
         className="text-xs sm:text-sm font-semibold uppercase tracking-[0.22em] mb-4"
         style={{ color: "var(--blue-ice)" }}
       >
-        02 · Assembling
+        {B.buildingKicker}
       </p>
       <h2
         className="text-4xl sm:text-5xl font-bold mb-8 text-center"
         style={{ fontFamily: "var(--font-serif)" }}
       >
-        Building your trip…
+        {B.buildingTitle}
       </h2>
 
       {/* Komo packs the bags while the AI works — a little life during the wait. */}
@@ -891,7 +882,7 @@ function BuildingStage() {
                   className="text-[10px] uppercase tracking-widest mb-1"
                   style={{ color: "var(--blue-ice)" }}
                 >
-                  Step {s.num}
+                  {B.stepLabel} {s.num}
                 </div>
                 <div className="font-semibold text-sm">{s.title}</div>
                 <div className="text-xs text-white/60 mt-0.5">{s.sub}</div>
@@ -904,7 +895,7 @@ function BuildingStage() {
 
       <div className="w-full max-w-2xl">
         <div className="flex items-center justify-between text-xs uppercase tracking-widest text-white/60 mb-2">
-          <span>This usually takes about a minute</span>
+          <span>{B.usuallyMinute}</span>
           <span>{Math.round(pct)}%</span>
         </div>
         <div
@@ -913,7 +904,7 @@ function BuildingStage() {
           aria-valuemin={0}
           aria-valuemax={100}
           aria-valuenow={Math.round(pct)}
-          aria-label="Building your trip"
+          aria-label={B.buildingAria}
         >
           <div
             className="h-full transition-all duration-700"
@@ -947,13 +938,16 @@ function TripStage({
   insights,
   prompt,
   onEdit,
+  lang,
 }: {
   trip: Trip;
   matching: boolean;
   insights: Insight[];
   prompt: string;
   onEdit: () => void;
+  lang: Lang;
 }) {
+  const B = builderT(lang);
   const itemsByDay = new Map<number, ItineraryItem[]>();
   for (const item of trip.items) {
     itemsByDay.set(item.day, [...(itemsByDay.get(item.day) ?? []), item]);
@@ -962,10 +956,10 @@ function TripStage({
   const recommendedCount = trip.items.filter((i) => i.suggested).length;
   const bookableCount = trip.items.filter((i) => i.type === "bookable" && !i.suggested).length;
   const STATS = [
-    { n: trip.days, label: "Days" },
-    { n: bookableCount, label: "Experiences" },
-    { n: recommendedCount, label: "Recommended" },
-    { n: insights.length, label: "Local insights" },
+    { n: trip.days, label: B.statDays },
+    { n: bookableCount, label: B.statExperiences },
+    { n: recommendedCount, label: B.statRecommended },
+    { n: insights.length, label: B.statInsights },
   ];
 
   // Day-by-day vs map. The Map tab is only offered when we can geolocate at
@@ -1083,24 +1077,20 @@ function TripStage({
       return;
     }
     if (!user) {
-      downloadItineraryPdf(trip, added, insights).catch(() =>
-        toast.error("Couldn't generate the PDF, try again."),
-      );
+      downloadItineraryPdf(trip, added, insights, lang).catch(() => toast.error(B.pdfFailed));
       return;
     }
     setSaving(true);
     try {
       await saveTrip({ trip, insights, added, prompt });
-      toast.success("Saved to your trips ✓, your download is starting.");
+      toast.success(B.savedDownloading);
     } catch {
       // The PDF is still worth having even if the save hiccups.
-      toast.error("Couldn't save to your account, downloading anyway.");
+      toast.error(B.saveFailedDownloading);
     } finally {
       setSaving(false);
     }
-    downloadItineraryPdf(trip, added, insights).catch(() =>
-      toast.error("Couldn't generate the PDF, try again."),
-    );
+    downloadItineraryPdf(trip, added, insights, lang).catch(() => toast.error(B.pdfFailed));
   };
 
   return (
@@ -1115,8 +1105,8 @@ function TripStage({
           className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium text-[var(--navy-deep)] hover:underline px-1.5 sm:px-2 py-1"
         >
           <ArrowLeft className="w-3.5 h-3.5" aria-hidden />
-          Edit
-          <span className="hidden sm:inline"> itinerary</span>
+          {B.edit}
+          <span className="hidden sm:inline">{B.editSuffix}</span>
         </button>
       </header>
 
@@ -1131,10 +1121,10 @@ function TripStage({
                 <>
                   {/* Komo keeps working while live prices are still resolving. */}
                   <img src="/komo-mascot.webp" alt="" className="ei-komo-sm" aria-hidden="true" />
-                  Your trip · Matching live prices…
+                  {B.matchingKicker}
                 </>
               ) : (
-                "Your trip · Ready to book"
+                B.readyKicker
               )}
             </p>
             <h1
@@ -1183,7 +1173,7 @@ function TripStage({
                       : "text-[var(--slate-muted)] hover:text-[var(--navy-deep)]"
                   }`}
                 >
-                  {v === "day" ? "Day by day" : "Map"}
+                  {v === "day" ? B.viewDay : B.viewMap}
                 </button>
               ))}
             </div>
@@ -1198,11 +1188,11 @@ function TripStage({
                   className="rounded-2xl border h-80 flex items-center justify-center text-sm text-[var(--slate-muted)]"
                   style={{ borderColor: "var(--border-cream)", background: "#eaf2ee" }}
                 >
-                  Loading map…
+                  {B.loadingMap}
                 </div>
               }
             >
-              <TripMap stops={stops} onJump={jumpToDay} onBook={bookFromMap} />
+              <TripMap stops={stops} onJump={jumpToDay} onBook={bookFromMap} lang={lang} />
             </Suspense>
           </div>
         ) : (
@@ -1218,13 +1208,14 @@ function TripStage({
                       insights={insights.filter((ins) => ins.day === day)}
                       added={added}
                       onToggle={toggle}
+                      lang={lang}
                     />
                   </div>
                 ))}
             </div>
 
             {/* The last card before Save & Download: travel insurance (EKTA). */}
-            <InsuranceCard />
+            <InsuranceCard lang={lang} />
           </>
         )}
       </section>
@@ -1241,9 +1232,9 @@ function TripStage({
           style={{ borderColor: "var(--border-cream)" }}
         >
           <div className="text-sm">
-            <span className="font-semibold">{totals.count} experiences added</span>
+            <span className="font-semibold">{B.experiencesAdded(totals.count)}</span>
             <span className="text-[var(--slate-muted)] mx-3">·</span>
-            <span className="text-[var(--slate-muted)]">Estimated total </span>
+            <span className="text-[var(--slate-muted)]">{B.estimatedTotal}</span>
             <span
               className="font-bold text-xl"
               style={{ fontFamily: "var(--font-sans)", color: "var(--navy-deep)" }}
@@ -1257,7 +1248,7 @@ function TripStage({
                   style={{ backgroundColor: "var(--teal-link)" }}
                   aria-hidden
                 />
-                still updating
+                {B.stillUpdating}
               </span>
             )}
           </div>
@@ -1268,7 +1259,7 @@ function TripStage({
               disabled={saving}
               className="inline-flex items-center gap-2 font-semibold px-6 py-3 rounded-full border-2 border-[var(--navy-deep)] text-[var(--navy-deep)] bg-transparent hover:bg-[var(--navy-deep)] hover:text-white transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
             >
-              <ArrowLeft className="w-4 h-4" aria-hidden /> Edit
+              <ArrowLeft className="w-4 h-4" aria-hidden /> {B.edit}
             </button>
             <button
               type="button"
@@ -1278,13 +1269,13 @@ function TripStage({
             >
               {matching ? (
                 <>
-                  <Lock className="w-4 h-4" aria-hidden /> Finalizing prices…
+                  <Lock className="w-4 h-4" aria-hidden /> {B.finalizingPrices}
                 </>
               ) : saving ? (
-                "Saving…"
+                B.saving
               ) : (
                 <>
-                  Save &amp; Download <span aria-hidden>↓</span>
+                  {B.saveDownload} <span aria-hidden>↓</span>
                 </>
               )}
             </button>
@@ -1292,7 +1283,12 @@ function TripStage({
         </div>
       </div>
 
-      <AuthSaveModal open={authOpen} onOpenChange={setAuthOpen} onBeforeAuth={stashTrip} />
+      <AuthSaveModal
+        open={authOpen}
+        onOpenChange={setAuthOpen}
+        onBeforeAuth={stashTrip}
+        lang={lang}
+      />
     </div>
   );
 }
@@ -1300,7 +1296,8 @@ function TripStage({
 // The closing card of every trip: travel insurance (EKTA affiliate). Optional
 // but highly recommended. Soft mint panel (not the cream of the insight cards)
 // so it ties to the teal shield + CTA and reads as "protection / trust".
-function InsuranceCard() {
+function InsuranceCard({ lang }: { lang: Lang }) {
+  const B = builderT(lang);
   return (
     <div
       className="mt-12 rounded-2xl border p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center gap-5"
@@ -1317,14 +1314,10 @@ function InsuranceCard() {
           className="inline-flex items-center text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded mb-1.5"
           style={{ backgroundColor: "#ffffff", color: "var(--teal-link)" }}
         >
-          Optional but highly recommended
+          {B.insuranceKicker}
         </span>
-        <h3 className="font-bold text-lg">Protect your trip with travel insurance</h3>
-        <p className="text-sm text-[var(--slate-muted)] mt-1 max-w-2xl">
-          Indonesia means scooters, boats, volcanoes and remote islands. EKTA covers medical
-          emergencies, trip cancellations and lost luggage, with cover you can buy online in minutes
-          before you fly.
-        </p>
+        <h3 className="font-bold text-lg">{B.insuranceTitle}</h3>
+        <p className="text-sm text-[var(--slate-muted)] mt-1 max-w-2xl">{B.insuranceBody}</p>
       </div>
       <a
         href={EKTA_INSURANCE_URL}
@@ -1334,7 +1327,7 @@ function InsuranceCard() {
         className="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-bold text-white shadow-sm shrink-0 transition-all hover:-translate-y-0.5 hover:brightness-110"
         style={{ backgroundColor: "var(--blue-bright)" }}
       >
-        Get covered with EKTA <ExternalLink className="w-4 h-4" aria-hidden />
+        {B.insuranceCta} <ExternalLink className="w-4 h-4" aria-hidden />
       </a>
     </div>
   );
@@ -1342,7 +1335,7 @@ function InsuranceCard() {
 
 // Woven into the day blocks like the prototype's self-guided cards: same
 // dashed-card anatomy (round icon, uppercase kicker, bold title, muted body).
-function InsightCard({ insight }: { insight: Insight }) {
+function InsightCard({ insight, lang }: { insight: Insight; lang: Lang }) {
   const label = INSIGHT_LABEL[insight.label] ?? INSIGHT_LABEL.local_knowledge;
   return (
     <div
@@ -1361,7 +1354,7 @@ function InsightCard({ insight }: { insight: Insight }) {
             className="inline-flex items-center text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded"
             style={{ backgroundColor: label.bg, color: label.fg }}
           >
-            {label.text}
+            {builderT(lang)[label.key]}
           </span>
         </div>
         <h3 className="font-bold text-base">{insight.destination}</h3>
@@ -1377,13 +1370,16 @@ function DayBlock({
   insights,
   added,
   onToggle,
+  lang,
 }: {
   day: number;
   items: ItineraryItem[];
   insights: Insight[];
   added: Set<string>;
   onToggle: (key: string, item: ItineraryItem) => void;
+  lang: Lang;
 }) {
+  const B = builderT(lang);
   return (
     <div>
       <div className="flex items-center gap-4 mb-4">
@@ -1391,7 +1387,7 @@ function DayBlock({
           className="rounded-xl px-3 py-2 text-center text-white shrink-0"
           style={{ backgroundColor: "var(--navy-deep)" }}
         >
-          <div className="text-[10px] uppercase tracking-widest opacity-70">Day</div>
+          <div className="text-[10px] uppercase tracking-widest opacity-70">{B.day}</div>
           <div
             className="text-xl font-bold leading-none"
             style={{ fontFamily: "var(--font-sans)" }}
@@ -1401,7 +1397,7 @@ function DayBlock({
         </div>
         <div className="flex-1">
           <h2 className="text-2xl font-bold" style={{ fontFamily: "var(--font-sans)" }}>
-            {items[0]?.location ?? `Day ${day}`}
+            {items[0]?.location ?? B.dayN(day)}
           </h2>
         </div>
         <div
@@ -1423,7 +1419,7 @@ function DayBlock({
                 className="text-[11px] font-bold uppercase tracking-[0.18em]"
                 style={{ color: "var(--slate-muted)" }}
               >
-                {slot}
+                {slotLabel(slot, lang)}
               </p>
               {inSlot.map(({ item, i }) => (
                 <ItemCard
@@ -1431,13 +1427,14 @@ function DayBlock({
                   item={item}
                   added={added.has(`${day}-${i}`)}
                   onToggle={() => onToggle(`${day}-${i}`, item)}
+                  lang={lang}
                 />
               ))}
             </div>
           );
         })}
         {insights.map((insight, i) => (
-          <InsightCard key={`ins-${day}-${i}`} insight={insight} />
+          <InsightCard key={`ins-${day}-${i}`} insight={insight} lang={lang} />
         ))}
       </div>
     </div>
@@ -1448,11 +1445,14 @@ function ItemCard({
   item,
   added,
   onToggle,
+  lang,
 }: {
   item: ItineraryItem;
   added: boolean;
   onToggle: () => void;
+  lang: Lang;
 }) {
+  const B = builderT(lang);
   // Informational items use the prototype's dashed "self-guided" card.
   if (item.type === "informational") {
     const isTransport = item.category === "on_demand_transport";
@@ -1476,8 +1476,8 @@ function ItemCard({
             className="text-[10px] uppercase tracking-widest font-semibold mb-1"
             style={{ color: "var(--teal-link)" }}
           >
-            {isTransport ? "On the spot · Grab / Gojek" : "Good to know"}
-            {item.time ? ` · ${item.time}` : ""}
+            {isTransport ? B.onTheSpot : B.goodToKnow}
+            {item.time ? ` · ${slotLabel(item.time, lang)}` : ""}
           </p>
           <h3 className="font-bold text-base">{item.title}</h3>
           <p className="text-sm text-[var(--slate-muted)] mt-1">{item.description}</p>
@@ -1490,7 +1490,8 @@ function ItemCard({
   const matched = item.matchStatus === "matched" && item.deepLink;
   const pending = item.matchStatus === "pending";
   // An eSIM is bought, not booked.
-  const bookVerb = item.category === "esim" ? "Buy" : "Book";
+  const isEsim = item.category === "esim";
+  const noMatch = noMatchReasonLabel(item.noMatchReason ?? B.notBookable, lang);
 
   return (
     <div
@@ -1536,7 +1537,7 @@ function ItemCard({
                 className="inline-flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider"
                 style={{ color: "#b58a3a" }}
               >
-                <Sparkles className="w-3 h-3" aria-hidden /> Recommended
+                <Sparkles className="w-3 h-3" aria-hidden /> {B.recommended}
               </span>
             )}
             {matched && item.partner && (
@@ -1552,7 +1553,7 @@ function ItemCard({
                 className="text-[10px] font-semibold uppercase tracking-wider animate-pulse"
                 style={{ color: "var(--teal-link)" }}
               >
-                ● Matching…
+                {B.matching}
               </span>
             )}
           </div>
@@ -1576,6 +1577,9 @@ function ItemCard({
               <div>
                 {item.price !== undefined ? (
                   <>
+                    {lang === "id" && (
+                      <span className="text-xs text-[var(--slate-muted)] mr-1">{B.from}</span>
+                    )}
                     <span
                       className="text-2xl font-bold"
                       style={{ fontFamily: "var(--font-sans)", color: "var(--navy-deep)" }}
@@ -1583,10 +1587,12 @@ function ItemCard({
                       {item.currency === "USD" || !item.currency ? "$" : `${item.currency} `}
                       {item.price}
                     </span>
-                    <span className="text-xs text-[var(--slate-muted)] ml-1">from</span>
+                    {lang !== "id" && (
+                      <span className="text-xs text-[var(--slate-muted)] ml-1">{B.from}</span>
+                    )}
                   </>
                 ) : (
-                  <span className="text-xs text-[var(--slate-muted)]">See price on site</span>
+                  <span className="text-xs text-[var(--slate-muted)]">{B.seePrice}</span>
                 )}
               </div>
               {/* Book is the conversion — the loud, colored, primary CTA. */}
@@ -1598,7 +1604,8 @@ function ItemCard({
                 className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-bold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-110"
                 style={{ backgroundColor: "var(--blue-bright)" }}
               >
-                {bookVerb} now on {platform} <ExternalLink className="w-4 h-4" aria-hidden />
+                {B.bookNowOn(isEsim, platform ?? "")}{" "}
+                <ExternalLink className="w-4 h-4" aria-hidden />
               </a>
               {/* Add-to-trip is the quiet secondary (drives the PDF contents). */}
               <button
@@ -1610,7 +1617,7 @@ function ItemCard({
                     : "text-[var(--slate-muted)] hover:text-[var(--navy-deep)]"
                 }`}
               >
-                {added ? "✓ Added to trip" : "+ Add to trip"}
+                {added ? B.added : B.addToTrip}
               </button>
             </>
           ) : pending ? (
@@ -1625,9 +1632,7 @@ function ItemCard({
               />
             </div>
           ) : (
-            <span className="max-w-[11rem] text-xs text-[var(--slate-muted)]">
-              {item.noMatchReason ?? "Not bookable online"}
-            </span>
+            <span className="max-w-[11rem] text-xs text-[var(--slate-muted)]">{noMatch}</span>
           )}
         </div>
       </div>
@@ -1656,7 +1661,7 @@ function ItemCard({
                 className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-bold text-white shadow-sm"
                 style={{ backgroundColor: "var(--blue-bright)" }}
               >
-                {bookVerb} on {platform} <ExternalLink className="w-4 h-4" aria-hidden />
+                {B.bookOn(isEsim, platform ?? "")} <ExternalLink className="w-4 h-4" aria-hidden />
               </a>
             </div>
             <button
@@ -1666,7 +1671,7 @@ function ItemCard({
                 added ? "text-[var(--teal-link)]" : "text-[var(--slate-muted)]"
               }`}
             >
-              {added ? "✓ Added to trip" : "+ Add to trip"}
+              {added ? B.added : B.addToTrip}
             </button>
           </>
         ) : pending ? (
@@ -1675,9 +1680,7 @@ function ItemCard({
             style={{ backgroundColor: "#e6dfd0" }}
           />
         ) : (
-          <p className="text-xs text-[var(--slate-muted)]">
-            {item.noMatchReason ?? "Not bookable online"}
-          </p>
+          <p className="text-xs text-[var(--slate-muted)]">{noMatch}</p>
         )}
       </div>
     </div>

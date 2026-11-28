@@ -1252,7 +1252,7 @@ function customizeHref(article: Article, lang: Lang) {
     const days = article.tripLengthDays ? ` ${article.tripLengthDays} hari` : "";
     const route = article.route ? ` dengan rute: ${article.route}` : "";
     const prompt = `Buatkan rencana liburan${days} di Indonesia${route}. Dasarnya itinerary "${article.title ?? ""}".`;
-    return `/p1?prompt=${encodeURIComponent(prompt)}`;
+    return `/id/p1?prompt=${encodeURIComponent(prompt)}`;
   }
   const length = article.tripLengthDays ? `${article.tripLengthDays} day ` : "";
   const route = article.route ? ` with this route: ${article.route}` : "";

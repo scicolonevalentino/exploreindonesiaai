@@ -19,13 +19,15 @@ import { getSupabaseBrowserClient } from "@/lib/supabase/client";
 import { stashPendingProfile, markAuthPending } from "@/lib/supabase/profile";
 import { trackEvent } from "@/lib/analytics-events";
 import { toast } from "sonner";
+import { authT, type Lang } from "@/lib/i18n";
 
 export function AuthSaveModal({
   open,
   onOpenChange,
   onBeforeAuth,
-  title = "Save your itinerary",
-  description = "Create a free account to download the PDF and keep your trips in one place.",
+  title,
+  description,
+  lang = "en",
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
@@ -36,7 +38,9 @@ export function AuthSaveModal({
   // "save & download" moment and the anonymous generation-cap signup wall.
   title?: string;
   description?: string;
+  lang?: Lang;
 }) {
+  const A = authT(lang);
   const [firstName, setFirstName] = useState("");
   const [lastName, setLastName] = useState("");
   const [email, setEmail] = useState("");
@@ -60,7 +64,7 @@ export function AuthSaveModal({
 
   const requireConsent = () => {
     if (!consent) {
-      toast.error("Please agree to the Privacy Policy and Terms to continue.");
+      toast.error(A.consentRequired);
       return false;
     }
     return true;
@@ -81,7 +85,7 @@ export function AuthSaveModal({
     });
     if (error) {
       setBusy(null);
-      toast.error("Google sign-in didn't start, please try again.");
+      toast.error(A.googleFailed);
     }
     // On success the browser navigates away; no further state needed.
   };
@@ -136,7 +140,7 @@ export function AuthSaveModal({
     }
     setBusy(null);
     if (error) {
-      toast.error("That code didn't work — check it and try again.");
+      toast.error(A.codeFailed);
       return;
     }
     onOpenChange(false);
@@ -144,16 +148,21 @@ export function AuthSaveModal({
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="sm:max-w-md" style={{ backgroundColor: "var(--cream)" }}>
+      <DialogContent
+        className="sm:max-w-md"
+        closeLabel={lang === "id" ? "Tutup" : undefined}
+        style={{ backgroundColor: "var(--cream)" }}
+      >
         {sent ? (
           <>
             <DialogHeader>
               <DialogTitle className="font-serif text-2xl" style={{ color: "var(--navy-deep)" }}>
-                Enter your code 📩
+                {A.enterCode}
               </DialogTitle>
               <DialogDescription>
-                We emailed a 6-digit code to <strong>{email}</strong>. Enter it below to finish — no
-                need to leave this page. (The email also has a magic link if you prefer.)
+                {A.codeSentPre}
+                <strong>{email}</strong>
+                {A.codeSentPost}
               </DialogDescription>
             </DialogHeader>
             <form onSubmit={verifyCode} className="flex flex-col gap-3 pt-1">
@@ -167,7 +176,7 @@ export function AuthSaveModal({
                 value={otp}
                 onChange={(e) => setOtp(e.target.value.replace(/\D/g, ""))}
                 placeholder="123456"
-                aria-label="6-digit code"
+                aria-label={A.codeAria}
                 className="w-full rounded-md border bg-white px-4 py-2.5 text-center text-lg tracking-[0.4em] outline-none focus:ring-2 focus:ring-ring"
                 style={{ borderColor: "var(--border-cream)" }}
               />
@@ -176,7 +185,7 @@ export function AuthSaveModal({
                 disabled={busy !== null || otp.trim().length < 6}
                 className="inline-flex w-full items-center justify-center gap-2 font-semibold px-6 py-3 rounded-full text-white transition-all bg-[var(--blue-bright)] hover:bg-black focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--blue-bright)] focus-visible:ring-offset-2 focus-visible:ring-offset-white disabled:opacity-60"
               >
-                {busy === "verify" ? "Verifying…" : "Verify & continue"} <span aria-hidden>→</span>
+                {busy === "verify" ? A.verifying : A.verify} <span aria-hidden>→</span>
               </button>
             </form>
             <button
@@ -188,16 +197,16 @@ export function AuthSaveModal({
               className="text-sm underline self-start"
               style={{ color: "var(--teal-link)" }}
             >
-              Use a different email
+              {A.differentEmail}
             </button>
           </>
         ) : (
           <>
             <DialogHeader>
               <DialogTitle className="font-serif text-2xl" style={{ color: "var(--navy-deep)" }}>
-                {title}
+                {title ?? A.defaultTitle}
               </DialogTitle>
-              <DialogDescription>{description}</DialogDescription>
+              <DialogDescription>{description ?? A.defaultDescription}</DialogDescription>
             </DialogHeader>
 
             <div className="flex flex-col gap-4 pt-1">
@@ -209,12 +218,12 @@ export function AuthSaveModal({
                 style={{ borderColor: "var(--border-cream)", color: "var(--navy-deep)" }}
               >
                 <GoogleIcon />
-                {busy === "google" ? "Connecting…" : "Continue with Google"}
+                {busy === "google" ? A.connecting : A.google}
               </button>
 
               <div className="flex items-center gap-3 text-xs text-muted-foreground">
                 <span className="h-px flex-1 bg-[var(--border-cream)]" />
-                or with your email
+                {A.orEmail}
                 <span className="h-px flex-1 bg-[var(--border-cream)]" />
               </div>
 
@@ -225,8 +234,8 @@ export function AuthSaveModal({
                     required
                     value={firstName}
                     onChange={(e) => setFirstName(e.target.value)}
-                    placeholder="Name"
-                    aria-label="First name"
+                    placeholder={A.firstNamePh}
+                    aria-label={A.firstNameAria}
                     autoComplete="given-name"
                     className="w-full rounded-md border bg-white px-4 py-2.5 text-sm outline-none focus:ring-2 focus:ring-ring"
                     style={{ borderColor: "var(--border-cream)" }}
@@ -236,8 +245,8 @@ export function AuthSaveModal({
                     required
                     value={lastName}
                     onChange={(e) => setLastName(e.target.value)}
-                    placeholder="Last name"
-                    aria-label="Last name"
+                    placeholder={A.lastNamePh}
+                    aria-label={A.lastNameAria}
                     autoComplete="family-name"
                     className="w-full rounded-md border bg-white px-4 py-2.5 text-sm outline-none focus:ring-2 focus:ring-ring"
                     style={{ borderColor: "var(--border-cream)" }}
@@ -248,8 +257,8 @@ export function AuthSaveModal({
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="you@email.com"
-                  aria-label="Email address"
+                  placeholder={A.emailPh}
+                  aria-label={A.emailAria}
                   autoComplete="email"
                   className="w-full rounded-md border bg-white px-4 py-2.5 text-sm outline-none focus:ring-2 focus:ring-ring"
                   style={{ borderColor: "var(--border-cream)" }}
@@ -258,8 +267,8 @@ export function AuthSaveModal({
                   type="tel"
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
-                  placeholder="Mobile phone (optional)"
-                  aria-label="Mobile phone (optional)"
+                  placeholder={A.phone}
+                  aria-label={A.phone}
                   autoComplete="tel"
                   className="w-full rounded-md border bg-white px-4 py-2.5 text-sm outline-none focus:ring-2 focus:ring-ring"
                   style={{ borderColor: "var(--border-cream)" }}
@@ -270,10 +279,10 @@ export function AuthSaveModal({
                     checked={consent}
                     onCheckedChange={(v) => setConsent(v === true)}
                     className="mt-0.5"
-                    aria-label="Agree to Privacy Policy and Terms"
+                    aria-label={A.consentAria}
                   />
                   <span style={{ color: "var(--navy-deep)" }}>
-                    I agree to the{" "}
+                    {A.agreePre}{" "}
                     <a
                       href="/privacy"
                       target="_blank"
@@ -281,9 +290,9 @@ export function AuthSaveModal({
                       className="underline"
                       style={{ color: "var(--teal-link)" }}
                     >
-                      Privacy Policy
+                      {A.privacy}
                     </a>{" "}
-                    and{" "}
+                    {A.and}{" "}
                     <a
                       href="/terms"
                       target="_blank"
@@ -291,7 +300,7 @@ export function AuthSaveModal({
                       className="underline"
                       style={{ color: "var(--teal-link)" }}
                     >
-                      Terms
+                      {A.terms}
                     </a>
                     . *
                   </span>
@@ -302,11 +311,9 @@ export function AuthSaveModal({
                     checked={marketing}
                     onCheckedChange={(v) => setMarketing(v === true)}
                     className="mt-0.5"
-                    aria-label="Receive travel tips and offers"
+                    aria-label={A.marketingAria}
                   />
-                  <span className="text-muted-foreground">
-                    Receive news about exclusive itinerary ideas &amp; hidden gems.
-                  </span>
+                  <span className="text-muted-foreground">{A.marketing}</span>
                 </label>
 
                 <button
@@ -314,14 +321,11 @@ export function AuthSaveModal({
                   disabled={busy !== null}
                   className="mt-1 inline-flex w-full items-center justify-center gap-2 font-semibold px-6 py-3 rounded-full text-white transition-all bg-[var(--blue-bright)] hover:bg-black focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--blue-bright)] focus-visible:ring-offset-2 focus-visible:ring-offset-white disabled:opacity-60"
                 >
-                  {busy === "email" ? "Sending…" : "Email me a secure link"}{" "}
-                  <span aria-hidden>→</span>
+                  {busy === "email" ? A.sending : A.sendLink} <span aria-hidden>→</span>
                 </button>
               </form>
 
-              <p className="text-center text-[11px] text-muted-foreground">
-                🔒 Free account, no credit card ever, delete anytime.
-              </p>
+              <p className="text-center text-[11px] text-muted-foreground">{A.freeNote}</p>
             </div>
           </>
         )}
