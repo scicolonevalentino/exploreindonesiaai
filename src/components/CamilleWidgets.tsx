@@ -1,0 +1,109 @@
+// Ask Komo chat launcher (Camille white-label) + Camille Ambient pretrip planner.
+//
+// Path decisions run on every client-side navigation (not once at first load):
+// - Komo chat: hidden on the trip builder (/p1, /p1-home) and legal pages.
+//   It is functional and sets no cookies, but its floating bar covers the
+//   cookie banner buttons on mobile, so it only loads once the visitor has made
+//   a consent decision (any decision, accept or reject).
+// - Pretrip planner: loaded on trip articles (/trips/* and /id/trips/*). It
+//   mounts into [data-camille-pretrip] and no-ops elsewhere; not consent-gated.
+// Each script is injected at most once per page load; visibility is toggled
+// per route with a class on <html>.
+
+import { useEffect, useState } from "react";
+import { useRouterState } from "@tanstack/react-router";
+import { hasConsentDecision, onConsentChange } from "@/lib/consent";
+
+const HIDE_CLASS = "ei-hide-komo";
+const LABEL = "Open the ExploreIndonesia travel assistant chat";
+
+function stripLang(p: string): string {
+  return p === "/id" ? "/" : p.startsWith("/id/") ? p.slice(3) : p;
+}
+
+function chatAllowed(pathname: string): boolean {
+  const p = stripLang(pathname);
+  return !(p === "/p1" || p === "/p1-home" || p.startsWith("/privacy") || p.startsWith("/terms"));
+}
+
+function isTripArticle(pathname: string): boolean {
+  return stripLang(pathname).startsWith("/trips/");
+}
+
+function injectScript(src: string) {
+  if (document.querySelector(`script[src="${src}"]`)) return;
+  const s = document.createElement("script");
+  s.src = src;
+  s.async = true;
+  s.setAttribute("data-expert", "exploreindonesia");
+  (document.body || document.head).appendChild(s);
+}
+
+// Give the third-party launcher button an accessible name and type.
+function labelLauncher(): () => void {
+  const fix = (b: HTMLElement) => {
+    if (b.getAttribute("aria-label") !== LABEL) b.setAttribute("aria-label", LABEL);
+    if (b.getAttribute("type") !== "button") b.setAttribute("type", "button");
+    const img = b.querySelector("img");
+    if (img && !img.getAttribute("alt")) img.setAttribute("alt", LABEL);
+  };
+  let attrObs: MutationObserver | null = null;
+  const attach = (b: HTMLElement) => {
+    fix(b);
+    attrObs = new MutationObserver(() => fix(b));
+    attrObs.observe(b, { attributes: true, attributeFilter: ["aria-label", "type"] });
+  };
+  const existing = document.getElementById("launcher");
+  let treeObs: MutationObserver | null = null;
+  if (existing) attach(existing);
+  else {
+    treeObs = new MutationObserver(() => {
+      const b = document.getElementById("launcher");
+      if (b) {
+        treeObs?.disconnect();
+        attach(b);
+      }
+    });
+    treeObs.observe(document.documentElement, { childList: true, subtree: true });
+  }
+  return () => {
+    treeObs?.disconnect();
+    attrObs?.disconnect();
+  };
+}
+
+export function CamilleWidgets() {
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const [decided, setDecided] = useState(false);
+
+  useEffect(() => {
+    setDecided(hasConsentDecision());
+    return onConsentChange(() => setDecided(true));
+  }, []);
+
+  // Load the chat once (after consent decision, on an allowed page).
+  const [chatLoaded, setChatLoaded] = useState(false);
+  useEffect(() => {
+    if (chatLoaded || !decided || !chatAllowed(pathname)) return;
+    injectScript("https://www.camille.travel/embed.js");
+    setChatLoaded(true);
+  }, [chatLoaded, decided, pathname]);
+
+  useEffect(() => {
+    if (!chatLoaded) return;
+    return labelLauncher();
+  }, [chatLoaded]);
+
+  // Per-route visibility of the chat.
+  useEffect(() => {
+    document.documentElement.classList.toggle(HIDE_CLASS, !decided || !chatAllowed(pathname));
+  }, [decided, pathname]);
+
+  useEffect(() => {
+    if (isTripArticle(pathname)) injectScript("https://www.camille.travel/pretrip.js");
+  }, [pathname]);
+
+  return (
+    <style>{`html.${HIDE_CLASS} [data-camille-floating], html.${HIDE_CLASS} #launcher { display: none !important; }`}</style>
+  );
+}
