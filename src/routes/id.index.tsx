@@ -6,7 +6,7 @@ import { Logo } from "@/components/Logo";
 import { LanguageSwitch } from "@/components/LanguageSwitch";
 import { hreflangLinks, SITE_URL } from "@/lib/i18n";
 
-const TITLE = "Perencana perjalanan Indonesia dengan AI";
+const TITLE = "Perencana perjalanan AI Indonesia";
 const DESCRIPTION =
   "ExploreIndonesia.ai mengubah rencana perjalananmu menjadi itinerary harian yang bisa langsung dipesan: Bali, Jawa, Komodo, Raja Ampat, dan banyak lagi.";
 

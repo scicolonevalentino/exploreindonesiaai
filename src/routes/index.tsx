@@ -39,7 +39,6 @@ import {
 import { shortTitle } from "@/lib/short-title";
 import { DESTINATION_CONTENT } from "@/data/destinations";
 import { Logo } from "@/components/Logo";
-import { LanguageSwitch } from "@/components/LanguageSwitch";
 
 const articlesQO = queryOptions({
   queryKey: ["sanity", "articles"],
@@ -223,10 +222,6 @@ export function Hero() {
         <Link to="/" aria-label="exploreindonesia.ai home" className="inline-block">
           <Logo />
         </Link>
-      </div>
-
-      <div className="absolute top-6 right-6 sm:top-8 sm:right-10 z-10">
-        <LanguageSwitch current="en" href="/id" />
       </div>
 
       <div className="relative z-10 mx-auto max-w-4xl px-6 pt-32 pb-24 sm:pt-40 sm:pb-32 text-center">
