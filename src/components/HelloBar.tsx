@@ -66,7 +66,12 @@ export function HelloBar() {
   // English article pages keep their pre-menu HTML until the experiment lock
   // (EN_ARTICLE_TWIN_LINKS_FROM) lifts; everything else gets the menu now.
   const isEnArticle = /^\/trips\/[^/]+\/?$/.test(pathname);
-  const showMenu = !isEnArticle || enArticleTwinLinksActive();
+  // Until 2026-12-25 several English pages are under running experiments and must
+  // keep their HTML unchanged: the menu shows only on the home, the listing and
+  // Indonesian pages; everywhere else it switches on with the same date gate.
+  const menuAlwaysOn =
+    lang === "id" || pathname === "/" || pathname === "/trips" || pathname === "/trips/";
+  const showMenu = menuAlwaysOn || enArticleTwinLinksActive();
   const switchHref = languageSwitchHref(pathname, enTwinSlug);
 
   const scrollToBuilder = (e: React.MouseEvent<HTMLAnchorElement>) => {
