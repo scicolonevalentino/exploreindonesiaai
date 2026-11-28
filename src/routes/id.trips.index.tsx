@@ -1,34 +1,53 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { useSuspenseQuery, queryOptions } from "@tanstack/react-query";
+import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { useSuspenseQuery } from "@tanstack/react-query";
 import { Suspense } from "react";
-import { sanityClient, urlFor } from "@/lib/sanity";
-import { ID_ARTICLES_LIST_QUERY, type ArticleListItem } from "@/lib/sanity-queries";
+import type { ArticleListItem } from "@/lib/sanity-queries";
 import { setCdnCache } from "@/lib/cdn-cache";
-import { LanguageSwitch } from "@/components/LanguageSwitch";
-import { hreflangLinks, SITE_URL } from "@/lib/i18n";
+import { hreflangLinks, roundedCount, SITE_URL } from "@/lib/i18n";
+import { tripCardImageUrl, tripsHeaderImageUrl } from "@/lib/image-urls";
+import { idArticlesQO } from "./index";
+import { featuredArticle, parseArr, TripsListing, type Search } from "./trips.index";
 
-const idArticlesQO = queryOptions({
-  queryKey: ["sanity", "articles-id"],
-  queryFn: () => sanityClient.fetch<ArticleListItem[]>(ID_ARTICLES_LIST_QUERY),
-  staleTime: 60_000,
-});
-
-const TITLE = "Itinerary perjalanan Indonesia";
+function title(count: number) {
+  const n = roundedCount(count);
+  return n > 0
+    ? `Itinerary Liburan Indonesia: ${n}+ Rute per Durasi dan Pulau`
+    : "Itinerary perjalanan Indonesia";
+}
 const DESCRIPTION =
-  "Rute perjalanan pilihan di Indonesia, hari demi hari, dengan penginapan dan aktivitas yang bisa dipesan.";
+  "Semua itinerary liburan di Indonesia, bisa difilter menurut destinasi, lama perjalanan, gaya liburan, dan teman perjalanan.";
 
+// Same page as /trips (hero, filters, cards), in Indonesian, listing the
+// Indonesian articles.
 export const Route = createFileRoute("/id/trips/")({
+  validateSearch: (s: Record<string, unknown>): Search => ({
+    destinations: parseArr(s.destinations),
+    tripLengths: parseArr(s.tripLengths),
+    styles: parseArr(s.styles),
+    travellers: parseArr(s.travellers),
+    vibes: parseArr(s.vibes),
+  }),
   loader: async ({ context }) => {
     const articles = await context.queryClient.ensureQueryData(idArticlesQO);
     await setCdnCache();
-    return { count: articles.length };
+    const header = featuredArticle(articles)?.heroImage;
+    const preloads = [
+      ...(header?.asset ? [tripsHeaderImageUrl(header)] : []),
+      ...articles
+        .slice(0, 3)
+        .flatMap((a: ArticleListItem) =>
+          a.heroImage?.asset ? [tripCardImageUrl(a.heroImage)] : [],
+        ),
+    ];
+    return { count: articles.length, preloads };
   },
   head: ({ loaderData }) => {
     const count = loaderData?.count ?? 0;
     const url = `${SITE_URL}/id/trips`;
+    const TITLE = title(count);
     return {
       meta: [
-        { title: `${TITLE}, ExploreIndonesia.ai` },
+        { title: TITLE },
         { name: "description", content: DESCRIPTION },
         // An empty listing must not be indexed; it goes live with the first article.
         ...(count === 0 ? [{ name: "robots", content: "noindex, follow" }] : []),
@@ -39,6 +58,12 @@ export const Route = createFileRoute("/id/trips/")({
         { property: "og:url", content: url },
       ],
       links: [
+        ...(loaderData?.preloads ?? []).map((href) => ({
+          rel: "preload",
+          as: "image",
+          href,
+          fetchPriority: "high" as const,
+        })),
         { rel: "canonical", href: url },
         ...(count > 0 ? hreflangLinks("/trips", "/id/trips") : []),
       ],
@@ -57,106 +82,14 @@ function IdTripsPage() {
 
 function IdTripsInner() {
   const { data: articles } = useSuspenseQuery(idArticlesQO);
+  const search = Route.useSearch();
+  const navigate = useNavigate({ from: "/id/trips" });
   return (
-    <div className="min-h-screen" style={{ backgroundColor: "var(--cream)" }}>
-      <header
-        className="relative w-full overflow-hidden px-6 py-8 sm:py-10"
-        style={{
-          background: "linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-mid) 100%)",
-        }}
-      >
-        <div className="relative z-10 mx-auto max-w-7xl">
-          <div className="flex items-center justify-between gap-3">
-            <Link to="/id" className="text-sm text-white/70 hover:text-white">
-              ← Beranda
-            </Link>
-            <LanguageSwitch current="id" href="/trips" />
-          </div>
-          <h1 className="mt-3 font-serif text-white text-3xl sm:text-4xl font-semibold leading-tight">
-            {TITLE}
-          </h1>
-          <p className="mt-2 text-white/75 text-sm sm:text-base max-w-2xl">
-            {articles.length > 0
-              ? `${articles.length} rute pilihan untuk menjelajahi Indonesia.`
-              : "Rute pilihan untuk menjelajahi Indonesia, dalam bahasa Indonesia."}
-          </p>
-        </div>
-      </header>
-
-      <main className="mx-auto max-w-7xl px-6 py-10 sm:py-14">
-        {articles.length === 0 ? (
-          <div className="mx-auto max-w-xl text-center py-12">
-            <h2
-              className="font-serif text-2xl font-semibold mb-3"
-              style={{ color: "var(--navy-deep)" }}
-            >
-              Itinerary berbahasa Indonesia segera hadir
-            </h2>
-            <p className="mb-6" style={{ color: "var(--navy-mid)" }}>
-              Kami sedang menyiapkan rute dalam bahasa Indonesia. Sementara itu, semua itinerary
-              tersedia dalam bahasa Inggris.
-            </p>
-            <a
-              href="/trips"
-              hrefLang="en"
-              className="inline-flex items-center justify-center rounded-full px-6 py-3 font-medium text-white"
-              style={{ backgroundColor: "var(--navy-deep)" }}
-            >
-              Lihat itinerary (bahasa Inggris)
-            </a>
-          </div>
-        ) : (
-          <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {articles.map((item) => {
-              const slug = item.slug?.current;
-              if (!slug) return null;
-              const img = item.heroImage?.asset
-                ? urlFor(item.heroImage).width(600).height(400).fit("crop").auto("format").url()
-                : null;
-              return (
-                <li key={item._id}>
-                  <Link
-                    to="/id/trips/$slug"
-                    params={{ slug }}
-                    className="group block rounded-xl overflow-hidden border h-full bg-white transition-shadow hover:shadow-lg"
-                    style={{ borderColor: "var(--border-cream, #e6dfd2)" }}
-                  >
-                    <div
-                      className="aspect-[3/2] w-full overflow-hidden"
-                      style={{ backgroundColor: "var(--blue-soft, #e6eef7)" }}
-                    >
-                      {img && (
-                        <img
-                          src={img}
-                          alt={item.heroImage?.alt ?? item.title}
-                          loading="lazy"
-                          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                        />
-                      )}
-                    </div>
-                    <div className="p-5">
-                      <h2
-                        className="font-serif text-lg font-semibold leading-snug mb-2"
-                        style={{ color: "var(--navy-deep)" }}
-                      >
-                        {item.title}
-                      </h2>
-                      {item.metaDescription && (
-                        <p
-                          className="text-sm leading-relaxed line-clamp-3"
-                          style={{ color: "var(--text-dark)" }}
-                        >
-                          {item.metaDescription}
-                        </p>
-                      )}
-                    </div>
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-      </main>
-    </div>
+    <TripsListing
+      lang="id"
+      articles={articles}
+      search={search}
+      onSearch={(update) => navigate({ search: update, replace: true })}
+    />
   );
 }

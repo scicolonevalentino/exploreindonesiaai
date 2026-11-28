@@ -8,6 +8,8 @@ import {
   rejectAllConsent,
   saveConsent,
 } from "@/lib/consent";
+import { chromeT } from "@/lib/i18n";
+import { useLang } from "@/lib/use-lang";
 
 // Self-hosted consent banner (replaces Cookiebot's UI). Same behaviour as the
 // CMP it replaces: shown on first visit, blocks nothing on its own — the actual
@@ -85,6 +87,8 @@ function CategoryRow({
 }
 
 export function CookieConsent() {
+  const lang = useLang();
+  const c = chromeT(lang);
   const [visible, setVisible] = useState(false);
   const [details, setDetails] = useState(false);
   const [statistics, setStatistics] = useState(false);
@@ -135,7 +139,7 @@ export function CookieConsent() {
     <div
       role="dialog"
       aria-modal="false"
-      aria-label="Cookie preferences"
+      aria-label={c.cookieAria}
       className="fixed bottom-0 inset-x-0 z-[60] p-3 sm:p-4"
     >
       <div
@@ -143,14 +147,13 @@ export function CookieConsent() {
         style={{ backgroundColor: "#ffffff", borderColor: "var(--border-cream)" }}
       >
         <p className="text-sm leading-relaxed" style={{ color: "var(--text-dark)" }}>
-          We use cookies to measure traffic and improve the site (Google Analytics, Contentsquare)
-          and to attribute travel bookings. Nothing non-essential fires until you choose. Read our{" "}
+          {c.cookieText}{" "}
           <Link
             to="/privacy"
             className="underline underline-offset-2 font-medium"
             style={{ color: "var(--teal-link)" }}
           >
-            Privacy Policy
+            {c.privacyPolicy}
           </Link>
           .
         </p>
@@ -159,22 +162,22 @@ export function CookieConsent() {
           <div className="mt-3 divide-y" style={{ borderColor: "var(--border-cream)" }}>
             <CategoryRow
               id="consent-necessary"
-              title="Strictly necessary"
-              description="Required for the site to work (page routing, security, your saved choices). Always on."
+              title={c.necessary}
+              description={c.necessaryDesc}
               checked
               disabled
             />
             <CategoryRow
               id="consent-statistics"
-              title="Statistics"
-              description="Google Analytics 4, Google Tag Manager and Contentsquare — anonymous traffic and usage measurement."
+              title={c.statistics}
+              description={c.statisticsDesc}
               checked={statistics}
               onChange={setStatistics}
             />
             <CategoryRow
               id="consent-marketing"
-              title="Marketing"
-              description="Travel affiliate attribution (Travelpayouts, GetYourGuide) so partners can credit bookings you make."
+              title={c.marketing}
+              description={c.marketingDesc}
               checked={marketing}
               onChange={setMarketing}
             />
@@ -194,7 +197,7 @@ export function CookieConsent() {
               className="text-sm font-medium underline underline-offset-2 sm:mr-auto text-left px-1 py-1"
               style={{ color: "var(--teal-link)" }}
             >
-              Customize
+              {c.customize}
             </button>
           )}
           {/* Mobile: compact = 2 buttons side by side; Customize = 3 buttons
@@ -208,7 +211,7 @@ export function CookieConsent() {
               className={secondaryBtn}
               style={{ borderColor: "var(--border-cream)", color: "var(--navy-deep)" }}
             >
-              Reject all
+              {c.rejectAll}
             </button>
             {details ? (
               <button
@@ -217,7 +220,7 @@ export function CookieConsent() {
                 className={secondaryBtn}
                 style={{ borderColor: "var(--border-cream)", color: "var(--navy-deep)" }}
               >
-                Save choices
+                {c.saveChoices}
               </button>
             ) : null}
             <button
@@ -226,7 +229,7 @@ export function CookieConsent() {
               className={primaryBtn}
               style={{ backgroundColor: "var(--blue-bright)" }}
             >
-              Accept all
+              {c.acceptAll}
             </button>
           </div>
         </div>

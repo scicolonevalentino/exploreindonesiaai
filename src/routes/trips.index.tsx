@@ -13,20 +13,30 @@ import {
   TRAVEL_STYLES,
   TRAVELLER_TYPES,
   VIBES,
-  labelFor,
   type ArticleListItem,
 } from "@/lib/sanity-queries";
-import { LanguageSwitch } from "@/components/LanguageSwitch";
-import { hreflangLinks } from "@/lib/i18n";
+import {
+  destinationName,
+  homePath,
+  hreflangLinks,
+  labelForLang,
+  optionsForLang,
+  roundedCount,
+  type Lang,
+} from "@/lib/i18n";
+import { SafeImg } from "@/components/SafeImg";
 import { fetchIdArticleCount, readIdCount, withIdCount } from "@/lib/id-presence";
 import { DESTINATION_CONTENT } from "@/data/destinations";
 import { socialImageMeta } from "@/lib/og";
 
-const TRIPS_TITLE = "Indonesia Itineraries: 85+ Routes by Days, Style and Island";
+/** Title with the live article count rounded down to the nearest 5 ("95+"). */
+function tripsTitle(count: number): string {
+  return `Indonesia Itineraries: ${roundedCount(count) || 85}+ Routes by Days, Style and Island`;
+}
 const TRIPS_DESCRIPTION =
   "Every Indonesia itinerary we have, filterable by destination, trip length, travel style and traveller type. From 2-day escapes to 30-day routes.";
 
-type Search = {
+export type Search = {
   destinations?: string[];
   tripLengths?: string[];
   styles?: string[];
@@ -34,7 +44,7 @@ type Search = {
   vibes?: string[];
 };
 
-function parseArr(v: unknown): string[] | undefined {
+export function parseArr(v: unknown): string[] | undefined {
   if (Array.isArray(v)) return v.filter((x): x is string => typeof x === "string");
   if (typeof v === "string" && v.length > 0) return [v];
   return undefined;
@@ -52,7 +62,7 @@ const EAGER_CARDS = 6;
 const PRELOADED_CARDS = 3;
 
 /** The itinerary whose hero backs the page header. */
-function featuredArticle(articles: ArticleListItem[] | undefined) {
+export function featuredArticle(articles: ArticleListItem[] | undefined) {
   if (!Array.isArray(articles)) return undefined;
   return articles.find((a) => a.slug?.current === "7-days-lombok-gili-islands") ?? articles[0];
 }
@@ -75,6 +85,7 @@ export const Route = createFileRoute("/trips/")({
   head: ({ loaderData }) => {
     const { data: articles, idCount } = readIdCount<ArticleListItem[]>(loaderData);
     const header = featuredArticle(articles)?.heroImage;
+    const TRIPS_TITLE = tripsTitle(articles?.length ?? 0);
     // The header backdrop is the LCP element here, and the first grid cards sit
     // right under it. Preloading them from <head> starts the fetches with the
     // first bytes of HTML instead of after layout, which is what left the cards
@@ -147,9 +158,74 @@ function TripsPage() {
 
 function TripsInner() {
   const { data: articles } = useSuspenseQuery(articlesQO);
-  const { idCount } = readIdCount<ArticleListItem[]>(Route.useLoaderData());
   const search = Route.useSearch();
   const navigate = useNavigate({ from: "/trips" });
+  return (
+    <TripsListing
+      lang="en"
+      articles={articles}
+      search={search}
+      onSearch={(update) => navigate({ search: update, replace: true })}
+    />
+  );
+}
+
+const LISTING_COPY = {
+  en: {
+    home: "← Home",
+    h1: "Indonesia itineraries",
+    sub: (n: number) =>
+      `${n} hand-picked routes, filterable by destination, trip length, travel style and traveller type.`,
+    filter: "Filter",
+    destination: "Destination",
+    tripLength: "Trip length",
+    travelStyle: "Travel style",
+    traveller: "Traveller",
+    vibe: "Vibe",
+    clearAll: (n: number) => `Clear all (${n})`,
+    count: (n: number, filtered: boolean) =>
+      `${n} ${n === 1 ? "trip" : "trips"}${filtered ? " matching your filters" : ""}`,
+    noMatch: "No trips match these filters yet.",
+    noMatchSub: "Try clearing some filters or check back soon.",
+    browseDest: "Browse by destination",
+    clear: (label: string) => `Clear ${label.toLowerCase()}`,
+  },
+  id: {
+    home: "← Beranda",
+    h1: "Itinerary perjalanan Indonesia",
+    sub: (n: number) =>
+      `${n} rute pilihan, bisa difilter menurut destinasi, lama perjalanan, gaya liburan, dan teman perjalanan.`,
+    filter: "Filter",
+    destination: "Destinasi",
+    tripLength: "Lama perjalanan",
+    travelStyle: "Gaya liburan",
+    traveller: "Teman perjalanan",
+    vibe: "Suasana",
+    clearAll: (n: number) => `Hapus semua (${n})`,
+    count: (n: number, filtered: boolean) =>
+      `${n} perjalanan${filtered ? " sesuai filter kamu" : ""}`,
+    noMatch: "Belum ada perjalanan yang cocok dengan filter ini.",
+    noMatchSub: "Coba hapus beberapa filter atau cek lagi nanti.",
+    browseDest: "Pilih destinasi (bahasa Inggris)",
+    clear: (label: string) => `Hapus filter ${label.toLowerCase()}`,
+  },
+};
+
+/** The /trips listing, shared by /trips (English) and /id/trips (Indonesian). */
+export function TripsListing({
+  lang,
+  articles,
+  search,
+  onSearch,
+}: {
+  lang: Lang;
+  articles: ArticleListItem[];
+  search: Search;
+  onSearch: (update: (prev: Search) => Search) => void;
+}) {
+  const L = LISTING_COPY[lang];
+  const navigate = ({ search: update }: { search: (prev: Search) => Search; replace?: boolean }) =>
+    onSearch(update);
 
   const sel = useMemo(
     () => ({
@@ -227,27 +303,27 @@ function TripsInner() {
     ...sel.destinations.map((v: string) => ({
       key: "destinations" as const,
       value: v,
-      label: labelFor(DESTINATIONS, v),
+      label: labelForLang(DESTINATIONS, v, lang),
     })),
     ...sel.tripLengths.map((v: string) => ({
       key: "tripLengths" as const,
       value: v,
-      label: labelFor(TRIP_LENGTHS, v),
+      label: labelForLang(TRIP_LENGTHS, v, lang),
     })),
     ...sel.styles.map((v: string) => ({
       key: "styles" as const,
       value: v,
-      label: labelFor(TRAVEL_STYLES, v),
+      label: labelForLang(TRAVEL_STYLES, v, lang),
     })),
     ...sel.travellers.map((v: string) => ({
       key: "travellers" as const,
       value: v,
-      label: labelFor(TRAVELLER_TYPES, v),
+      label: labelForLang(TRAVELLER_TYPES, v, lang),
     })),
     ...sel.vibes.map((v: string) => ({
       key: "vibes" as const,
       value: v,
-      label: labelFor(VIBES, v),
+      label: labelForLang(VIBES, v, lang),
     })),
   ];
 
@@ -273,28 +349,18 @@ function TripsInner() {
           <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/40 to-black/80" />
         )}
         <div className="relative z-10 mx-auto max-w-7xl">
-          {idCount > 0 ? (
-            <div className="flex items-center justify-between gap-3">
-              <Link to="/" className="text-sm text-white/70 hover:text-white">
-                ← Home
-              </Link>
-              <LanguageSwitch current="en" href="/id/trips" />
-            </div>
-          ) : (
-            <Link to="/" className="text-sm text-white/70 hover:text-white">
-              ← Home
-            </Link>
-          )}
+          <Link to={homePath(lang)} className="text-sm text-white/70 hover:text-white">
+            {L.home}
+          </Link>
           {/* GSC 2026-09-14: the H1 said "Explore all trips" — no "Indonesia",
               no "itineraries" — while the hub sat at position 58 for its own
               category term. The count is read off the live list rather than
               hard-coded, so it cannot drift as articles are published. */}
           <h1 className="mt-3 font-serif text-white text-3xl sm:text-4xl font-semibold leading-tight">
-            Indonesia itineraries
+            {L.h1}
           </h1>
           <p className="mt-2 text-white/75 text-sm sm:text-base max-w-2xl">
-            {articles.length} hand-picked routes, filterable by destination, trip length, travel
-            style and traveller type.
+            {L.sub(articles.length)}
           </p>
         </div>
       </header>
@@ -317,39 +383,44 @@ function TripsInner() {
             className="text-[11px] font-semibold uppercase tracking-[0.2em] mr-1"
             style={{ color: "var(--slate-muted)" }}
           >
-            Filter
+            {L.filter}
           </span>
           <FilterDropdown
-            label="Destination"
-            options={DESTINATIONS}
+            label={L.destination}
+            clearLabel={L.clear(L.destination)}
+            options={optionsForLang(DESTINATIONS, lang)}
             selected={sel.destinations}
             onToggle={(v) => toggle("destinations", v)}
             onClear={() => clearGroup("destinations")}
           />
           <FilterDropdown
-            label="Trip length"
-            options={TRIP_LENGTHS}
+            label={L.tripLength}
+            clearLabel={L.clear(L.tripLength)}
+            options={optionsForLang(TRIP_LENGTHS, lang)}
             selected={sel.tripLengths}
             onToggle={(v) => toggle("tripLengths", v)}
             onClear={() => clearGroup("tripLengths")}
           />
           <FilterDropdown
-            label="Travel style"
-            options={TRAVEL_STYLES}
+            label={L.travelStyle}
+            clearLabel={L.clear(L.travelStyle)}
+            options={optionsForLang(TRAVEL_STYLES, lang)}
             selected={sel.styles}
             onToggle={(v) => toggle("styles", v)}
             onClear={() => clearGroup("styles")}
           />
           <FilterDropdown
-            label="Traveller"
-            options={TRAVELLER_TYPES}
+            label={L.traveller}
+            clearLabel={L.clear(L.traveller)}
+            options={optionsForLang(TRAVELLER_TYPES, lang)}
             selected={sel.travellers}
             onToggle={(v) => toggle("travellers", v)}
             onClear={() => clearGroup("travellers")}
           />
           <FilterDropdown
-            label="Vibe"
-            options={VIBES}
+            label={L.vibe}
+            clearLabel={L.clear(L.vibe)}
+            options={optionsForLang(VIBES, lang)}
             selected={sel.vibes}
             onToggle={(v) => toggle("vibes", v)}
             onClear={() => clearGroup("vibes")}
@@ -360,7 +431,7 @@ function TripsInner() {
               className="ml-auto text-xs font-medium underline underline-offset-2"
               style={{ color: "var(--teal-link)" }}
             >
-              Clear all ({totalFilters})
+              {L.clearAll(totalFilters)}
             </button>
           )}
         </div>
@@ -387,8 +458,7 @@ function TripsInner() {
 
       <main className="mx-auto max-w-7xl px-6 py-10">
         <p className="text-sm mb-6" style={{ color: "var(--slate-muted)" }}>
-          {filtered.length} {filtered.length === 1 ? "trip" : "trips"}
-          {totalFilters > 0 ? ` matching your filters` : ""}
+          {L.count(filtered.length, totalFilters > 0)}
         </p>
 
         {filtered.length === 0 ? (
@@ -397,10 +467,10 @@ function TripsInner() {
             style={{ borderColor: "var(--border-cream)", backgroundColor: "#fff" }}
           >
             <p className="font-serif text-xl mb-2" style={{ color: "var(--navy-deep)" }}>
-              No trips match these filters yet.
+              {L.noMatch}
             </p>
             <p className="text-sm" style={{ color: "var(--slate-muted)" }}>
-              Try clearing some filters or check back soon.
+              {L.noMatchSub}
             </p>
           </div>
         ) : (
@@ -410,6 +480,7 @@ function TripsInner() {
                 key={a._id}
                 article={a}
                 eager={i < EAGER_CARDS}
+                lang={lang}
                 priority={i < PRELOADED_CARDS}
               />
             ))}
@@ -421,7 +492,7 @@ function TripsInner() {
             className="font-serif text-xl sm:text-2xl font-semibold mb-4"
             style={{ color: "var(--navy-deep)" }}
           >
-            Browse by destination
+            {L.browseDest}
           </h2>
           <ul className="flex flex-wrap gap-2">
             {DESTINATION_CONTENT.map((d) => (
@@ -432,7 +503,7 @@ function TripsInner() {
                   className="inline-block px-3 py-1.5 rounded-full text-sm border transition-colors hover:bg-black/5"
                   style={{ borderColor: "var(--border-cream)", color: "var(--navy-deep)" }}
                 >
-                  {d.shortName}
+                  {destinationName(d.slug, d.shortName, lang)}
                 </Link>
               </li>
             ))}
@@ -445,12 +516,14 @@ function TripsInner() {
 
 function FilterDropdown({
   label,
+  clearLabel,
   options,
   selected,
   onToggle,
   onClear,
 }: {
   label: string;
+  clearLabel: string;
   options: ReadonlyArray<{ value: string; label: string }>;
   selected: string[];
   onToggle: (v: string) => void;
@@ -459,7 +532,9 @@ function FilterDropdown({
   const count = selected.length;
   const active = count > 0;
   return (
-    <Popover>
+    // modal: an outside tap only closes the dropdown, it never reaches the card
+    // underneath (Radix blocks outside pointer events while open).
+    <Popover modal>
       <PopoverTrigger asChild>
         <button
           className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-medium border transition-colors"
@@ -524,7 +599,7 @@ function FilterDropdown({
               className="text-xs font-medium underline"
               style={{ color: "var(--teal-link)" }}
             >
-              Clear {label.toLowerCase()}
+              {clearLabel}
             </button>
           </div>
         )}
@@ -537,7 +612,9 @@ function TripCard({
   article,
   eager = false,
   priority = false,
+  lang,
 }: {
+  lang: Lang;
   article: ArticleListItem;
   /** Render without loading="lazy" — roughly the first grid viewport. */
   eager?: boolean;
@@ -547,7 +624,7 @@ function TripCard({
   const img = article.heroImage?.asset ? tripCardImageUrl(article.heroImage) : null;
   return (
     <Link
-      to="/trips/$slug"
+      to={lang === "id" ? "/id/trips/$slug" : "/trips/$slug"}
       params={{ slug: article.slug.current }}
       className="group rounded-2xl overflow-hidden border bg-white transition-shadow hover:shadow-lg"
       style={{ borderColor: "var(--border-cream)" }}
@@ -556,8 +633,8 @@ function TripCard({
         className="aspect-[16/10] w-full overflow-hidden"
         style={{ backgroundColor: "var(--blue-soft)" }}
       >
-        {img && (
-          <img
+        {
+          <SafeImg
             src={img}
             alt={article.heroImage?.alt ?? article.title}
             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
@@ -567,16 +644,16 @@ function TripCard({
             fetchPriority={priority ? "high" : undefined}
             decoding="async"
           />
-        )}
+        }
       </div>
       <div className="p-5">
         <p
           className="text-xs uppercase tracking-[0.18em] mb-2"
           style={{ color: "var(--teal-link)" }}
         >
-          {labelFor(TRIP_LENGTHS, article.tripLengthBucket)}
+          {labelForLang(TRIP_LENGTHS, article.tripLengthBucket, lang)}
           {article.destinationPrimary
-            ? ` · ${labelFor(DESTINATIONS, article.destinationPrimary)}`
+            ? ` · ${labelForLang(DESTINATIONS, article.destinationPrimary, lang)}`
             : ""}
         </p>
         <h3

@@ -178,7 +178,10 @@ type Stage = "input" | "building" | "trip";
 // `embedded` = rendered inside the homepage layout (/p1-home): the page chrome
 // (HelloBar with its own auth links) is present there, so skip the floating
 // auth chip, and scroll within the section instead of jumping to page top.
-export function P1Page({ embedded = false }: { embedded?: boolean } = {}) {
+export function P1Page({
+  embedded = false,
+  lang = "en",
+}: { embedded?: boolean; lang?: "en" | "id" } = {}) {
   const [stage, setStage] = useState<Stage>("input");
   const [prompt, setPrompt] = useState("");
   const [trip, setTrip] = useState<Trip | null>(null);
@@ -455,6 +458,7 @@ export function P1Page({ embedded = false }: { embedded?: boolean } = {}) {
           onStart={buildTrip}
           error={error}
           embedded={embedded}
+          lang={lang}
         />
       )}
       {stage === "building" && <BuildingStage />}
@@ -485,19 +489,61 @@ export function P1Page({ embedded = false }: { embedded?: boolean } = {}) {
 
 /* ---- Stage 1: Input (prototype hero + paste card) ---- */
 
+const INPUT_COPY = {
+  en: {
+    label: "Drop your itinerary, or describe your trip",
+    placeholder:
+      "e.g. 10 days in Bali and the Gili Islands in July, couple, mid-range, love snorkeling and food, or paste a full itinerary here",
+    stopDictation: "Stop dictation",
+    speak: "Speak your trip",
+    listeningTap: "Listening… tap to stop",
+    listening: "Listening, speak now.",
+    reading: "Reading your file…",
+    loaded: "loaded — edit above, then assemble",
+    upload: "Or upload a Word, Excel or PDF itinerary",
+    privacy: "Read in your browser. Your file is never uploaded or stored.",
+    ready: "Looks good, ready to assemble.",
+    assemble: "Assemble my trip",
+    alsoWorks: "Also works inside",
+    and: "and",
+    connect: "Connect it",
+  },
+  id: {
+    label: "Masukkan itinerary kamu, atau ceritakan rencana liburanmu",
+    placeholder:
+      "Misalnya: 4 hari 3 malam di Yogyakarta bulan Juli, berdua, budget menengah, suka kuliner dan candi. Atau tempel itinerary lengkap di sini",
+    stopDictation: "Hentikan dikte",
+    speak: "Ucapkan rencanamu",
+    listeningTap: "Mendengarkan… ketuk untuk berhenti",
+    listening: "Mendengarkan, silakan bicara.",
+    reading: "Membaca file kamu…",
+    loaded: "sudah dimuat. Sunting di atas, lalu susun",
+    upload: "Atau unggah itinerary Word, Excel, atau PDF",
+    privacy: "Dibaca di browser kamu. File tidak pernah diunggah atau disimpan.",
+    ready: "Sudah oke, siap disusun.",
+    assemble: "Susun perjalananku",
+    alsoWorks: "Bisa juga dipakai di",
+    and: "dan",
+    connect: "Hubungkan",
+  },
+} as const;
+
 function InputStage({
   value,
   onChange,
   onStart,
   error,
   embedded = false,
+  lang = "en",
 }: {
   value: string;
   onChange: (next: string) => void;
   onStart: () => void;
   error: string | null;
   embedded?: boolean;
+  lang?: "en" | "id";
 }) {
+  const L = INPUT_COPY[lang];
   const trimmedLength = value.trim().length;
   const canSubmit = trimmedLength >= MIN_PASTE_LENGTH;
 
@@ -600,14 +646,14 @@ function InputStage({
           style={{ backgroundColor: "#f3f1ea", color: "var(--navy-deep)" }}
         >
           <label htmlFor="p1-paste" className="block text-sm font-bold mb-3">
-            Drop your itinerary, or describe your trip
+            {L.label}
           </label>
           <div className="relative">
             <textarea
               id="p1-paste"
               value={value}
               onChange={(e) => onChange(e.target.value)}
-              placeholder="e.g. 10 days in Bali and the Gili Islands in July, couple, mid-range, love snorkeling and food, or paste a full itinerary here"
+              placeholder={L.placeholder}
               rows={10}
               className="w-full text-sm sm:text-[15px] leading-6 p-4 pr-14 rounded-lg border bg-white/70 whitespace-pre-wrap resize-y focus:outline-none focus:ring-2 focus:ring-[var(--blue-bright)] focus:border-transparent"
               style={{ borderColor: "var(--border-cream)", color: "var(--navy-deep)" }}
@@ -624,8 +670,8 @@ function InputStage({
                   toggleMic();
                 }}
                 aria-pressed={micStatus === "listening"}
-                aria-label={micStatus === "listening" ? "Stop dictation" : "Speak your trip"}
-                title={micStatus === "listening" ? "Listening… tap to stop" : "Speak your trip"}
+                aria-label={micStatus === "listening" ? L.stopDictation : L.speak}
+                title={micStatus === "listening" ? L.listeningTap : L.speak}
                 className={`absolute bottom-3 right-3 inline-flex h-10 w-10 items-center justify-center rounded-full shadow-sm transition-colors ${
                   micStatus === "listening"
                     ? "text-white animate-pulse motion-reduce:animate-none"
@@ -643,7 +689,7 @@ function InputStage({
             {/* Announce listening state to screen readers (the red pulse is
                 visual-only). */}
             <span className="sr-only" role="status" aria-live="polite">
-              {micStatus === "listening" ? "Listening, speak now." : ""}
+              {micStatus === "listening" ? L.listening : ""}
             </span>
           </div>
 
@@ -700,30 +746,27 @@ function InputStage({
             >
               {uploading ? (
                 <>
-                  <Loader2 className="w-4 h-4 animate-spin" aria-hidden /> Reading your file…
+                  <Loader2 className="w-4 h-4 animate-spin" aria-hidden /> {L.reading}
                 </>
               ) : uploadedName ? (
                 <>
-                  <FileUp className="w-4 h-4" aria-hidden /> {uploadedName} loaded — edit above,
-                  then assemble
+                  <FileUp className="w-4 h-4" aria-hidden /> {uploadedName} {L.loaded}
                 </>
               ) : (
                 <>
-                  <FileUp className="w-4 h-4" aria-hidden /> Or upload a Word, Excel or PDF
-                  itinerary
+                  <FileUp className="w-4 h-4" aria-hidden /> {L.upload}
                 </>
               )}
             </button>
             <p className="mt-2 text-[11px] text-[var(--slate-muted)] flex items-center gap-1.5">
-              <Lock className="w-3 h-3 shrink-0" aria-hidden /> Read in your browser. Your file is
-              never uploaded or stored.
+              <Lock className="w-3 h-3 shrink-0" aria-hidden /> {L.privacy}
             </p>
             {uploadError && <p className="mt-1 text-xs text-red-600">{uploadError}</p>}
           </div>
 
           <div className="mt-4 flex items-center justify-between gap-3 flex-wrap">
             <p className="text-xs sm:text-sm text-[var(--slate-muted)] min-h-[1.25rem]">
-              {error ?? (canSubmit ? "Looks good, ready to assemble." : "")}
+              {error ?? (canSubmit ? L.ready : "")}
             </p>
             <button
               type="button"
@@ -736,7 +779,7 @@ function InputStage({
                   : "opacity-40 cursor-not-allowed"
               }`}
             >
-              Assemble my trip <span aria-hidden>→</span>
+              {L.assemble} <span aria-hidden>→</span>
             </button>
           </div>
         </div>
@@ -746,12 +789,12 @@ function InputStage({
             bookable links back. Quiet, left-aligned under the card so it never
             competes with the primary "Assemble my trip" CTA. */}
         <p className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs sm:text-[13px] text-white/70">
-          <span>Also works inside</span>
+          <span>{L.alsoWorks}</span>
           <span className="inline-flex items-center gap-1 font-medium text-white/90">
             <OpenAIIcon className="h-4 w-4" />
             ChatGPT
           </span>
-          <span className="text-white/40">and</span>
+          <span className="text-white/40">{L.and}</span>
           <span className="inline-flex items-center gap-1 font-medium text-white/90">
             <ClaudeIcon className="h-4 w-4" />
             Claude
@@ -761,7 +804,7 @@ function InputStage({
             onClick={() => trackEvent("connect_link_click", { source: "input_card" })}
             className="inline-flex items-center gap-1 font-semibold underline underline-offset-2 decoration-white/40 hover:decoration-white text-white transition-colors"
           >
-            Connect it <span aria-hidden>→</span>
+            {L.connect} <span aria-hidden>→</span>
           </Link>
         </p>
       </section>

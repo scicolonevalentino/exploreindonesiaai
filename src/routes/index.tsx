@@ -17,7 +17,6 @@ import {
 import { sanityClient, urlFor } from "@/lib/sanity";
 import { inspirationCardImageUrl } from "@/lib/image-urls";
 import { FerryRoutesDivider } from "@/components/FerryRoutesDivider";
-import { HERO } from "@/data/hero";
 import { ogHomeImageUrl } from "@/lib/og";
 
 // Hero background videos are self-hosted from public/ (served at the site root),
@@ -30,17 +29,25 @@ const HERO_POSTER = "/hero-bg-poster.jpg";
 import { useMarqueeDrag } from "@/hooks/useMarqueeDrag";
 import {
   ARTICLES_LIST_QUERY,
+  ID_ARTICLES_LIST_QUERY,
   DESTINATIONS,
   TRIP_LENGTHS,
   TRAVELLER_TYPES,
-  labelFor,
   type ArticleListItem,
 } from "@/lib/sanity-queries";
 import { shortTitle } from "@/lib/short-title";
 import { DESTINATION_CONTENT } from "@/data/destinations";
 import { Logo } from "@/components/Logo";
-import { LanguageSwitch } from "@/components/LanguageSwitch";
-import { hreflangLinks } from "@/lib/i18n";
+import {
+  destinationName,
+  homeT,
+  hreflangLinks,
+  labelForLang,
+  tripPath,
+  tripsPath,
+  type Lang,
+} from "@/lib/i18n";
+import { SafeImg } from "@/components/SafeImg";
 import { fetchIdArticleCount, readIdCount, withIdCount } from "@/lib/id-presence";
 
 const articlesQO = queryOptions({
@@ -71,13 +78,24 @@ const articlesQO = queryOptions({
   refetchOnWindowFocus: false,
 });
 
+/** Indonesian articles for the /id home carousel (same key as /id/trips). */
+export const idArticlesQO = queryOptions({
+  queryKey: ["sanity", "articles-id"],
+  queryFn: () => sanityClient.fetch<ArticleListItem[]>(ID_ARTICLES_LIST_QUERY),
+  staleTime: 5 * 60_000,
+  gcTime: 60 * 60_000,
+  retry: 5,
+  retryDelay: (attempt: number) => Math.min(1000 * 2 ** attempt, 8000),
+  refetchOnWindowFocus: false,
+});
+
 /**
  * How many inspiration cards are treated as "above the fold": preloaded in
  * <head> and rendered eager/high-priority instead of lazy.
  */
 const EAGER_CARDS = 3;
 
-function preloadedCardImages(articles: ArticleListItem[] | undefined): string[] {
+export function preloadedCardImages(articles: ArticleListItem[] | undefined): string[] {
   if (!Array.isArray(articles)) return [];
   const urls: string[] = [];
   for (const a of articles.slice(0, EAGER_CARDS)) {
@@ -146,7 +164,10 @@ export const Route = createFileRoute("/")({
   component: Landing,
 });
 
-export function Hero({ showLanguageSwitch = false }: { showLanguageSwitch?: boolean } = {}) {
+export const HERO_POSTER_URL = HERO_POSTER;
+
+export function Hero({ lang = "en" }: { lang?: Lang } = {}) {
+  const h = homeT(lang);
   // Keep the hero VIDEO off the critical render path: during SSR we render the
   // lightweight poster <img> (the LCP element) but no <video>, so first paint
   // doesn't wait on megabytes of footage. After mount we pick the SINGLE correct
@@ -232,30 +253,24 @@ export function Hero({ showLanguageSwitch = false }: { showLanguageSwitch?: bool
       />
 
       <div className="absolute top-6 left-6 sm:top-8 sm:left-10 z-20">
-        <Link to="/" aria-label="exploreindonesia.ai home" className="inline-block">
+        <Link to={lang === "id" ? "/id" : "/"} aria-label={h.logoAria} className="inline-block">
           <Logo />
         </Link>
       </div>
-
-      {showLanguageSwitch && (
-        <div className="absolute top-6 right-6 sm:top-8 sm:right-10 z-20">
-          <LanguageSwitch current="en" href="/id" />
-        </div>
-      )}
 
       <div className="relative z-10 mx-auto max-w-4xl px-6 pt-32 pb-24 sm:pt-40 sm:pb-32 text-center">
         <p
           className="text-xs sm:text-sm font-bold uppercase tracking-[0.25em] mb-6 text-white"
           style={{ textShadow: "0 1px 10px rgba(0,0,0,0.7)" }}
         >
-          {HERO.eyebrow}
+          {h.heroEyebrow}
         </p>
 
         <h1
           className="font-serif text-white leading-[1.1] text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold"
           style={{ textShadow: "0 2px 28px rgba(0,0,0,0.75)" }}
         >
-          {HERO.title.lead}
+          {h.heroLead}
           <span
             style={{
               backgroundImage: "linear-gradient(transparent 60%, var(--blue-bright) 60%)",
@@ -263,12 +278,12 @@ export function Hero({ showLanguageSwitch = false }: { showLanguageSwitch?: bool
               boxDecorationBreak: "clone",
             }}
           >
-            {HERO.title.highlight1}
+            {h.heroHighlight1}
           </span>
-          {HERO.title.q}
+          {h.heroQ}
           <br />
           <span className="font-normal italic md:whitespace-nowrap">
-            {HERO.title.line2Lead}
+            {h.heroLine2Lead}
             <br className="md:hidden" />
             <span
               className="whitespace-nowrap"
@@ -278,7 +293,7 @@ export function Hero({ showLanguageSwitch = false }: { showLanguageSwitch?: bool
                 boxDecorationBreak: "clone",
               }}
             >
-              {HERO.title.highlight2}
+              {h.heroHighlight2}
             </span>
           </span>
         </h1>
@@ -287,11 +302,12 @@ export function Hero({ showLanguageSwitch = false }: { showLanguageSwitch?: bool
           className="mt-8 mx-auto max-w-2xl text-base sm:text-lg leading-relaxed text-white font-light"
           style={{ textShadow: "0 1px 14px rgba(0,0,0,0.65)" }}
         >
-          Paste an Indonesia itinerary from ChatGPT, a blog, or your own notes.
+          {h.heroSub1}
           <br className="hidden sm:block" />{" "}
           <span className="font-semibold">
-            We turn it into a structured, day-by-day trip with
-            <br className="hidden sm:block" /> bookable stays, transfers, tours, and experiences.
+            {h.heroSub2a}
+            <br className="hidden sm:block" />
+            {h.heroSub2b}
           </span>
         </p>
       </div>
@@ -299,24 +315,9 @@ export function Hero({ showLanguageSwitch = false }: { showLanguageSwitch?: bool
   );
 }
 
-export function HowItWorks() {
-  const steps = [
-    {
-      n: 1,
-      title: "Drop your plan",
-      body: "Paste it in or drop in a Word, Excel or PDF file. No starting over. No long forms to fill out.",
-    },
-    {
-      n: 2,
-      title: "We match it",
-      body: "We match your itinerary with vetted experiences from trusted travel platforms and local operators.",
-    },
-    {
-      n: 3,
-      title: "You book it",
-      body: "Review your trip in one place, then choose the experiences you want to book.",
-    },
-  ];
+export function HowItWorks({ lang = "en" }: { lang?: Lang } = {}) {
+  const h = homeT(lang);
+  const steps = h.steps.map((s, i) => ({ n: i + 1, ...s }));
 
   return (
     <section className="w-full px-6 py-12 sm:py-16" style={{ backgroundColor: "var(--cream)" }}>
@@ -325,7 +326,7 @@ export function HowItWorks() {
           className="text-xs sm:text-sm font-semibold uppercase tracking-[0.25em] text-center mb-14"
           style={{ color: "var(--teal-link)" }}
         >
-          How it works
+          {h.howTitle}
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-10">
@@ -357,7 +358,8 @@ export function HowItWorks() {
   );
 }
 
-export function Trust() {
+export function Trust({ lang = "en" }: { lang?: Lang } = {}) {
+  const h = homeT(lang);
   const partners = [
     { name: "Viator", color: "#1f9e87" },
     { name: "Klook", color: "#ef7a23" },
@@ -387,7 +389,7 @@ export function Trust() {
           className="text-xs sm:text-sm font-semibold uppercase tracking-[0.22em] text-center mb-10 max-w-3xl mx-auto"
           style={{ color: "var(--slate-muted)" }}
         >
-          We search across leading travel platforms
+          {h.trustTitle}
         </p>
       </div>
 
@@ -407,7 +409,7 @@ export function Trust() {
           data-partner-track="true"
           role="region"
           aria-roledescription="carousel"
-          aria-label="Trusted travel partner brands."
+          aria-label={h.trustAria}
         >
           {loop.map((p, i) => (
             <div
@@ -429,7 +431,7 @@ export function Trust() {
 
       <div className="mx-auto max-w-6xl px-6">
         <p className="text-center text-base" style={{ color: "var(--text-dark)" }}>
-          Behind these names sit thousands of vetted local operators across Indonesia.
+          {h.trustFoot}
         </p>
       </div>
     </section>
@@ -480,7 +482,7 @@ function sendGAEvent(event: string, payload: Record<string, unknown>) {
   }
 }
 
-function cardPayload(article: ArticleListItem, position: number) {
+function cardPayload(article: ArticleListItem, position: number, lang: Lang) {
   return {
     event_category: "home_inspiration_carousel",
     item_id: article._id,
@@ -489,12 +491,12 @@ function cardPayload(article: ArticleListItem, position: number) {
     item_destination: article.destinationPrimary,
     item_trip_length: article.tripLengthBucket,
     position,
-    link_url: `/trips/${article.slug?.current ?? ""}`,
+    link_url: tripPath(lang, article.slug?.current ?? ""),
   };
 }
 
-function trackCardClick(article: ArticleListItem, position: number) {
-  const payload = cardPayload(article, position);
+function trackCardClick(article: ArticleListItem, position: number, lang: Lang) {
+  const payload = cardPayload(article, position, lang);
   sendGAEvent("select_content", payload);
   sendGAEvent("inspiration_card_click", payload);
 }
@@ -504,7 +506,9 @@ function InspirationCard({
   position,
   totalCards,
   isDuplicate = false,
+  lang,
 }: {
+  lang: Lang;
   article: ArticleListItem;
   position: number;
   totalCards: number;
@@ -512,6 +516,7 @@ function InspirationCard({
   isDuplicate?: boolean;
 }) {
   const router = useRouter();
+  const h = homeT(lang);
   const linkRef = useRef<HTMLAnchorElement>(null);
   const slug = article.slug?.current;
 
@@ -522,12 +527,12 @@ function InspirationCard({
   const eager = position < EAGER_CARDS && !isDuplicate;
   const duration =
     typeof article.tripLengthDays === "number" && article.tripLengthDays > 0
-      ? `${article.tripLengthDays} ${article.tripLengthDays === 1 ? "day" : "days"}`
-      : labelFor(TRIP_LENGTHS, article.tripLengthBucket);
+      ? `${article.tripLengthDays} ${article.tripLengthDays === 1 ? h.day : h.days}`
+      : labelForLang(TRIP_LENGTHS, article.tripLengthBucket, lang);
 
   const traveller = article.travellerTypes?.[0]
-    ? labelFor(TRAVELLER_TYPES, article.travellerTypes[0])
-    : labelFor(DESTINATIONS, article.destinationPrimary);
+    ? labelForLang(TRAVELLER_TYPES, article.travellerTypes[0], lang)
+    : labelForLang(DESTINATIONS, article.destinationPrimary, lang);
   const title = shortTitle(article.title);
 
   // Route prefetch when the card scrolls into view.
@@ -535,7 +540,9 @@ function InspirationCard({
     const el = linkRef.current;
     if (!el || !slug) return;
     const prefetch = () =>
-      router.preloadRoute({ to: "/trips/$slug", params: { slug } }).catch(() => {});
+      router
+        .preloadRoute({ to: lang === "id" ? "/id/trips/$slug" : "/trips/$slug", params: { slug } })
+        .catch(() => {});
     if (typeof IntersectionObserver === "undefined") {
       prefetch();
       return;
@@ -554,7 +561,7 @@ function InspirationCard({
     );
     observer.observe(el);
     return () => observer.disconnect();
-  }, [slug, router]);
+  }, [slug, router, lang]);
 
   // Arrow-key navigation between sibling cards in the same marquee row.
   const handleKeyDown = useCallback((e: ReactKeyboardEvent<HTMLAnchorElement>) => {
@@ -581,13 +588,13 @@ function InspirationCard({
   return (
     <Link
       ref={linkRef}
-      to="/trips/$slug"
+      to={lang === "id" ? "/id/trips/$slug" : "/trips/$slug"}
       params={{ slug: article.slug.current }}
       preload="intent"
-      onClick={() => trackCardClick(article, position)}
+      onClick={() => trackCardClick(article, position, lang)}
       onKeyDown={handleKeyDown}
       data-inspiration-card="true"
-      aria-label={`${title}${duration ? `, ${duration}` : ""}${traveller ? `, for ${traveller}` : ""}. Card ${position + 1} of ${totalCards}.`}
+      aria-label={`${title}${duration ? `, ${duration}` : ""}${traveller ? `, ${h.forTraveller} ${traveller}` : ""}. ${h.cardWord} ${position + 1} ${h.ofWord} ${totalCards}.`}
       className="group relative block w-[260px] sm:w-[300px] shrink-0 snap-start rounded-2xl overflow-hidden border bg-white transition-all duration-300 ease-out hover:shadow-xl hover:-translate-y-1 focus:outline-none focus-visible:ring-4 focus-visible:ring-offset-2 cursor-pointer"
       style={{
         borderColor: "var(--border-cream)",
@@ -600,8 +607,8 @@ function InspirationCard({
         className="aspect-[4/5] w-full overflow-hidden"
         style={{ backgroundColor: "var(--blue-soft)" }}
       >
-        {img && (
-          <img
+        {
+          <SafeImg
             src={img}
             alt={article.heroImage?.alt ?? article.title}
             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
@@ -614,7 +621,7 @@ function InspirationCard({
             fetchPriority={eager ? "high" : undefined}
             decoding="async"
           />
-        )}
+        }
         <div
           className="absolute inset-0 pointer-events-none"
           style={{
@@ -658,13 +665,13 @@ function CardSkeleton() {
   );
 }
 
-function InspirationSkeleton() {
+function InspirationSkeleton({ lang }: { lang: Lang }) {
   return (
     <div
       className="w-full overflow-hidden"
       role="status"
       aria-live="polite"
-      aria-label="Loading trip inspiration"
+      aria-label={homeT(lang).loadingInspiration}
     >
       <div className="flex gap-5 px-6">
         {Array.from({ length: 6 }).map((_, i) => (
@@ -675,7 +682,16 @@ function InspirationSkeleton() {
   );
 }
 
-function InspirationFallback({ message, onRetry }: { message: string; onRetry?: () => void }) {
+function InspirationFallback({
+  message,
+  onRetry,
+  lang,
+}: {
+  message: string;
+  onRetry?: () => void;
+  lang: Lang;
+}) {
+  const h = homeT(lang);
   return (
     <div className="mx-auto max-w-6xl px-6">
       <div
@@ -684,7 +700,7 @@ function InspirationFallback({ message, onRetry }: { message: string; onRetry?: 
         role="status"
       >
         <p className="font-serif text-xl mb-2" style={{ color: "var(--navy-deep)" }}>
-          Trip inspiration is on its way.
+          {h.inspirationOnWay}
         </p>
         <p className="text-sm mb-5" style={{ color: "var(--slate-muted)" }}>
           {message}
@@ -697,11 +713,11 @@ function InspirationFallback({ message, onRetry }: { message: string; onRetry?: 
               className="inline-flex items-center gap-2 font-semibold text-sm px-5 py-2.5 rounded-lg text-white transition-opacity hover:opacity-90"
               style={{ backgroundColor: "var(--blue-bright)" }}
             >
-              Try again
+              {h.tryAgain}
             </button>
           )}
           <Link
-            to="/trips"
+            to={tripsPath(lang)}
             className={
               onRetry
                 ? "inline-flex items-center gap-2 font-semibold text-sm px-5 py-2.5 rounded-lg border bg-white transition-colors hover:bg-[var(--cream)]"
@@ -713,7 +729,7 @@ function InspirationFallback({ message, onRetry }: { message: string; onRetry?: 
                 : { backgroundColor: "var(--blue-bright)" }
             }
           >
-            See all trips →
+            {h.seeAllTrips}
           </Link>
         </div>
       </div>
@@ -722,7 +738,7 @@ function InspirationFallback({ message, onRetry }: { message: string; onRetry?: 
 }
 
 class InspirationBoundary extends Component<
-  { children: ReactNode; onReset?: () => void },
+  { children: ReactNode; onReset?: () => void; lang: Lang },
   { hasError: boolean }
 > {
   state = { hasError: false };
@@ -747,8 +763,9 @@ class InspirationBoundary extends Component<
     if (this.state.hasError) {
       return (
         <InspirationFallback
-          message="We couldn't load our top trips right now. Browse the full collection instead."
+          message={homeT(this.props.lang).loadFailed}
           onRetry={this.handleRetry}
+          lang={this.props.lang}
         />
       );
     }
@@ -761,19 +778,20 @@ class InspirationBoundary extends Component<
  * button actually re-fetches the inspiration query instead of replaying the
  * cached failure.
  */
-function InspirationContent() {
+function InspirationContent({ lang }: { lang: Lang }) {
   const { reset } = useQueryErrorResetBoundary();
   return (
-    <InspirationBoundary onReset={reset}>
-      <Suspense fallback={<InspirationSkeleton />}>
-        <InspirationMarquee />
+    <InspirationBoundary onReset={reset} lang={lang}>
+      <Suspense fallback={<InspirationSkeleton lang={lang} />}>
+        <InspirationMarquee lang={lang} />
       </Suspense>
     </InspirationBoundary>
   );
 }
 
-function InspirationMarquee() {
-  const { data: articles } = useSuspenseQuery(articlesQO);
+function InspirationMarquee({ lang }: { lang: Lang }) {
+  const { data: articles } = useSuspenseQuery(lang === "id" ? idArticlesQO : articlesQO);
+  const h = homeT(lang);
   const trackRef = useRef<HTMLDivElement>(null);
   useMarqueeDrag(trackRef, { step: 240 });
 
@@ -782,9 +800,7 @@ function InspirationMarquee() {
       fallbackPath: "InspirationFallback (empty result)",
       count: articles?.length ?? 0,
     });
-    return (
-      <InspirationFallback message="New itineraries are being prepared. Check back soon, or explore everything we already have." />
-    );
+    return <InspirationFallback message={h.emptyTrips} lang={lang} />;
   }
 
   const fewerThanExpected = articles.length < MIN_EXPECTED_ARTICLES;
@@ -801,7 +817,7 @@ function InspirationMarquee() {
       {fewerThanExpected && (
         <div className="mx-auto max-w-6xl px-6 mb-6 text-center">
           <p className="text-xs" style={{ color: "var(--slate-muted)" }}>
-            Showing {articles.length} of our newest trips, more on the way.
+            {h.showingFew(articles.length)}
           </p>
         </div>
       )}
@@ -819,7 +835,7 @@ function InspirationMarquee() {
           className="flex gap-4 sm:gap-5 w-max animate-marquee marquee-scaled focus:outline-none"
           role="region"
           aria-roledescription="carousel"
-          aria-label={`${shown.length} Indonesia trip itineraries.`}
+          aria-label={h.marqueeAria(shown.length)}
           // Scroll speed is derived from the card count (see .marquee-scaled),
           // so publishing more itineraries lengthens the loop instead of
           // speeding the row up.
@@ -832,6 +848,7 @@ function InspirationMarquee() {
               position={i % shown.length}
               totalCards={shown.length}
               isDuplicate={i >= shown.length}
+              lang={lang}
             />
           ))}
         </div>
@@ -840,7 +857,8 @@ function InspirationMarquee() {
   );
 }
 
-export function Inspiration() {
+export function Inspiration({ lang = "en" }: { lang?: Lang } = {}) {
+  const h = homeT(lang);
   return (
     <section
       id="inspiration"
@@ -853,32 +871,32 @@ export function Inspiration() {
             className="text-xs sm:text-sm font-semibold uppercase tracking-[0.25em] mb-4"
             style={{ color: "var(--teal-link)" }}
           >
-            Need inspiration?
+            {h.inspEyebrow}
           </p>
           <h2
             className="font-serif text-3xl sm:text-4xl md:text-5xl font-semibold leading-tight"
             style={{ color: "var(--navy-mid)" }}
           >
-            Browse curated Indonesia itineraries
+            {h.inspTitle}
           </h2>
           <p
             className="mt-4 text-base sm:text-lg max-w-2xl mx-auto"
             style={{ color: "var(--text-dark)" }}
           >
-            Hand-picked routes across the archipelago. Start from one, make it yours.
+            {h.inspSub}
           </p>
         </div>
       </div>
 
-      <InspirationContent />
+      <InspirationContent lang={lang} />
 
       <div className="text-center mt-12 px-6">
         <Link
-          to="/trips"
+          to={tripsPath(lang)}
           className="inline-flex items-center gap-2 font-semibold text-base px-7 py-3.5 rounded-lg text-white transition-opacity hover:opacity-90"
           style={{ backgroundColor: "var(--blue-bright)" }}
         >
-          Explore all trips →
+          {h.exploreAll}
         </Link>
       </div>
     </section>
@@ -891,7 +909,7 @@ export function Inspiration() {
 // /p1 route still imports P1Page directly and SSRs as before.
 const P1Page = lazy(() => import("./p1").then((m) => ({ default: m.P1Page })));
 
-function BuilderPlaceholder() {
+function BuilderPlaceholder({ lang }: { lang: Lang }) {
   // Reserves vertical space so swapping in the builder doesn't shift layout, and
   // gives a quiet on-brand loading state.
   return (
@@ -907,13 +925,13 @@ function BuilderPlaceholder() {
         aria-hidden="true"
       />
       <p className="mt-4 text-sm" style={{ color: "var(--slate-muted)" }}>
-        Loading the trip builder…
+        {homeT(lang).builderLoading}
       </p>
     </div>
   );
 }
 
-function EmbeddedPrototype() {
+function EmbeddedPrototype({ lang }: { lang: Lang }) {
   // The builder sits below the fold, so we neither ship nor mount it until the
   // section is about to scroll into view. SSR renders the placeholder; the client
   // swaps in the real builder once it's near the viewport (or immediately if
@@ -945,23 +963,24 @@ function EmbeddedPrototype() {
   return (
     <section
       id="try-it"
-      aria-label="Build your Indonesia trip"
+      aria-label={homeT(lang).builderAria}
       className="w-full scroll-mt-14"
       style={{ backgroundColor: "#faf9f5" }}
     >
       <div ref={sentinelRef} aria-hidden="true" />
       {show ? (
-        <Suspense fallback={<BuilderPlaceholder />}>
-          <P1Page embedded />
+        <Suspense fallback={<BuilderPlaceholder lang={lang} />}>
+          <P1Page embedded lang={lang} />
         </Suspense>
       ) : (
-        <BuilderPlaceholder />
+        <BuilderPlaceholder lang={lang} />
       )}
     </section>
   );
 }
 
-export function BrowseByDestination() {
+export function BrowseByDestination({ lang = "en" }: { lang?: Lang } = {}) {
+  const h = homeT(lang);
   return (
     <section className="w-full px-6 py-12 sm:py-16" style={{ backgroundColor: "var(--cream)" }}>
       <div className="mx-auto max-w-6xl">
@@ -970,31 +989,22 @@ export function BrowseByDestination() {
             className="text-xs sm:text-sm font-semibold uppercase tracking-[0.25em] mb-4"
             style={{ color: "var(--teal-link)" }}
           >
-            Browse by destination
+            {h.destEyebrow}
           </p>
           <h2
             className="font-serif text-3xl sm:text-4xl md:text-5xl font-semibold leading-tight"
             style={{ color: "var(--navy-mid)" }}
           >
-            Explore Indonesia, region by region
+            {h.destTitle}
           </h2>
           <p
             className="mt-4 text-base sm:text-lg max-w-3xl mx-auto"
             style={{ color: "var(--text-dark)" }}
           >
-            ExploreIndonesia.ai publishes hand-picked, day-by-day itineraries across the whole
-            archipelago: Bali, the Nusa and Gili islands, Java, Komodo and Flores, Lombok, Sumatra
-            and Raja Ampat.
-            <span className="hidden sm:block mt-3">
-              From 5-day Bali escapes to month-long grand tours, every trip lays out the route, the
-              best time to go, rough costs and bookable stays, transfers and tours.
-            </span>
-            <span className="block sm:hidden mt-3">
-              Every trip lays out the route, the best time to go, costs and bookable stays.
-            </span>
-            <span className="block mt-4 font-semibold text-balance">
-              Pick a destination to see every itinerary we have for it.
-            </span>
+            {h.destP1}
+            <span className="hidden sm:block mt-3">{h.destP2}</span>
+            <span className="block sm:hidden mt-3">{h.destP2Mobile}</span>
+            <span className="block mt-4 font-semibold text-balance">{h.destP3}</span>
           </p>
         </div>
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
@@ -1007,7 +1017,7 @@ export function BrowseByDestination() {
               style={{ borderColor: "var(--border-cream)" }}
             >
               <span className="font-sans text-lg font-semibold leading-snug text-[var(--navy-deep)] transition-colors group-hover:text-white group-focus-visible:text-white">
-                {d.name}
+                {destinationName(d.slug, d.name, lang)}
               </span>
             </Link>
           ))}
@@ -1018,15 +1028,19 @@ export function BrowseByDestination() {
 }
 
 function Landing() {
-  const { idCount } = readIdCount<ArticleListItem[]>(Route.useLoaderData());
+  return <HomePage lang="en" />;
+}
+
+/** The full homepage, shared by / (English) and /id (Indonesian). */
+export function HomePage({ lang }: { lang: Lang }) {
   return (
     <main className="min-h-screen">
-      <Hero showLanguageSwitch={idCount > 0} />
-      <HowItWorks />
-      <EmbeddedPrototype />
-      <Trust />
-      <Inspiration />
-      <BrowseByDestination />
+      <Hero lang={lang} />
+      <HowItWorks lang={lang} />
+      <EmbeddedPrototype lang={lang} />
+      <Trust lang={lang} />
+      <Inspiration lang={lang} />
+      <BrowseByDestination lang={lang} />
       <FerryRoutesDivider />
     </main>
   );

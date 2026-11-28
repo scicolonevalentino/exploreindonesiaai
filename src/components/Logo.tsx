@@ -1,9 +1,11 @@
 import { cn } from "@/lib/utils";
+import { useLang } from "@/lib/use-lang";
 
 // Shared brand lockup: Komo mascot + "exploreindonesia.ai" wordmark (the ".ai"
 // in ice blue). Used in the homepage header and the footer so they never drift.
 // Pass `className` to override the text size for a given context.
 export function Logo({ className }: { className?: string }) {
+  const lang = useLang();
   return (
     <div
       className={cn(
@@ -13,7 +15,9 @@ export function Logo({ className }: { className?: string }) {
     >
       <img
         src="/komo-mascot.webp"
-        alt="Komo, the Explore Indonesia mascot"
+        alt={
+          lang === "id" ? "Komo, maskot Explore Indonesia" : "Komo, the Explore Indonesia mascot"
+        }
         width={128}
         height={128}
         decoding="async"

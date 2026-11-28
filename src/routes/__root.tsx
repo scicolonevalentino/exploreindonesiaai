@@ -22,6 +22,8 @@ import { sanityClient } from "@/lib/sanity";
 import { JsonLd } from "@/components/JsonLd";
 import { SITE_SETTINGS_QUERY, type SiteSettings } from "@/lib/sanity-queries";
 import { ogImageUrl } from "@/lib/og";
+import { chromeT, langFromPath } from "@/lib/i18n";
+import { useLang } from "@/lib/use-lang";
 
 // Site-wide JSON-LD. Rendered in the component tree (not head()) so it appears
 // exactly once in the hydrated DOM. See src/components/JsonLd.tsx.
@@ -55,20 +57,20 @@ const FALLBACK_SETTINGS: Required<Pick<SiteSettings, "siteTitle" | "defaultMetaD
 };
 
 function NotFoundComponent() {
+  const lang = useLang();
+  const c = chromeT(lang);
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <h1 className="text-7xl font-bold text-foreground">404</h1>
-        <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
-        <p className="mt-2 text-sm text-muted-foreground">
-          The page you're looking for doesn't exist or has been moved.
-        </p>
+        <h2 className="mt-4 text-xl font-semibold text-foreground">{c.nfTitle}</h2>
+        <p className="mt-2 text-sm text-muted-foreground">{c.nfBody}</p>
         <div className="mt-6">
           <Link
-            to="/"
+            to={lang === "id" ? "/id" : "/"}
             className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >
-            Go home
+            {c.goHome}
           </Link>
         </div>
       </div>
@@ -79,16 +81,14 @@ function NotFoundComponent() {
 function ErrorComponent({ error, reset }: { error: unknown; reset: () => void }) {
   console.error(error);
   const router = useRouter();
+  const lang = useLang();
+  const c = chromeT(lang);
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
-        <h1 className="text-xl font-semibold tracking-tight text-foreground">
-          This page didn't load
-        </h1>
-        <p className="mt-2 text-sm text-muted-foreground">
-          Something went wrong on our end. You can try refreshing or head back home.
-        </p>
+        <h1 className="text-xl font-semibold tracking-tight text-foreground">{c.errTitle}</h1>
+        <p className="mt-2 text-sm text-muted-foreground">{c.errBody}</p>
         <div className="mt-6 flex flex-wrap justify-center gap-2">
           <button
             onClick={() => {
@@ -97,13 +97,13 @@ function ErrorComponent({ error, reset }: { error: unknown; reset: () => void })
             }}
             className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >
-            Try again
+            {c.tryAgain}
           </button>
           <a
-            href="/"
+            href={lang === "id" ? "/id" : "/"}
             className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
           >
-            Go home
+            {c.goHome}
           </a>
         </div>
       </div>
@@ -211,7 +211,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 function RootShell({ children }: { children: ReactNode }) {
   // Indonesian pages live under /id; everything else is English.
   const pathname = useRouterState({ select: (st) => st.location.pathname });
-  const lang = pathname === "/id" || pathname.startsWith("/id/") ? "id" : "en";
+  const lang = langFromPath(pathname);
   return (
     <html lang={lang}>
       <head>
@@ -235,6 +235,7 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const c = chromeT(useLang());
 
   useEffect(() => {
     initConsent();
@@ -254,7 +255,7 @@ function RootComponent() {
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[var(--navy-deep)] focus:shadow-lg focus:outline-none focus:ring-2 focus:ring-[var(--blue-bright)]"
       >
-        Skip to main content
+        {c.skip}
       </a>
       <HelloBar />
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
