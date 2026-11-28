@@ -11,7 +11,7 @@ import { featuredArticle, parseArr, TripsListing, type Search } from "./trips.in
 function title(count: number) {
   const n = roundedCount(count);
   return n > 0
-    ? `Itinerary Liburan di Indonesia: ${n}+ Rute Menurut Durasi, Gaya, dan Pulau`
+    ? `Itinerary Liburan Indonesia: ${n}+ Rute per Durasi dan Pulau`
     : "Itinerary perjalanan Indonesia";
 }
 const DESCRIPTION =
