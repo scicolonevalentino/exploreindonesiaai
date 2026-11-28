@@ -12,14 +12,18 @@ export function LanguageSwitch({
   current,
   href,
   className = "",
+  compact = false,
 }: {
   current: Lang;
   href: string;
   className?: string;
+  /** Smaller pill for the sticky top bar; tap area stays 36x36 px. */
+  compact?: boolean;
 }) {
   const other: Lang = current === "en" ? "id" : "en";
-  const item =
-    "relative inline-flex min-h-11 min-w-11 items-center justify-center rounded-full px-2.5";
+  const item = compact
+    ? "relative inline-flex min-h-9 min-w-9 items-center justify-center rounded-full px-2"
+    : "relative inline-flex min-h-11 min-w-11 items-center justify-center rounded-full px-2.5";
   return (
     <nav
       aria-label={t(current).switchLabel}
