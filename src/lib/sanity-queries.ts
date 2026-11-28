@@ -122,6 +122,23 @@ export const ID_ARTICLES_COUNT_QUERY = groq`count(*[
   _type == "article" && language == "id" && contentStatus == "live" && defined(slug.current)
 ])`;
 
+/**
+ * Every live Indonesian article with its live English original's slug. Used to
+ * point `/trips/<en-slug>` links inside Indonesian bodies at the ID twin.
+ */
+export const ID_TWIN_SLUGS_QUERY = groq`*[
+  _type == "article" && language == "id" && contentStatus == "live"
+  && defined(slug.current) && defined(translationOf._ref)
+] {
+  "id": slug.current,
+  "en": *[
+    _type == "article" && _id == ^.translationOf._ref && contentStatus == "live"
+    && (!defined(language) || language == "en")
+  ][0].slug.current
+}`;
+
+export type IdTwinSlugPair = { id?: string | null; en?: string | null };
+
 export const ID_ARTICLE_BY_SLUG_QUERY = groq`*[
   _type == "article" && language == "id" && slug.current == $slug && contentStatus == "live"
 ][0] {

@@ -145,3 +145,34 @@ export function hreflangLinks(enPath: string, idPath: string) {
     { rel: "alternate", hrefLang: "x-default", href: `${SITE_URL}${enPath}` },
   ];
 }
+
+/**
+ * First UTC day on which English article pages (/trips/<slug>) may link to
+ * their Indonesian twin (language switcher, hreflang id alternate, sitemap
+ * alternates). Before this date English article HTML stays unchanged, so the
+ * ID -> EN direction is one-way until then. Evaluated per request, so it
+ * switches on without a deploy.
+ */
+export const EN_ARTICLE_TWIN_LINKS_FROM = "2026-12-25";
+
+/** True once English article pages may reference their Indonesian twin. */
+export function enArticleTwinLinksActive(now: Date = new Date()): boolean {
+  return now.toISOString().slice(0, 10) >= EN_ARTICLE_TWIN_LINKS_FROM;
+}
+
+const TRIP_HREF_RE =
+  /^(https?:\/\/(?:www\.)?exploreindonesia\.ai)?\/trips\/([^/?#]+)\/?([?#].*)?$/i;
+
+/**
+ * Rewrite an internal English itinerary link (`/trips/<en-slug>`, relative or
+ * absolute) to its Indonesian twin (`/id/trips/<id-slug>`) when one is live.
+ * Anything else, or an English slug without a live twin, is returned unchanged.
+ */
+export function localizeTripHref(href: string, idSlugByEnSlug?: Record<string, string>): string {
+  if (!href || !idSlugByEnSlug) return href;
+  const m = TRIP_HREF_RE.exec(href);
+  if (!m) return href;
+  const idSlug = idSlugByEnSlug[m[2]];
+  if (!idSlug) return href;
+  return `${m[1] ?? ""}${tripPath("id", idSlug)}${m[3] ?? ""}`;
+}

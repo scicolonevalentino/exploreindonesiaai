@@ -39,6 +39,9 @@ import {
 import { shortTitle } from "@/lib/short-title";
 import { DESTINATION_CONTENT } from "@/data/destinations";
 import { Logo } from "@/components/Logo";
+import { LanguageSwitch } from "@/components/LanguageSwitch";
+import { hreflangLinks } from "@/lib/i18n";
+import { fetchIdArticleCount, readIdCount, withIdCount } from "@/lib/id-presence";
 
 const articlesQO = queryOptions({
   queryKey: ["sanity", "articles"],
@@ -74,8 +77,7 @@ const articlesQO = queryOptions({
  */
 const EAGER_CARDS = 3;
 
-function preloadedCardImages(loaderData: unknown): string[] {
-  const articles = loaderData as ArticleListItem[] | undefined;
+function preloadedCardImages(articles: ArticleListItem[] | undefined): string[] {
   if (!Array.isArray(articles)) return [];
   const urls: string[] = [];
   for (const a of articles.slice(0, EAGER_CARDS)) {
@@ -86,54 +88,65 @@ function preloadedCardImages(loaderData: unknown): string[] {
 }
 
 export const Route = createFileRoute("/")({
-  head: ({ loaderData }) => ({
-    meta: [
-      { title: "AI Indonesia Trip Planner | exploreindonesia.ai" },
-      {
-        name: "description",
-        content:
-          "Paste an Indonesia itinerary from ChatGPT, a blog, or your notes and get a structured, day-by-day trip with bookable stays, transfers, tours, and experiences.",
-      },
-      { property: "og:title", content: "AI Indonesia Trip Planner | exploreindonesia.ai" },
-      {
-        property: "og:description",
-        content: "Paste your Indonesia itinerary and get a bookable, day-by-day plan in seconds.",
-      },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://exploreindonesia.ai/" },
-      // Homepage social card = the brand hero card (src/routes/og[.]jpg.tsx).
-      { property: "og:image", content: ogHomeImageUrl() },
-      { property: "og:image:width", content: "1200" },
-      { property: "og:image:height", content: "630" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:image", content: ogHomeImageUrl() },
-    ],
-    links: [
-      // Preload the hero poster — it's the LCP element (see <Hero>). Discovering
-      // it in <head> paints it immediately instead of waiting for the JS-mounted
-      // background video.
-      { rel: "preload", as: "image", href: HERO_POSTER, fetchPriority: "high" },
-      // Preload the first inspiration cards. Their <img> tags are SSR'd, but they
-      // sit far down the document inside a horizontally scrolling marquee, so the
-      // browser only discovers them after layout and then fetches them at Low
-      // priority behind the JS bundle and fonts — the 1-2s of empty cards.
-      // These <head> hints put them in flight with the very first bytes of HTML.
-      // Keep the count small (3): preloading all ~59 would just re-create the
-      // priority pile-up in <head>.
-      ...preloadedCardImages(loaderData).map((href) => ({
-        rel: "preload",
-        as: "image",
-        href,
-        fetchPriority: "high" as const,
-      })),
-      { rel: "canonical", href: "https://exploreindonesia.ai/" },
-    ],
-  }),
-  loader: ({ context }) => context.queryClient.ensureQueryData(articlesQO),
+  head: ({ loaderData }) => {
+    const { data: articles, idCount } = readIdCount<ArticleListItem[]>(loaderData);
+    return {
+      meta: [
+        { title: "AI Indonesia Trip Planner | exploreindonesia.ai" },
+        {
+          name: "description",
+          content:
+            "Paste an Indonesia itinerary from ChatGPT, a blog, or your notes and get a structured, day-by-day trip with bookable stays, transfers, tours, and experiences.",
+        },
+        { property: "og:title", content: "AI Indonesia Trip Planner | exploreindonesia.ai" },
+        {
+          property: "og:description",
+          content: "Paste your Indonesia itinerary and get a bookable, day-by-day plan in seconds.",
+        },
+        { property: "og:type", content: "website" },
+        { property: "og:url", content: "https://exploreindonesia.ai/" },
+        // Homepage social card = the brand hero card (src/routes/og[.]jpg.tsx).
+        { property: "og:image", content: ogHomeImageUrl() },
+        { property: "og:image:width", content: "1200" },
+        { property: "og:image:height", content: "630" },
+        { name: "twitter:card", content: "summary_large_image" },
+        { name: "twitter:image", content: ogHomeImageUrl() },
+      ],
+      links: [
+        // Preload the hero poster — it's the LCP element (see <Hero>). Discovering
+        // it in <head> paints it immediately instead of waiting for the JS-mounted
+        // background video.
+        { rel: "preload", as: "image", href: HERO_POSTER, fetchPriority: "high" },
+        // Preload the first inspiration cards. Their <img> tags are SSR'd, but they
+        // sit far down the document inside a horizontally scrolling marquee, so the
+        // browser only discovers them after layout and then fetches them at Low
+        // priority behind the JS bundle and fonts — the 1-2s of empty cards.
+        // These <head> hints put them in flight with the very first bytes of HTML.
+        // Keep the count small (3): preloading all ~59 would just re-create the
+        // priority pile-up in <head>.
+        ...preloadedCardImages(articles).map((href) => ({
+          rel: "preload",
+          as: "image",
+          href,
+          fetchPriority: "high" as const,
+        })),
+        { rel: "canonical", href: "https://exploreindonesia.ai/" },
+        // Reciprocal with /id, only once Indonesian content exists.
+        ...(idCount > 0 ? hreflangLinks("/", "/id") : []),
+      ],
+    };
+  },
+  loader: async ({ context }) => {
+    const [articles, idCount] = await Promise.all([
+      context.queryClient.ensureQueryData(articlesQO),
+      fetchIdArticleCount(),
+    ]);
+    return withIdCount(articles, idCount);
+  },
   component: Landing,
 });
 
-export function Hero() {
+export function Hero({ showLanguageSwitch = false }: { showLanguageSwitch?: boolean } = {}) {
   // Keep the hero VIDEO off the critical render path: during SSR we render the
   // lightweight poster <img> (the LCP element) but no <video>, so first paint
   // doesn't wait on megabytes of footage. After mount we pick the SINGLE correct
@@ -223,6 +236,12 @@ export function Hero() {
           <Logo />
         </Link>
       </div>
+
+      {showLanguageSwitch && (
+        <div className="absolute top-6 right-6 sm:top-8 sm:right-10 z-10">
+          <LanguageSwitch current="en" href="/id" />
+        </div>
+      )}
 
       <div className="relative z-10 mx-auto max-w-4xl px-6 pt-32 pb-24 sm:pt-40 sm:pb-32 text-center">
         <p
@@ -999,9 +1018,10 @@ export function BrowseByDestination() {
 }
 
 function Landing() {
+  const { idCount } = readIdCount<ArticleListItem[]>(Route.useLoaderData());
   return (
     <main className="min-h-screen">
-      <Hero />
+      <Hero showLanguageSwitch={idCount > 0} />
       <HowItWorks />
       <EmbeddedPrototype />
       <Trust />

@@ -4,6 +4,7 @@ import { sanityClient } from "@/lib/sanity";
 import { SITEMAP_GUIDES_QUERY } from "@/lib/sanity-queries";
 import { PAGE_DATES } from "@/data/page-dates";
 import groq from "groq";
+import { enArticleTwinLinksActive } from "@/lib/i18n";
 
 const BASE_URL = "https://exploreindonesia.ai";
 
@@ -118,6 +119,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           if (a.slug && a.enTwinSlug) idTwinByEnSlug.set(a.enTwinSlug, a.slug);
         }
         const hasId = idArticles.some((a) => !!a.slug);
+        const twinLinksOnEn = enArticleTwinLinksActive();
 
         let guides: SitemapGuide[] = [];
         try {
@@ -250,7 +252,8 @@ export const Route = createFileRoute("/sitemap.xml")({
         for (const a of articles) {
           const slug = a.slug?.current;
           if (!slug) continue;
-          const idTwin = idTwinByEnSlug.get(slug);
+          // English article alternates follow the same date gate as the page.
+          const idTwin = twinLinksOnEn ? idTwinByEnSlug.get(slug) : undefined;
           urls.push(
             urlEntry({
               path: `/trips/${slug}`,

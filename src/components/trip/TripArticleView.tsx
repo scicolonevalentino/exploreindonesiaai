@@ -23,7 +23,7 @@ import { findDestinationByValue } from "@/data/destinations";
 import { normalizeBookingHref } from "@/lib/booking";
 import { affiliatePartnerFor } from "@/lib/affiliate-tracking";
 import { trackEvent } from "@/lib/analytics-events";
-import { READING_MOODS_ID, SITE_URL, t, tripPath, type Lang } from "@/lib/i18n";
+import { localizeTripHref, READING_MOODS_ID, SITE_URL, t, tripPath, type Lang } from "@/lib/i18n";
 
 // Shared itinerary article rendering for /trips/$slug (English) and
 // /id/trips/$slug (Indonesian). The route files own data loading, head() and
@@ -247,6 +247,7 @@ export function TripArticleView({
   related,
   destGuides,
   switchHref,
+  idSlugByEnSlug,
 }: {
   article: Article;
   slug: string;
@@ -256,6 +257,8 @@ export function TripArticleView({
   /** Target of the EN/ID switcher (twin article, or the other language's home). */
   /** Omit to render no switcher (EN articles without an ID twin keep main's markup). */
   switchHref?: string;
+  /** ID pages only: EN slug -> live ID twin slug, for internal body links. */
+  idSlugByEnSlug?: Record<string, string>;
 }) {
   const d = t(lang);
   const readingMinutes = useMemo(() => calcReadingTime(a.body), [a.body]);
@@ -449,7 +452,9 @@ export function TripArticleView({
           destinationHint: bookingDestHint,
           context: "article",
         });
-        const href = bookingHref ?? rawHref;
+        // On Indonesian pages, `/trips/<en-slug>` points at the ID twin when live.
+        const href =
+          bookingHref ?? (lang === "id" ? localizeTripHref(rawHref, idSlugByEnSlug) : rawHref);
         // Single source of truth for "is this an affiliate link" — same domain
         // map that powers global click tracking, so every partner (GYG with any
         // partner_id, Viator with any pid, 12Go deep links, Travelpayouts,

@@ -13,7 +13,7 @@ import {
   type GuideListItem,
 } from "@/lib/sanity-queries";
 import { setCdnCache } from "@/lib/cdn-cache";
-import { hreflangLinks, tripPath } from "@/lib/i18n";
+import { enArticleTwinLinksActive, hreflangLinks, tripPath } from "@/lib/i18n";
 
 const articleQO = (slug: string) =>
   queryOptions({
@@ -21,6 +21,11 @@ const articleQO = (slug: string) =>
     queryFn: async () => {
       const a = await sanityClient.fetch<Article | null>(ARTICLE_BY_SLUG_QUERY, { slug });
       if (!a) throw notFound();
+      // The Indonesian twin (switcher + hreflang) only appears on English
+      // article pages from EN_ARTICLE_TWIN_LINKS_FROM on; before that the
+      // field is nulled (what the query returns with no twin) so the page
+      // renders exactly as without a twin.
+      if (a.idTwinSlug && !enArticleTwinLinksActive()) return { ...a, idTwinSlug: null };
       return a;
     },
     staleTime: 60_000,

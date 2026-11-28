@@ -16,6 +16,9 @@ import {
   labelFor,
   type ArticleListItem,
 } from "@/lib/sanity-queries";
+import { LanguageSwitch } from "@/components/LanguageSwitch";
+import { hreflangLinks } from "@/lib/i18n";
+import { fetchIdArticleCount, readIdCount, withIdCount } from "@/lib/id-presence";
 import { DESTINATION_CONTENT } from "@/data/destinations";
 import { socialImageMeta } from "@/lib/og";
 
@@ -62,9 +65,15 @@ export const Route = createFileRoute("/trips/")({
     travellers: parseArr(s.travellers),
     vibes: parseArr(s.vibes),
   }),
-  loader: ({ context }) => context.queryClient.ensureQueryData(articlesQO),
+  loader: async ({ context }) => {
+    const [articles, idCount] = await Promise.all([
+      context.queryClient.ensureQueryData(articlesQO),
+      fetchIdArticleCount(),
+    ]);
+    return withIdCount(articles, idCount);
+  },
   head: ({ loaderData }) => {
-    const articles = loaderData as ArticleListItem[] | undefined;
+    const { data: articles, idCount } = readIdCount<ArticleListItem[]>(loaderData);
     const header = featuredArticle(articles)?.heroImage;
     // The header backdrop is the LCP element here, and the first grid cards sit
     // right under it. Preloading them from <head> starts the fetches with the
@@ -108,6 +117,8 @@ export const Route = createFileRoute("/trips/")({
           fetchPriority: "high" as const,
         })),
         { rel: "canonical", href: "https://exploreindonesia.ai/trips" },
+        // Reciprocal with /id/trips, only once Indonesian content exists.
+        ...(idCount > 0 ? hreflangLinks("/trips", "/id/trips") : []),
       ],
     };
   },
@@ -136,6 +147,7 @@ function TripsPage() {
 
 function TripsInner() {
   const { data: articles } = useSuspenseQuery(articlesQO);
+  const { idCount } = readIdCount<ArticleListItem[]>(Route.useLoaderData());
   const search = Route.useSearch();
   const navigate = useNavigate({ from: "/trips" });
 
@@ -258,9 +270,18 @@ function TripsInner() {
           <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/40 to-black/80" />
         )}
         <div className="relative z-10 mx-auto max-w-7xl">
-          <Link to="/" className="text-sm text-white/70 hover:text-white">
-            ← Home
-          </Link>
+          {idCount > 0 ? (
+            <div className="flex items-center justify-between gap-3">
+              <Link to="/" className="text-sm text-white/70 hover:text-white">
+                ← Home
+              </Link>
+              <LanguageSwitch current="en" href="/id/trips" />
+            </div>
+          ) : (
+            <Link to="/" className="text-sm text-white/70 hover:text-white">
+              ← Home
+            </Link>
+          )}
           {/* GSC 2026-09-14: the H1 said "Explore all trips" — no "Indonesia",
               no "itineraries" — while the hub sat at position 58 for its own
               category term. The count is read off the live list rather than

@@ -7,6 +7,8 @@ import { TripArticleView } from "@/components/trip/TripArticleView";
 import {
   ID_ARTICLE_BY_SLUG_QUERY,
   ID_RELATED_ARTICLES_QUERY,
+  ID_TWIN_SLUGS_QUERY,
+  type IdTwinSlugPair,
   type Article,
   type ArticleListItem,
 } from "@/lib/sanity-queries";
@@ -51,12 +53,29 @@ const idRelatedQO = (
     staleTime: 5 * 60_000,
   });
 
+// English slug -> Indonesian slug for every live twin pair, fetched once per
+// request so internal `/trips/<en-slug>` links in the body can point at the
+// Indonesian version when it exists.
+const idTwinMapQO = queryOptions({
+  queryKey: ["sanity", "id-twin-map"],
+  queryFn: async () => {
+    const pairs = await sanityClient.fetch<IdTwinSlugPair[]>(ID_TWIN_SLUGS_QUERY);
+    const map: Record<string, string> = {};
+    for (const p of pairs ?? []) if (p.en && p.id) map[p.en] = p.id;
+    return map;
+  },
+  staleTime: 5 * 60_000,
+});
+
 export const Route = createFileRoute("/id/trips/$slug")({
   loader: async ({ context, params }) => {
     const a = await context.queryClient.ensureQueryData(idArticleQO(params.slug));
-    await context.queryClient.ensureQueryData(
-      idRelatedQO(params.slug, a.destinationPrimary, a.travelStylePrimary, a.tripLengthBucket),
-    );
+    await Promise.all([
+      context.queryClient.ensureQueryData(
+        idRelatedQO(params.slug, a.destinationPrimary, a.travelStylePrimary, a.tripLengthBucket),
+      ),
+      context.queryClient.ensureQueryData(idTwinMapQO),
+    ]);
     await setCdnCache();
     return a;
   },
@@ -185,6 +204,7 @@ function IdArticleInner() {
   const { data: related = [] } = useQuery(
     idRelatedQO(slug, a.destinationPrimary, a.travelStylePrimary, a.tripLengthBucket),
   );
+  const { data: idSlugByEnSlug } = useQuery(idTwinMapQO);
   // English destination guides are not shown on Indonesian pages (Phase A:
   // guides are English-only content).
   return (
@@ -195,6 +215,7 @@ function IdArticleInner() {
       related={related}
       destGuides={[]}
       switchHref={a.enTwinSlug ? tripPath("en", a.enTwinSlug) : "/"}
+      idSlugByEnSlug={idSlugByEnSlug}
     />
   );
 }
