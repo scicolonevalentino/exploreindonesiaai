@@ -1098,7 +1098,7 @@ function TripStage({
       className="flex-1 w-full"
       style={{ backgroundColor: "#faf9f5", color: "var(--navy-deep)" }}
     >
-      <header className="mx-auto max-w-7xl px-4 sm:px-6 py-4 sm:py-5 flex items-center gap-2">
+      <header className="mx-auto max-w-7xl px-4 sm:px-6 pt-4 pb-8 sm:py-5 flex items-center gap-2">
         <button
           type="button"
           onClick={onEdit}
