@@ -3,6 +3,7 @@
   "framework": null,
   "installCommand": "bun install --frozen-lockfile",
   "buildCommand": "NITRO_PRESET=vercel bun run build && node scripts/set-vercel-duration.mjs",
+  "redirects": [{ "source": "/trip-planner", "destination": "/p1", "statusCode": 301 }],
   "rewrites": [{ "source": "/webinar-1", "destination": "/webinar-1/index.html" }],
   "headers": [
     {

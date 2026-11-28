@@ -6,7 +6,8 @@
 // back to the client's redirect_uri with an authorization code.
 
 import { createFileRoute } from "@tanstack/react-router";
-import { clientRedirectUris } from "@/lib/mcp/oauth.server";
+import { clientName, clientRedirectUris } from "@/lib/mcp/oauth.server";
+import { isAllowedRedirectUri, redirectHost } from "@/lib/mcp/redirect-allowlist";
 
 function errorPage(message: string, status = 400) {
   return new Response(
@@ -15,6 +16,17 @@ function errorPage(message: string, status = 400) {
       `<h1>Couldn't authorize</h1><p>${message}</p></body>`,
     { status, headers: { "Content-Type": "text/html; charset=utf-8" } },
   );
+}
+
+const HTML_ESCAPES: Record<string, string> = {
+  "&": "&amp;",
+  "<": "&lt;",
+  ">": "&gt;",
+  '"': "&quot;",
+  "'": "&#39;",
+};
+function escapeHtml(s: string): string {
+  return s.replace(/[&<>"']/g, (c) => HTML_ESCAPES[c]);
 }
 
 // Safe JSON for embedding in a <script> tag.
@@ -50,6 +62,13 @@ export const Route = createFileRoute("/oauth/authorize")({
         if (!ruris.includes(redirectUri)) {
           return errorPage("redirect_uri does not match the registered client.");
         }
+        // Clients registered before the allowlist existed still carry their
+        // old URIs inside the signed client_id, so re-check here.
+        if (!isAllowedRedirectUri(redirectUri)) {
+          return errorPage("redirect_uri is not an allowed destination.");
+        }
+        const displayName = escapeHtml((await clientName(clientId)) ?? "an MCP client");
+        const displayHost = escapeHtml(redirectHost(redirectUri));
 
         const config = safeJson({
           clientId,
@@ -84,6 +103,7 @@ export const Route = createFileRoute("/oauth/authorize")({
   .msg { margin-top:1rem; font-size:.85rem; min-height:1.2em; }
   .msg.err { color:#c0392b; }
   .hidden { display:none; }
+  .target { font-size:.85rem; margin:0 0 1rem; padding:.6rem .75rem; border-radius:10px; background:rgba(15,125,107,.08); word-break:break-all; }
   .brand { font-weight:700; letter-spacing:-.01em; }
 </style>
 </head>
@@ -92,6 +112,7 @@ export const Route = createFileRoute("/oauth/authorize")({
   <div class="brand">🌴 ExploreIndonesia.ai</div>
   <h1>Connect to Claude</h1>
   <p class="sub">Sign in with your email to let Claude use ExploreIndonesia.ai's trip tools.</p>
+  <p class="target">You are connecting <strong>${displayName}</strong> and the code will be sent to <strong>${displayHost}</strong>.</p>
 
   <div id="step-email">
     <label for="email">Email</label>

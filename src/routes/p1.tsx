@@ -563,7 +563,7 @@ function InputStage({
       }}
     >
       <section
-        className={`mx-auto max-w-4xl px-6 text-center ${embedded ? "py-10" : "pt-12 pb-20"}`}
+        className={`mx-auto max-w-4xl px-6 text-center ${embedded ? "py-10" : "pt-20 sm:pt-12 pb-20"}`}
       >
         {/* On the homepage the top Hero already carries this headline + intro,
             so the embedded builder shows only the input to avoid duplication.
@@ -1194,8 +1194,8 @@ function TripStage({
           Save & Download stays disabled until matching finishes. */}
       <div className="sticky bottom-3 sm:bottom-4 z-30 mx-auto max-w-6xl px-4 sm:px-6 pb-6 pt-2">
         <div
-          className="rounded-2xl border bg-white/95 backdrop-blur px-6 py-5 flex flex-wrap items-center justify-between gap-4 shadow-[0_8px_30px_-8px_rgba(6,45,42,0.35)] transition-opacity"
-          style={{ borderColor: "var(--border-cream)", opacity: matching ? 0.8 : 1 }}
+          className="rounded-2xl border bg-white px-6 py-5 flex flex-wrap items-center justify-between gap-4 shadow-[0_8px_30px_-8px_rgba(6,45,42,0.35)]"
+          style={{ borderColor: "var(--border-cream)" }}
         >
           <div className="text-sm">
             <span className="font-semibold">{totals.count} experiences added</span>

@@ -5,9 +5,9 @@
 // clients (DCR), authorization codes and tokens are all HS256-signed JWTs, so
 // nothing needs a database and it works across serverless instances.
 //
-// Tokens are signed with MCP_OAUTH_SECRET (falls back to the Supabase service-
-// role key, another high-entropy server-only secret, so auth works even before
-// a dedicated secret is provisioned). Read per-request, never at module scope.
+// Tokens are signed with MCP_OAUTH_SECRET (required outside local dev; in dev
+// it falls back to the Supabase service-role key). Read per-request, never at
+// module scope.
 //
 // Security notes:
 //  - PKCE (S256) is mandatory; authorization codes are short-lived (5 min).
@@ -20,11 +20,15 @@ import { ISSUER, RESOURCE, OAUTH_SCOPE } from "@/lib/mcp/config";
 
 // ── signing key (server-only, per-request) ──
 function getSecret(): string {
-  const secret = process.env.MCP_OAUTH_SECRET ?? process.env.SUPABASE_SERVICE_ROLE_KEY;
-  if (!secret) {
-    throw new Error("MCP_OAUTH_SECRET (or SUPABASE_SERVICE_ROLE_KEY) is not set");
+  const secret = process.env.MCP_OAUTH_SECRET;
+  if (secret) return secret;
+  // Local dev convenience only: never sign tokens with the service-role key in
+  // a deployed environment (it would couple two unrelated secrets).
+  if (import.meta.env.DEV && process.env.SUPABASE_SERVICE_ROLE_KEY) {
+    return process.env.SUPABASE_SERVICE_ROLE_KEY;
   }
-  return secret;
+  console.error("[mcp-oauth] MCP_OAUTH_SECRET is not set; refusing to issue or verify tokens");
+  throw new Error("MCP_OAUTH_SECRET is not set");
 }
 
 // ── base64url + JWT (HS256 via Web Crypto; no external dep) ──
@@ -101,8 +105,15 @@ export async function pkceChallengeFromVerifier(verifier: string): Promise<strin
 // ── Dynamic client registration (stateless): client_id encodes its redirect URIs ──
 const CLIENT_TTL = 60 * 60 * 24 * 365 * 5; // 5 years
 
-export async function issueClientId(redirectUris: string[]): Promise<string> {
-  return signJwt({ typ: "client", ruris: redirectUris }, CLIENT_TTL);
+export async function issueClientId(redirectUris: string[], clientName?: string): Promise<string> {
+  const payload: JwtPayload = { typ: "client", ruris: redirectUris };
+  if (clientName) payload.name = clientName.slice(0, 80);
+  return signJwt(payload, CLIENT_TTL);
+}
+// Self-declared client_name from registration (display only, never trusted).
+export async function clientName(clientId: string): Promise<string | null> {
+  const p = await verifyJwt(clientId);
+  return p && p.typ === "client" && typeof p.name === "string" ? p.name : null;
 }
 export async function clientRedirectUris(clientId: string): Promise<string[] | null> {
   const p = await verifyJwt(clientId);

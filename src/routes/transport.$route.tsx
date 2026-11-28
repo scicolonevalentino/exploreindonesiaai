@@ -266,7 +266,9 @@ function TransportPage() {
         </p>
 
         {/* 12Go affiliate banner */}
-        <TwelveGoBanner />
+        <TwelveGoBanner
+          href={r.modes.find((m) => m.bookingPartner === "12go" && m.bookingUrl)?.bookingUrl}
+        />
 
         {/* FAQ */}
         {r.faqs.length > 0 && (

@@ -6,6 +6,7 @@
 
 import { createFileRoute } from "@tanstack/react-router";
 import { getSupabaseServerClient } from "@/lib/supabase/server";
+import { safeNext } from "@/lib/safe-next";
 
 export const Route = createFileRoute("/auth/callback")({
   server: {
@@ -13,7 +14,7 @@ export const Route = createFileRoute("/auth/callback")({
       GET: async ({ request }) => {
         const url = new URL(request.url);
         const code = url.searchParams.get("code");
-        const next = url.searchParams.get("next") ?? "/account";
+        const next = safeNext(url.searchParams.get("next"));
 
         if (code) {
           const supabase = getSupabaseServerClient();

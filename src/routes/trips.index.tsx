@@ -151,13 +151,16 @@ function TripsInner() {
   const search = Route.useSearch();
   const navigate = useNavigate({ from: "/trips" });
 
-  const sel = {
-    destinations: search.destinations ?? [],
-    tripLengths: search.tripLengths ?? [],
-    styles: search.styles ?? [],
-    travellers: search.travellers ?? [],
-    vibes: search.vibes ?? [],
-  };
+  const sel = useMemo(
+    () => ({
+      destinations: search.destinations ?? [],
+      tripLengths: search.tripLengths ?? [],
+      styles: search.styles ?? [],
+      travellers: search.travellers ?? [],
+      vibes: search.vibes ?? [],
+    }),
+    [search],
+  );
 
   const toggle = (key: keyof Search, value: string) => {
     const current = sel[key];

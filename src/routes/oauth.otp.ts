@@ -10,6 +10,7 @@
 
 import { createFileRoute } from "@tanstack/react-router";
 import { clientRedirectUris, issueAuthCode, otpStart, otpVerify } from "@/lib/mcp/oauth.server";
+import { isAllowedRedirectUri } from "@/lib/mcp/redirect-allowlist";
 
 function json(body: unknown, status = 200) {
   return new Response(JSON.stringify(body), {
@@ -49,7 +50,12 @@ export const Route = createFileRoute("/oauth/otp")({
 
           // Re-validate the client/redirect binding (never trust the page).
           const ruris = await clientRedirectUris(clientId);
-          if (!ruris || !ruris.includes(redirectUri) || !codeChallenge) {
+          if (
+            !ruris ||
+            !ruris.includes(redirectUri) ||
+            !isAllowedRedirectUri(redirectUri) ||
+            !codeChallenge
+          ) {
             return json({ error: "Invalid authorization request" }, 400);
           }
 

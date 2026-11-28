@@ -5,13 +5,14 @@ import { stashPendingProfile, markAuthPending } from "@/lib/supabase/profile";
 import { Checkbox } from "@/components/ui/checkbox";
 import { GoogleIcon } from "@/components/GoogleIcon";
 import { toast } from "sonner";
+import { safeNext } from "@/lib/safe-next";
 
 export const Route = createFileRoute("/login")({
   // Optional ?next=/path — where to land after auth completes.
   // Optional ?error=link — set by /auth/callback when a magic link is expired
   // or already used, so we can tell the user instead of showing a bare form.
   validateSearch: (search: Record<string, unknown>): { next?: string; error?: string } => ({
-    ...(typeof search.next === "string" ? { next: search.next } : {}),
+    ...(typeof search.next === "string" ? { next: safeNext(search.next) } : {}),
     ...(typeof search.error === "string" ? { error: search.error } : {}),
   }),
   head: () => ({
@@ -36,7 +37,7 @@ function LoginPage() {
   // Returning users land on their trips; flows like the Save & Download wall
   // pass ?next= to come back where they started.
   const callback = () =>
-    `${window.location.origin}/auth/callback?next=${encodeURIComponent(next ?? "/account")}`;
+    `${window.location.origin}/auth/callback?next=${encodeURIComponent(safeNext(next))}`;
 
   // Carry the (optional) marketing opt-in through the auth redirect, the same
   // way the Save & Download modal does. Stash ONLY when ticked: a partial stash
@@ -109,7 +110,7 @@ function LoginPage() {
     }
     // Full-page nav so the destination (/account or the ?next= page) runs its
     // signed-in effect: flush the pending consent and fire login/sign_up.
-    window.location.assign(next ?? "/account");
+    window.location.assign(safeNext(next));
   }
 
   return (

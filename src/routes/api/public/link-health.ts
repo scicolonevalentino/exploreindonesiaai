@@ -20,6 +20,8 @@
 
 import { createFileRoute } from "@tanstack/react-router";
 import { createClient } from "@sanity/client";
+import { Buffer } from "node:buffer";
+import { timingSafeEqual } from "node:crypto";
 
 const sanity = createClient({
   // || (not ??) so an empty-string env var falls back to the default — see
@@ -342,9 +344,12 @@ async function runAudit() {
 
 function authorise(request: Request) {
   const expected = process.env.LINK_HEALTH_TOKEN;
-  if (!expected) return true; // open if not configured (dev convenience)
-  const got = request.headers.get("x-link-health-token");
-  return got === expected;
+  // Open only in local dev when no token is configured; closed everywhere else.
+  if (!expected) return Boolean(import.meta.env.DEV);
+  const got = request.headers.get("x-link-health-token") ?? "";
+  const a = Buffer.from(got);
+  const b = Buffer.from(expected);
+  return a.length === b.length && timingSafeEqual(a, b);
 }
 
 export const Route = createFileRoute("/api/public/link-health")({

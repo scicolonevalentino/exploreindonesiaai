@@ -17,10 +17,26 @@ function json(body: unknown, status = 200) {
   });
 }
 
+// CSRF guard: only accept the request when the browser says it came from this
+// site. Origin is sent on every cross-site POST; Referer is the fallback.
+function sameOrigin(request: Request): boolean {
+  const url = new URL(request.url);
+  // Behind Vercel's proxy the public host arrives in x-forwarded-host.
+  const hosts = new Set([url.host, request.headers.get("x-forwarded-host") ?? url.host]);
+  const source = request.headers.get("origin") ?? request.headers.get("referer");
+  if (!source) return false;
+  try {
+    return hosts.has(new URL(source).host);
+  } catch {
+    return false;
+  }
+}
+
 export const Route = createFileRoute("/api/account/delete")({
   server: {
     handlers: {
-      POST: async () => {
+      POST: async ({ request }) => {
+        if (!sameOrigin(request)) return json({ error: "forbidden" }, 403);
         const supabase = getSupabaseServerClient();
         const {
           data: { user },
