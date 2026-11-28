@@ -15,6 +15,7 @@ import { useRouterState } from "@tanstack/react-router";
 import { hasConsentDecision, onConsentChange } from "@/lib/consent";
 
 const HIDE_CLASS = "ei-hide-komo";
+const BANNER_SELECTOR = '[role="dialog"][aria-label="Cookie preferences"]';
 const LABEL = "Open the ExploreIndonesia travel assistant chat";
 
 function stripLang(p: string): string {
@@ -94,10 +95,24 @@ export function CamilleWidgets() {
     return labelLauncher();
   }, [chatLoaded]);
 
+  // The cookie banner (or its Customize panel, reopened from the footer) must
+  // never sit under the Komo bubble: hide Komo while that dialog is mounted.
+  const [bannerOpen, setBannerOpen] = useState(false);
+  useEffect(() => {
+    const check = () => setBannerOpen(!!document.querySelector(BANNER_SELECTOR));
+    check();
+    const mo = new MutationObserver(check);
+    mo.observe(document.body, { childList: true, subtree: true });
+    return () => mo.disconnect();
+  }, []);
+
   // Per-route visibility of the chat.
   useEffect(() => {
-    document.documentElement.classList.toggle(HIDE_CLASS, !decided || !chatAllowed(pathname));
-  }, [decided, pathname]);
+    document.documentElement.classList.toggle(
+      HIDE_CLASS,
+      !decided || bannerOpen || !chatAllowed(pathname),
+    );
+  }, [decided, bannerOpen, pathname]);
 
   useEffect(() => {
     if (isTripArticle(pathname)) injectScript("https://www.camille.travel/pretrip.js");
