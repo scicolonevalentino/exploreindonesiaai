@@ -122,8 +122,18 @@ type Link = {
   articleId: string;
   articleTitle: string;
   slug: string;
+  /** Live page the link sits on (/trips/<slug> or /id/trips/<slug>). */
+  pageUrl: string;
   anchor?: string;
 };
+
+/** Site path of an article: Indonesian docs live under /id/trips. */
+function articlePath(article: Record<string, unknown>): string {
+  const slug = (article as { slug?: string }).slug ?? "";
+  return (article as { language?: string }).language === "id"
+    ? `/id/trips/${slug}`
+    : `/trips/${slug}`;
+}
 
 function extractLinks(article: Record<string, unknown>): Link[] {
   const out: Link[] = [];
@@ -139,6 +149,7 @@ function extractLinks(article: Record<string, unknown>): Link[] {
         articleId: article._id as string,
         articleTitle: article.title as string,
         slug: (article as { slug?: string }).slug ?? "",
+        pageUrl: articlePath(article),
         anchor: a.anchorText,
       });
     }
@@ -154,6 +165,7 @@ function extractLinks(article: Record<string, unknown>): Link[] {
           articleId: article._id as string,
           articleTitle: article.title as string,
           slug: (article as { slug?: string }).slug ?? "",
+          pageUrl: articlePath(article),
         });
       } else if (md._type === "affiliateLinkRef") {
         const ref =
@@ -170,6 +182,7 @@ function extractLinks(article: Record<string, unknown>): Link[] {
           articleId: article._id as string,
           articleTitle: article.title as string,
           slug: (article as { slug?: string }).slug ?? "",
+          pageUrl: articlePath(article),
         });
       }
     }
@@ -228,7 +241,8 @@ async function pool<T, R>(
 
 async function runAudit() {
   const articles = await sanity.fetch<Array<Record<string, unknown>>>(
-    `*[_type == "article" && (!defined(language) || language == "en")]{_id, title, "slug": slug.current, affiliateLinks, body}`,
+    // English AND Indonesian docs: both are live pages carrying affiliate links.
+    `*[_type == "article"]{_id, title, language, "slug": slug.current, affiliateLinks, body}`,
   );
   const all: Link[] = [];
   for (const a of articles) all.push(...extractLinks(a));
@@ -315,6 +329,7 @@ async function runAudit() {
     errors: errors.slice(0, 50).map((e) => ({
       article: e.articleTitle,
       slug: e.slug,
+      pageUrl: e.pageUrl,
       anchor: e.anchor,
       source: e.source,
       url: e.url,

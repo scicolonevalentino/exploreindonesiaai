@@ -147,7 +147,7 @@ const validateDoc = async (doc, { offline }) => {
   const tripSlugs = internal.filter((h) => h.startsWith("/trips/")).map((h) => h.slice(7));
   if (tripSlugs.length && !offline) {
     const live = await groq(
-      `*[_type=="article" && contentStatus=="live" && slug.current in ${JSON.stringify(tripSlugs)}].slug.current`,
+      `*[_type=="article" && contentStatus=="live" && (!defined(language) || language == "en") && slug.current in ${JSON.stringify(tripSlugs)}].slug.current`,
     );
     for (const s of tripSlugs)
       if (!live.includes(s)) fails.push(`internal link /trips/${s} is not a live article`);

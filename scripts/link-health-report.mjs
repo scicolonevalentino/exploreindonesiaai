@@ -125,7 +125,7 @@ export function renderHtml({ checkedAt, total, buckets, articlesCount }) {
     return `
       <article class="item ${r.flags.some((f) => !f.startsWith("bot-shield-")) ? "is-error" : "is-warn"}">
         <header>
-          <h3>${esc(r.articleTitle)} <small>${esc(r.slug)}</small></h3>
+          <h3>${esc(r.articleTitle)} <small>${esc(r.pageUrl ?? r.slug)}</small></h3>
           <div class="flags">${flagsHtml}</div>
         </header>
         <p class="meta">${meta}${r.anchor ? ` — “<em>${esc(r.anchor)}</em>”` : ""}</p>
@@ -238,7 +238,7 @@ export function renderMarkdown({ checkedAt, total, buckets, articlesCount }) {
   const renderItem = (r) => {
     const d = diffUrl(r.url, r.check?.finalUrl);
     const lines = [];
-    lines.push(`#### ${r.articleTitle} — \`${r.slug}\``);
+    lines.push(`#### ${r.articleTitle} — \`${r.pageUrl ?? r.slug}\``);
     lines.push(`**Flags:** ${r.flags.map((f) => `\`${f}\``).join(" · ")}  `);
     lines.push(
       `**Source:** ${r.source}${r.blockKey ? ` (block \`${r.blockKey}\`)` : ""}${

@@ -214,7 +214,9 @@ async function main() {
 
   // Referential integrity: collect live article + route slugs to check links.
   const liveTripSlugs = new Set(
-    await sanityQuery(`*[_type=="article" && contentStatus=="live"].slug.current`),
+    await sanityQuery(
+      `*[_type=="article" && contentStatus=="live" && (!defined(language) || language == "en")].slug.current`,
+    ),
   );
 
   // Borrow itinerary hero images (we have no guide-specific images). Each guide
@@ -229,7 +231,7 @@ async function main() {
   // (Borobudur, Raja Ampat karst, etc.), so they're excluded from the pool — they
   // produced off-theme cards (a Java temple on a Bali "where to stay" guide).
   const arts = await sanityQuery(
-    `*[_type=="article" && contentStatus=="live" && defined(heroImage.asset)] | order(slug.current asc){ "slug": slug.current, "dest": destinationPrimary, heroImage }`,
+    `*[_type=="article" && contentStatus=="live" && (!defined(language) || language == "en") && defined(heroImage.asset)] | order(slug.current asc){ "slug": slug.current, "dest": destinationPrimary, heroImage }`,
   );
   const poolByDest = {};
   for (const a of arts) {

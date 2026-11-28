@@ -62,8 +62,9 @@ const AFFILIATE_MARKERS = {
 };
 
 async function fetchArticles() {
+  // English and Indonesian docs alike: both are live pages with affiliate links.
   return client.fetch(`*[_type == "article"]{
-    _id, title, "slug": slug.current, affiliateLinks, body
+    _id, title, language, "slug": slug.current, affiliateLinks, body
   }`);
 }
 
@@ -246,7 +247,15 @@ async function pool(items, n, fn) {
         filter &&
         (link.url?.toLowerCase().includes(filter) || link.anchor?.toLowerCase().includes(filter));
       if (filter && !articleMatch && !urlMatch) continue;
-      all.push({ articleId: art._id, articleTitle: art.title, slug: art.slug, ...link });
+      const pageUrl = `${art.language === "id" ? "/id/trips" : "/trips"}/${art.slug}`;
+      all.push({
+        articleId: art._id,
+        articleTitle: art.title,
+        slug: art.slug,
+        language: art.language ?? "en",
+        pageUrl,
+        ...link,
+      });
     }
   }
   console.log(`Checking ${all.length} links…`);
@@ -349,7 +358,7 @@ async function pool(items, n, fn) {
   console.log(`Warnings (bot-shield / transient): ${warnings.length}`);
 
   const print = (b) =>
-    `\n[${b.flags.join(", ")}]\n  ${b.articleTitle} (${b.slug})\n  source: ${b.source}${b.blockKey ? " · block " + b.blockKey : ""}${b.anchor ? "\n  anchor: " + b.anchor : ""}\n  url   : ${b.url}\n  final : ${b.check?.finalUrl ?? "-"}  status ${b.check?.status ?? "-"}`;
+    `\n[${b.flags.join(", ")}]\n  ${b.articleTitle} (${b.pageUrl})\n  source: ${b.source}${b.blockKey ? " · block " + b.blockKey : ""}${b.anchor ? "\n  anchor: " + b.anchor : ""}\n  url   : ${b.url}\n  final : ${b.check?.finalUrl ?? "-"}  status ${b.check?.status ?? "-"}`;
 
   if (errors.length) {
     console.log(`\n=== ERRORS ===`);
