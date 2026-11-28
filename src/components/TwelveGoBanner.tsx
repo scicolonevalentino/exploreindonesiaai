@@ -5,10 +5,10 @@ import { Train, Bus, Ship, Car, Plane } from "lucide-react";
 // Affiliate link: 12Go via Travelpayouts (z=16022946).
 const ICONS = [Train, Bus, Ship, Car, Plane];
 
-export function TwelveGoBanner() {
+export function TwelveGoBanner({ href = "https://12go.asia/?z=16022946" }: { href?: string }) {
   return (
     <a
-      href="https://12go.asia/?z=16022946"
+      href={href}
       target="_blank"
       rel="sponsored nofollow noopener noreferrer"
       aria-label="Book trains, buses, ferries, transfers and flights on 12Go"

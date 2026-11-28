@@ -23,7 +23,10 @@ const TWELVEGO = "https://12go.asia/?z=16022946";
 // Route-level 12Go deep links. Prefer these over the bare homepage link above:
 // they land on the actual origin/destination page instead of a doorway. Verified
 // 200 on 2026-08-07 (12Go answers curl with 202 + empty body as bot mitigation,
-// so status has to be checked in a real browser).
+// so status has to be checked in a real browser). Route slugs below re-checked
+// in a browser on 2026-11-29 (all show trips; medan/bukit-lawang is thin, 2 trips).
+// Labuan Bajo to Kelimutu (Moni) has no 12Go route, so it keeps the homepage link.
+const twelveGoRoute = (fromTo: string) => `https://12go.asia/en/travel/${fromTo}?z=16022946`;
 
 export type TransportModeKey =
   | "fast-boat"
@@ -108,7 +111,7 @@ export const TRANSPORT_ROUTES: TransportRoute[] = [
           "Around $20 to $45 one way on most fast boats, more on premium operators (working estimate); confirm current fares",
         frequencyText: "Multiple daily departures, mostly morning to early afternoon",
         bookingPartner: "12go",
-        bookingUrl: TWELVEGO,
+        bookingUrl: twelveGoRoute("bali/gili-islands"),
         notes:
           "Seas are calmer in the morning. Crossings can be cancelled in bad weather, especially in the windier months, so keep the day you land flexible.",
       },
@@ -195,7 +198,7 @@ export const TRANSPORT_ROUTES: TransportRoute[] = [
         priceUsdText: "Around $10 to $20 one way (working estimate); round-trip often $20 to $35",
         frequencyText: "Roughly every 30 to 60 minutes, first sailing about 7:30am",
         bookingPartner: "12go",
-        bookingUrl: TWELVEGO,
+        bookingUrl: twelveGoRoute("bali/nusa-penida"),
         notes:
           "Most boats use a beach landing, not a jetty, so you wade to and from the boat. Pack light and expect wet feet.",
       },
@@ -269,7 +272,7 @@ export const TRANSPORT_ROUTES: TransportRoute[] = [
         priceUsdText: "Around $20 to $40 one way (working estimate)",
         frequencyText: "Several daily, mostly morning",
         bookingPartner: "12go",
-        bookingUrl: TWELVEGO,
+        bookingUrl: twelveGoRoute("bali/lombok"),
         notes: "Best if you are heading to the Gilis or northwest Lombok, not the south.",
       },
       {
@@ -279,7 +282,7 @@ export const TRANSPORT_ROUTES: TransportRoute[] = [
         priceUsdText: "Around $5 to $10 as a foot passenger (working estimate)",
         frequencyText: "Roughly hourly",
         bookingPartner: "12go",
-        bookingUrl: TWELVEGO,
+        bookingUrl: twelveGoRoute("bali/lombok"),
       },
     ],
     faqs: [
@@ -402,7 +405,7 @@ export const TRANSPORT_ROUTES: TransportRoute[] = [
         priceUsdText: "From around $35 per boat (working estimate)",
         frequencyText: "On demand",
         bookingPartner: "12go",
-        bookingUrl: TWELVEGO,
+        bookingUrl: twelveGoRoute("lombok/gili-islands"),
       },
     ],
     faqs: [
@@ -462,7 +465,7 @@ export const TRANSPORT_ROUTES: TransportRoute[] = [
         priceUsdText: "Around $22 to $35 (working estimate), premium services higher",
         frequencyText: "Many daily, around 19 trains",
         bookingPartner: "12go",
-        bookingUrl: TWELVEGO,
+        bookingUrl: twelveGoRoute("jakarta/yogyakarta"),
         notes: "Book executive seats ahead in peak and holiday periods.",
       },
       {
@@ -637,7 +640,7 @@ export const TRANSPORT_ROUTES: TransportRoute[] = [
         priceUsdText: "Around $35 to $60 (working estimate)",
         frequencyText: "Limited daily, seasonal and weather dependent",
         bookingPartner: "12go",
-        bookingUrl: TWELVEGO,
+        bookingUrl: twelveGoRoute("gili-islands/nusa-penida"),
         notes:
           "Sold as direct, but it always involves a port-clearance or transfer stop. Services are thin and seasonal, so verify the day's schedule.",
       },
@@ -648,7 +651,7 @@ export const TRANSPORT_ROUTES: TransportRoute[] = [
         priceUsdText: "Around $50 to $90 combined (working estimate)",
         frequencyText: "Daily but connection dependent",
         bookingPartner: "12go",
-        bookingUrl: TWELVEGO,
+        bookingUrl: twelveGoRoute("gili-islands/nusa-penida"),
       },
     ],
     faqs: [
@@ -1035,7 +1038,7 @@ export const TRANSPORT_ROUTES: TransportRoute[] = [
         priceUsdText: "Around $5 to $15 per person (working estimate)",
         frequencyText: "Limited daily",
         bookingPartner: "12go",
-        bookingUrl: TWELVEGO,
+        bookingUrl: twelveGoRoute("medan/bukit-lawang"),
       },
     ],
     faqs: [
@@ -1091,7 +1094,7 @@ export const TRANSPORT_ROUTES: TransportRoute[] = [
         priceUsdText: "Around $3 to $20 per person (working estimate)",
         frequencyText: "Roughly hourly during the day",
         bookingPartner: "12go",
-        bookingUrl: TWELVEGO,
+        bookingUrl: twelveGoRoute("medan/parapat"),
       },
     ],
     faqs: [
@@ -1215,7 +1218,7 @@ export const TRANSPORT_ROUTES: TransportRoute[] = [
           "Around $15 to $35 total: about $3 to $5 Padangbai to Lembar, road across Lombok, then $4 to $7 Kayangan to Poto Tano (working estimate)",
         frequencyText: "Frequent crossings on both ferry legs",
         bookingPartner: "12go",
-        bookingUrl: TWELVEGO,
+        bookingUrl: twelveGoRoute("bali/sumbawa"),
         notes:
           "Use the standard slow public ferries, not the marketed fast boats, which are a pricier product.",
       },
