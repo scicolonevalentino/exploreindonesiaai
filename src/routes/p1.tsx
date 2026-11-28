@@ -1257,7 +1257,7 @@ function TripStage({
               type="button"
               onClick={editItinerary}
               disabled={saving}
-              className="inline-flex items-center gap-2 font-semibold px-6 py-3 rounded-full border-2 border-[var(--navy-deep)] text-[var(--navy-deep)] bg-transparent hover:bg-[var(--navy-deep)] hover:text-white transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
+              className="inline-flex items-center gap-2 whitespace-nowrap font-semibold px-4 sm:px-6 py-3 rounded-full border-2 border-[var(--navy-deep)] text-[var(--navy-deep)] bg-transparent hover:bg-[var(--navy-deep)] hover:text-white transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
             >
               <ArrowLeft className="w-4 h-4" aria-hidden /> {B.edit}
             </button>
@@ -1265,7 +1265,7 @@ function TripStage({
               type="button"
               onClick={saveAndDownload}
               disabled={userLoading || saving || matching}
-              className="inline-flex items-center gap-2 font-semibold px-6 py-3 rounded-full text-white bg-[var(--blue-bright)] hover:bg-black transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
+              className="inline-flex items-center gap-2 whitespace-nowrap font-semibold px-4 sm:px-6 py-3 rounded-full text-white bg-[var(--blue-bright)] hover:bg-black transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
             >
               {matching ? (
                 <>

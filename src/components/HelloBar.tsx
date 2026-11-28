@@ -30,7 +30,7 @@ export function HelloBar() {
   // The prototype page has its own dedicated feedback bar, hide the global one
   // there. Also hidden on the trip-builder/auth surfaces: a "get early access"
   // waitlist bar makes no sense where the user is already using the product.
-  const hidden = ["/prototype", "/p1", "/login", "/account"].includes(pathname);
+  const hidden = ["/prototype", "/p1", "/id/p1", "/login", "/account"].includes(pathname);
 
   /*
    * Publish this bar's height as --hellobar-h so other sticky elements can park

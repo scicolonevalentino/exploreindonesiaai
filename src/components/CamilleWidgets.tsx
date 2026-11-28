@@ -26,7 +26,7 @@ function stripLang(p: string): string {
 
 function chatAllowed(pathname: string): boolean {
   const p = stripLang(pathname);
-  return !(p === "/p1" || p === "/p1-home" || p.startsWith("/privacy") || p.startsWith("/terms"));
+  return !(p === "/p1" || p === "/id/p1" || p === "/p1-home" || p.startsWith("/privacy") || p.startsWith("/terms"));
 }
 
 function injectScript(src: string) {
