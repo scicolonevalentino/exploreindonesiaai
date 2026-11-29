@@ -76,7 +76,8 @@ Rules:
 // UI and the partner matching depend on them.
 const INDONESIAN_OUTPUT = `
 
-LANGUAGE: the user is on the Indonesian site. Write "title", "summary", "description" (meta and items) and any refusal "reason" in natural, friendly Bahasa Indonesia, addressing the user as "kamu" (never "Anda"), the way a well-travelled Indonesian friend would write. Keep place names, landmark names, airline/ferry/partner brand and product names as they are (e.g. "Borobudur", "Malioboro", "Grab", "Gojek"). Keep prices and currency amounts exactly as numbers with their currency (e.g. "IDR 25.000" or "Rp25.000"). The house style still applies: no em dashes or en dashes. Everything else stays as specified above: JSON keys, "time" values ("Morning", "Afternoon", "Evening", "Full day"), "type", "category" and "suggested" stay in English, and "searchQuery" stays a precise ENGLISH marketplace search phrase.`;
+LANGUAGE: the user is on the Indonesian site. Write "title", "summary", "description" (meta and items) and any refusal "reason" in natural, friendly Bahasa Indonesia, addressing the user as "kamu" (never "Anda"), the way a well-travelled Indonesian friend would write. Keep place names, landmark names, airline/ferry/partner brand and product names as they are (e.g. "Borobudur", "Malioboro", "Grab", "Gojek"). Keep prices and currency amounts exactly as numbers with their currency (e.g. "IDR 25.000" or "Rp25.000"). The house style still applies: no em dashes or en dashes. Everything else stays as specified above: JSON keys, "time" values ("Morning", "Afternoon", "Evening", "Full day"), "type", "category" and "suggested" stay in English, and "searchQuery" stays a precise ENGLISH marketplace search phrase.
+- This overrides the eSIM rule above: Indonesian users already have a local SIM, so do NOT include any "esim" item.`;
 
 export function systemPromptFor(lang: TripPreferences["lang"]): string {
   return lang === "id" ? SYSTEM_PROMPT + INDONESIAN_OUTPUT : SYSTEM_PROMPT;
@@ -137,6 +138,12 @@ function parseLine(raw: string): TripPart | null {
 }
 
 // Stream the itinerary parts from Anthropic as they're generated.
+// Indonesian users already have a local SIM: an eSIM card is noise for them.
+// The prompt says so; this is the backstop if the model adds one anyway.
+function dropForLang(part: TripPart, lang: TripPreferences["lang"]): boolean {
+  return lang === "id" && part.kind === "item" && part.item.category === "esim";
+}
+
 export async function* streamTripParts(prefs: TripPreferences): AsyncGenerator<TripPart> {
   const apiKey = process.env.ANTHROPIC_API_KEY;
   if (!apiKey) throw new GenerationFailedError("ANTHROPIC_API_KEY is not configured");
@@ -201,6 +208,7 @@ export async function* streamTripParts(prefs: TripPreferences): AsyncGenerator<T
       if (evt.type === "content_block_delta" && evt.delta?.type === "text_delta") {
         ndjson += evt.delta.text ?? "";
         for (const part of drainLines()) {
+          if (dropForLang(part, lang)) continue;
           if (part.kind === "item") emitted += 1;
           if (part.kind === "refusal") refused = true;
           yield part;
@@ -211,7 +219,7 @@ export async function* streamTripParts(prefs: TripPreferences): AsyncGenerator<T
 
   // Flush any final complete line.
   const tail = parseLine(ndjson);
-  if (tail) {
+  if (tail && !dropForLang(tail, lang)) {
     if (tail.kind === "item") emitted += 1;
     if (tail.kind === "refusal") refused = true;
     yield tail;
