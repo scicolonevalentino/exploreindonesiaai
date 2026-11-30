@@ -1,0 +1,1558 @@
+{
+  "_createdAt": "2026-11-30T04:17:59Z",
+  "_id": "itinerary-3-days-semarang-kota-lama-lawang-sewu-gedong-songo",
+  "_rev": "EWX8hMb5Cd3ojd5FKI3Cfa",
+  "_type": "article",
+  "_updatedAt": "2026-11-30T04:30:04Z",
+  "affiliateLinks": [
+    {
+      "_key": "smg-aff0",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://airalo.tpx.lu/ywUnFTCe",
+      "anchorText": "Indonesia eSIM with Airalo",
+      "experienceCategory": "esim_connectivity",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "airalo",
+      "placeholderId": "AIRALO_INDONESIA",
+      "publicUrl": "https://www.airalo.com/indonesia-esim"
+    },
+    {
+      "_key": "smg-aff1",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/jakarta/semarang?z=16022946",
+      "anchorText": "Jakarta to Semarang trains and buses on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_JAKARTA_SEMARANG",
+      "publicUrl": "https://12go.asia/en/travel/jakarta/semarang"
+    },
+    {
+      "_key": "smg-aff2",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/yogyakarta/semarang?z=16022946",
+      "anchorText": "Yogyakarta to Semarang shuttles on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_YOGYAKARTA_SEMARANG",
+      "publicUrl": "https://12go.asia/en/travel/yogyakarta/semarang"
+    },
+    {
+      "_key": "smg-aff3",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/semarang/yogyakarta?z=16022946",
+      "anchorText": "Semarang to Yogyakarta shuttles on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_SEMARANG_YOGYAKARTA",
+      "publicUrl": "https://12go.asia/en/travel/semarang/yogyakarta"
+    },
+    {
+      "_key": "smg-aff4",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/semarang/jakarta?z=16022946",
+      "anchorText": "Semarang to Jakarta trains on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_SEMARANG_JAKARTA",
+      "publicUrl": "https://12go.asia/en/travel/semarang/jakarta"
+    },
+    {
+      "_key": "smg-aff5",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Semarang%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "anchorText": "Semarang stays on Booking.com",
+      "experienceCategory": "hotel",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "booking",
+      "placeholderId": "BOOKING_SEMARANG",
+      "publicUrl": "https://www.booking.com/searchresults.html?ss=Semarang%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1"
+    },
+    {
+      "_key": "smg-aff6",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.viator.com/tours/Semarang/Semarang-Old-Town-Walking-Tour-with-Storyteller/d24870-465984P4?pid=P00303362&mcid=42383&medium=link&campaign=semarang-old-town",
+      "anchorText": "Semarang Old Town walking tour on Viator",
+      "experienceCategory": "tour",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "viator",
+      "placeholderId": "VIATOR_SEMARANG_OLD_TOWN_WALK",
+      "publicUrl": "https://www.viator.com/tours/Semarang/Semarang-Old-Town-Walking-Tour-with-Storyteller/d24870-465984P4"
+    },
+    {
+      "_key": "smg-aff7",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.viator.com/tours/Semarang/Gedong-Songo-Day-Trip-pick-up-from-Semarang-Hotel-Airport/d24870-71242P74?pid=P00303362&mcid=42383&medium=link&campaign=semarang-gedong-songo",
+      "anchorText": "private Gedong Songo and Ambarawa tour from Semarang on Viator",
+      "experienceCategory": "tour",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "viator",
+      "placeholderId": "VIATOR_GEDONG_SONGO_AMBARAWA",
+      "publicUrl": "https://www.viator.com/tours/Semarang/Gedong-Songo-Day-Trip-pick-up-from-Semarang-Hotel-Airport/d24870-71242P74"
+    }
+  ],
+  "articleCommercialTier": "standard",
+  "articleCreatedDate": "2026-11-30T04:17:48.000Z",
+  "author": {
+    "_ref": "author-editorial-team",
+    "_type": "reference"
+  },
+  "bestSeason": "May to September",
+  "body": [
+    {
+      "_key": "smg-b1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s2",
+          "_type": "span",
+          "marks": [],
+          "text": "Is Semarang worth visiting?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "smg-b3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s4",
+          "_type": "span",
+          "marks": [],
+          "text": "Yes, for two or three days, if you like old buildings, trains and food more than beaches. Semarang has a restored Dutch-era old town, the Lawang Sewu railway headquarters, a Chinese temple tied to Admiral Zheng He and, an hour or so inland, hill temples older than Borobudur. It is mostly a domestic destination."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s6",
+          "_type": "span",
+          "marks": [],
+          "text": "Most travellers see Semarang only through a bus window, on the way between Yogyakarta and the Karimunjawa ferry, or as a cruise port for a day trip to Borobudur. The tension is that the city looks like a busy port at first sight, hot, flat and full of traffic, and its best parts are spread out. This plan fixes that with one central base, the old town and Lawang Sewu on foot, Chinatown for dinner, and one day in the cooler highlands for Gedong Songo and the Ambarawa railway museum."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s8",
+          "_type": "span",
+          "marks": [],
+          "text": "Who this trip is for, and who it is not"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "smg-b9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s10",
+          "_type": "span",
+          "marks": [],
+          "text": "This route suits couples, friends and solo travellers who are already crossing Central Java, like history and street food, and want a short city stop that feels different from Yogyakarta. It does not suit travellers who want beaches, nightlife, volcano treks or a resort, or anyone with only a week in Indonesia."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b11",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s12",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Good fit:"
+        },
+        {
+          "_key": "smg-s13",
+          "_type": "span",
+          "marks": [],
+          "text": " rail fans, architecture lovers, food travellers, people heading to Karimunjawa who want a night on the mainland, travellers who have done Yogyakarta and want a second city in Central Java."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b14",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s15",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Poor fit:"
+        },
+        {
+          "_key": "smg-s16",
+          "_type": "span",
+          "marks": [],
+          "text": " first-time visitors with little time, anyone who dislikes heat and traffic, travellers who need English everywhere, beach seekers."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b17",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s18",
+          "_type": "span",
+          "marks": [],
+          "text": "Trip at a glance"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "smg-b19",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s20",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Duration:"
+        },
+        {
+          "_key": "smg-s21",
+          "_type": "span",
+          "marks": [],
+          "text": " 3 days, 2 or 3 nights, all in Semarang."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b22",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s23",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Route:"
+        },
+        {
+          "_key": "smg-s24",
+          "_type": "span",
+          "marks": [],
+          "text": " arrive by train from Jakarta or by shuttle from Yogyakarta, Lawang Sewu, Kota Lama, Sam Poo Kong, Chinatown, then a highland day to the Ambarawa railway museum and the Gedong Songo temples."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b25",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s26",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Pace:"
+        },
+        {
+          "_key": "smg-s27",
+          "_type": "span",
+          "marks": [],
+          "text": " relaxed in the city, one longer day trip on day 3."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b28",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s29",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_key": "smg-s30",
+          "_type": "span",
+          "marks": [],
+          "text": " couples, friends, solo travellers, rail and history fans."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b31",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s32",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Budget:"
+        },
+        {
+          "_key": "smg-s33",
+          "_type": "span",
+          "marks": [],
+          "text": " low to moderate. Entry fees are small, the private highland tour is the largest single cost."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b34",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s35",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Logistics:"
+        },
+        {
+          "_key": "smg-s36",
+          "_type": "span",
+          "marks": [],
+          "text": " easy. Trains and shuttles in, taxis or ride-hailing in town, one driver day."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-t37",
+      "_type": "comparisonTable",
+      "caption": "Semarang in three days at a glance. Travel times are working estimates.",
+      "columns": [
+        "Day",
+        "Main thing",
+        "Start",
+        "Travel"
+      ],
+      "rows": [
+        {
+          "_key": "smg-r38",
+          "cells": [
+            "1",
+            "Arrive, Lawang Sewu, Chinatown night food",
+            "Morning train or shuttle",
+            "About 1.5 to 9.5 hours to reach Semarang"
+          ]
+        },
+        {
+          "_key": "smg-r39",
+          "cells": [
+            "2",
+            "Kota Lama on foot, Sam Poo Kong",
+            "About 08:00",
+            "Short taxi rides"
+          ]
+        },
+        {
+          "_key": "smg-r40",
+          "cells": [
+            "3",
+            "Ambarawa railway museum, Gedong Songo temples",
+            "Early morning",
+            "Private car, a 6 to 7 hour day"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "smg-b41",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s42",
+          "_type": "span",
+          "marks": [],
+          "text": "Why this route makes sense"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "smg-b43",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s44",
+          "_type": "span",
+          "marks": [],
+          "text": "Semarang works best from one base near Simpang Lima or Pemuda Street, between the old town and Lawang Sewu, so every city sight is a short taxi ride away. Lawang Sewu comes first because it is near the centre and easy to fit around an arrival. Kota Lama goes on the second morning, before the heat builds."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b45",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s46",
+          "_type": "span",
+          "marks": [],
+          "text": "The highland day comes last for two reasons. Gedong Songo and Ambarawa sit in the hills south of the city, on the road towards Magelang and Yogyakarta, so the day can end with an evening departure. And if rain or traffic ruins the plan, you lose a day trip, not your base or your train. Travellers going on to Karimunjawa can swap day 3 for the road to Jepara."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b47",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s48",
+          "_type": "span",
+          "marks": [],
+          "text": "How do you get to Semarang from Jakarta or Yogyakarta?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "smg-b49",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s50",
+          "_type": "span",
+          "marks": [],
+          "text": "From Jakarta, take a train: when we checked 12Go on 30 November 2026, the fastest executive train took about 5 hours and slower services up to 9.5 hours, from about $9 in economy. From Yogyakarta, take a door-to-door shuttle, about 1.5 to 3.5 hours, from about $4. Flights from Jakarta take about an hour."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b51",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s52",
+          "_type": "span",
+          "marks": [],
+          "text": "12Go listed 619 options from Jakarta to Semarang for one December day, 39 of them trains, and 1,343 from Yogyakarta, almost all shuttle buses. 12Go also listed 16 trains from Yogyakarta, worth comparing. Shuttles usually drop at agency offices or a stop on the edge of town, so check the drop-off point before you book. Prices and timetables change, so confirm on the day."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-t53",
+      "_type": "comparisonTable",
+      "caption": "Ways to reach Semarang, as listed on 12Go on 30 November 2026 for a 3 December trip. Prices and times change.",
+      "columns": [
+        "From",
+        "Mode",
+        "Time",
+        "Price from",
+        "Note"
+      ],
+      "rows": [
+        {
+          "_key": "smg-r54",
+          "cells": [
+            "Jakarta",
+            "Executive train",
+            "About 5 to 6 hours",
+            "About $20",
+            "Most comfortable"
+          ]
+        },
+        {
+          "_key": "smg-r55",
+          "cells": [
+            "Jakarta",
+            "Economy train",
+            "About 5 to 9.5 hours",
+            "About $9",
+            "Times vary a lot by service"
+          ]
+        },
+        {
+          "_key": "smg-r56",
+          "cells": [
+            "Jakarta",
+            "Flight",
+            "About 1 hour",
+            "About $44",
+            "Add airport transfers at both ends"
+          ]
+        },
+        {
+          "_key": "smg-r57",
+          "cells": [
+            "Yogyakarta",
+            "Shuttle bus",
+            "About 1.5 to 3.5 hours",
+            "About $4",
+            "Departures from early morning"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "smg-b58",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s59",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 1: Arrive in Semarang, Lawang Sewu and Chinatown"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "smg-b60",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s61",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "smg-s62",
+          "_type": "span",
+          "marks": [],
+          "text": " Travel in. From Jakarta, compare "
+        },
+        {
+          "_key": "smg-s64",
+          "_type": "span",
+          "marks": [
+            "smg-m63"
+          ],
+          "text": "Jakarta to Semarang trains and buses on 12Go"
+        },
+        {
+          "_key": "smg-s65",
+          "_type": "span",
+          "marks": [],
+          "text": " and take a morning train. From Yogyakarta, book one of the "
+        },
+        {
+          "_key": "smg-s67",
+          "_type": "span",
+          "marks": [
+            "smg-m66"
+          ],
+          "text": "Yogyakarta to Semarang shuttles on 12Go"
+        },
+        {
+          "_key": "smg-s68",
+          "_type": "span",
+          "marks": [],
+          "text": ", which leave from very early in the morning."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "smg-m63",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_JAKARTA_SEMARANG"
+        },
+        {
+          "_key": "smg-m66",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_YOGYAKARTA_SEMARANG"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b69",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s70",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "smg-s71",
+          "_type": "span",
+          "marks": [],
+          "text": " Check in, then visit Lawang Sewu. According to RRI, the building was the headquarters of the Dutch railway company Nederlandsch-Indische Spoorweg Maatschappij, built between 1904 and 1907 and designed from Amsterdam by Jakob F. Klinkhamer and B.J. Ouendag. The name means \"a thousand doors\". Look for the stained-glass windows by Johannes Lourens Schouten and the small railway collection. RRI says it reopened as a heritage site in 2011 and is run by KAI Wisata, which sets the ticket price and opening hours, so check them before you go. Allow about two hours, ideally late in the afternoon when it is cooler."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b72",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s73",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "smg-s74",
+          "_type": "span",
+          "marks": [],
+          "text": " Eat in Pecinan, Semarang's Chinatown. Its night market, Pasar Semawis, stopped during the pandemic, and Metro TV reported in July 2025 that the city was preparing to reopen it, so ask your hotel whether it is running before you plan around it. Either way, try lumpia Semarang, the city's spring roll filled with bamboo shoot, egg, dried shrimp and chicken or prawn, served fried or fresh."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b75",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s76",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "smg-s77",
+          "_type": "span",
+          "marks": [],
+          "text": " Semarang, 2 or 3 nights. Compare "
+        },
+        {
+          "_key": "smg-s79",
+          "_type": "span",
+          "marks": [
+            "smg-m78"
+          ],
+          "text": "Semarang stays on Booking.com"
+        },
+        {
+          "_key": "smg-s80",
+          "_type": "span",
+          "marks": [],
+          "text": ", which showed 303 properties when we checked. Stay around Simpang Lima, Pemuda Street or the edge of Kota Lama."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "smg-m78",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "BOOKING_SEMARANG"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b81",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s82",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "smg-s83",
+          "_type": "span",
+          "marks": [],
+          "text": " if your train arrives late, move Lawang Sewu to the morning of day 2 and walk Kota Lama in the late afternoon instead."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b84",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s85",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 2: Kota Lama on foot and the Sam Poo Kong temple"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "smg-b86",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s87",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "smg-s88",
+          "_type": "span",
+          "marks": [],
+          "text": " Walk Kota Lama, the old Dutch quarter. Wikipedia counts more than 50 colonial buildings there, and locals call it \"Little Netherlands\". Its centre is Blenduk Church, founded in 1753 and the oldest church in the province according to Wikipedia; its copper dome was added in a rebuild in the 1890s. For context, join the "
+        },
+        {
+          "_key": "smg-s90",
+          "_type": "span",
+          "marks": [
+            "smg-m89"
+          ],
+          "text": "Semarang Old Town walking tour on Viator"
+        },
+        {
+          "_key": "smg-s91",
+          "_type": "span",
+          "marks": [],
+          "text": ": a two-hour walk with a storyteller from Srigunting Park to the Oudetrap building, the tree-covered Soesmans Kantoor and a coffee house, listed from $16 when we checked."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "smg-m89",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "VIATOR_SEMARANG_OLD_TOWN_WALK"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b92",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s93",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "smg-s94",
+          "_type": "span",
+          "marks": [],
+          "text": " Take a taxi west to Sam Poo Kong. Wikipedia calls it the oldest Chinese temple in Semarang, founded where the Chinese Muslim admiral Zheng He is said to have landed, in a year dated anywhere from 1400 to 1416. It is now used by people of several faiths, so dress modestly, as at any place of worship."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b95",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s96",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "smg-s97",
+          "_type": "span",
+          "marks": [],
+          "text": " Back in the old town, sit at one of the cafes around the church square, then eat near your hotel."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b98",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s99",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "smg-s100",
+          "_type": "span",
+          "marks": [],
+          "text": " Semarang."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b101",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s102",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "smg-s103",
+          "_type": "span",
+          "marks": [],
+          "text": " midday in Kota Lama is hot and has little shade. Start before 09:00 and take a break in a cafe around noon."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b104",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s105",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 3: The Ambarawa railway museum and the Gedong Songo temples"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "smg-b106",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s107",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "smg-s108",
+          "_type": "span",
+          "marks": [],
+          "text": " Leave Semarang early by car for the hills, about an hour or more depending on traffic, as a working estimate. The simplest option is the "
+        },
+        {
+          "_key": "smg-s110",
+          "_type": "span",
+          "marks": [
+            "smg-m109"
+          ],
+          "text": "private Gedong Songo and Ambarawa tour from Semarang on Viator"
+        },
+        {
+          "_key": "smg-s111",
+          "_type": "span",
+          "marks": [],
+          "text": ": 6 to 7 hours with a driver, a guide and entry fees included, listed from $84 when we checked, with lunch extra. Start at Gedong Songo while the air is clear. Wikipedia describes nine Hindu temples in five groups on a 1,270 metre hill near Mount Ungaran, dated to the eighth or ninth century, which makes them older than Borobudur and Prambanan. The paths between the groups are steep, and the tour listing offers a horse ride as an alternative to walking."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "smg-m109",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "VIATOR_GEDONG_SONGO_AMBARAWA"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b112",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s113",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "smg-s114",
+          "_type": "span",
+          "marks": [],
+          "text": " Drive down to Ambarawa. The railway museum, in a station Wikipedia dates to 1873, keeps more than 20 steam locomotives. Kompas TV reported that the tourist train to Tuntang and back takes about an hour, with views over Rawa Pening lake, and cost Rp 100,000 on ordinary days and Rp 125,000 in long holidays in January 2025. The Viator tour lists the train as optional, at $10 per person, on a limited schedule. Ask the operator when you book."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b115",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s116",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "smg-s117",
+          "_type": "span",
+          "marks": [],
+          "text": " Return to Semarang for an evening train or shuttle, or stay a third night. Compare "
+        },
+        {
+          "_key": "smg-s119",
+          "_type": "span",
+          "marks": [
+            "smg-m118"
+          ],
+          "text": "Semarang to Jakarta trains on 12Go"
+        },
+        {
+          "_key": "smg-s120",
+          "_type": "span",
+          "marks": [],
+          "text": " or "
+        },
+        {
+          "_key": "smg-s122",
+          "_type": "span",
+          "marks": [
+            "smg-m121"
+          ],
+          "text": "Semarang to Yogyakarta shuttles on 12Go"
+        },
+        {
+          "_key": "smg-s123",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "smg-m118",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_SEMARANG_JAKARTA"
+        },
+        {
+          "_key": "smg-m121",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_SEMARANG_YOGYAKARTA"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b124",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s125",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "smg-s126",
+          "_type": "span",
+          "marks": [],
+          "text": " Semarang, or onward."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b127",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s128",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "smg-s129",
+          "_type": "span",
+          "marks": [],
+          "text": " the steam train is a separate service. Kompas TV reported in June 2025 that the Baru Klinthing steam train ran about once a month, a 90-minute return trip, at Rp 395,000 or Rp 495,000 with museum entry included. Do not plan the trip around it unless your date matches."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b130",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s131",
+          "_type": "span",
+          "marks": [],
+          "text": "What to book early, and what to keep flexible"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "smg-b132",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s133",
+          "_type": "span",
+          "marks": [],
+          "text": "Book the train from Jakarta and the highland car early, especially for weekends and school holidays, when Semarang fills with domestic visitors. Keep Lawang Sewu, Kota Lama and Sam Poo Kong flexible: you pay at the gate and can move them around the weather."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b134",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s135",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Book early:"
+        },
+        {
+          "_key": "smg-s136",
+          "_type": "span",
+          "marks": [],
+          "text": " weekend trains from Jakarta, the private highland tour, a hotel for Friday and Saturday nights."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b137",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s138",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Keep flexible:"
+        },
+        {
+          "_key": "smg-s139",
+          "_type": "span",
+          "marks": [],
+          "text": " the order of the city sights, dinner plans, the Ambarawa tourist train, which you can ask about when you book the car."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b140",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s141",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Before you land:"
+        },
+        {
+          "_key": "smg-s142",
+          "_type": "span",
+          "marks": [],
+          "text": " set up an "
+        },
+        {
+          "_key": "smg-s144",
+          "_type": "span",
+          "marks": [
+            "smg-m143"
+          ],
+          "text": "Indonesia eSIM with Airalo"
+        },
+        {
+          "_key": "smg-s145",
+          "_type": "span",
+          "marks": [],
+          "text": " so you can call a ride-hailing car from the station."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "smg-m143",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "AIRALO_INDONESIA"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b146",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s147",
+          "_type": "span",
+          "marks": [],
+          "text": "Mistakes travellers make in Semarang"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "smg-b148",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s149",
+          "_type": "span",
+          "marks": [],
+          "text": "The most common mistake is treating Semarang as a transit stop and seeing only the bus terminal. The second is trying to do Gedong Songo, Ambarawa and the city in one day. The highlands need a full day, and the old town is best on foot in the morning."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b150",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s151",
+          "_type": "span",
+          "marks": [],
+          "text": "Other mistakes: walking Kota Lama at midday in the heat, expecting the steam train on any date, booking a shuttle without checking where it drops you, and planning the highland day on a weekend without allowing for traffic."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b152",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s153",
+          "_type": "span",
+          "marks": [],
+          "text": "What to cut, adapt or upgrade"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "smg-b154",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s155",
+          "_type": "span",
+          "marks": [],
+          "text": "With only two days, cut day 3 and visit Lawang Sewu, Kota Lama and Sam Poo Kong. With four days, add a slow afternoon in the highlands around Bandungan or continue to Karimunjawa. To upgrade, stay in a restored heritage hotel near the old town."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b156",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s157",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Adapt for Karimunjawa:"
+        },
+        {
+          "_key": "smg-s158",
+          "_type": "span",
+          "marks": [],
+          "text": " the ferry leaves from Jepara, about three hours by road from Semarang, so swap day 3 for the transfer and put the highland day at the end of your trip."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b159",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s160",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Adapt for Yogyakarta:"
+        },
+        {
+          "_key": "smg-s161",
+          "_type": "span",
+          "marks": [],
+          "text": " Gedong Songo and Ambarawa lie on the road south, so a private driver can drop you in Yogyakarta at the end of day 3 instead of driving back. Agree this with the operator before you pay."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b162",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s163",
+          "_type": "span",
+          "marks": [],
+          "text": "When is the best time to visit Semarang?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "smg-b164",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s165",
+          "_type": "span",
+          "marks": [],
+          "text": "The drier months, roughly May to September, are the easiest time to visit Semarang, as a working estimate for Central Java. Rain then is less likely to cancel the highland day. The city is hot all year, so plan outdoor walks for the morning. Weekends and holidays are busiest at Lawang Sewu and Gedong Songo."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b166",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s167",
+          "_type": "span",
+          "marks": [],
+          "text": "Before you build this trip"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "smg-b168",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s169",
+          "_type": "span",
+          "marks": [],
+          "text": "Semarang is a domestic destination, so signs and menus are mostly in Indonesian, and ride-hailing apps are the easiest way to get around. Carry cash for entry tickets and food stalls, check ticket prices at the gate, and allow for traffic on any road out of the city."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b170",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s171",
+          "_type": "span",
+          "marks": [],
+          "text": "Plan the city sights for the mornings and late afternoons. If you combine Semarang with Karimunjawa, read the sailing rules first, because the ferry depends on the weather."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b172",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s173",
+          "_type": "span",
+          "marks": [],
+          "text": "Final verdict"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "smg-b174",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s175",
+          "_type": "span",
+          "marks": [],
+          "text": "Semarang is worth two or three days if you are already crossing Central Java and like history, trains and food. It will not replace Yogyakarta, and it does not try to. As a stop between Yogyakarta, Jakarta and Karimunjawa, with one day in the hills for Gedong Songo, it is one of the easiest additions to a Java trip."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "smg-b176",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s177",
+          "_type": "span",
+          "marks": [],
+          "text": "Related itineraries"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "smg-b178",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "smg-s179",
+          "_type": "span",
+          "marks": [],
+          "text": "For the islands north of the city, see "
+        },
+        {
+          "_key": "smg-s181",
+          "_type": "span",
+          "marks": [
+            "smg-m180"
+          ],
+          "text": "6 days in Karimunjawa"
+        },
+        {
+          "_key": "smg-s182",
+          "_type": "span",
+          "marks": [],
+          "text": ". For more of Central Java, read "
+        },
+        {
+          "_key": "smg-s184",
+          "_type": "span",
+          "marks": [
+            "smg-m183"
+          ],
+          "text": "6 days in Central Java with Borobudur, Dieng and Solo"
+        },
+        {
+          "_key": "smg-s185",
+          "_type": "span",
+          "marks": [],
+          "text": ", and for the temples south of Semarang, the "
+        },
+        {
+          "_key": "smg-s187",
+          "_type": "span",
+          "marks": [
+            "smg-m186"
+          ],
+          "text": "4-day Yogyakarta itinerary"
+        },
+        {
+          "_key": "smg-s188",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "smg-m180",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/6-days-karimunjawa-java-islands"
+        },
+        {
+          "_key": "smg-m183",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/6-days-central-java-borobudur-dieng-solo"
+        },
+        {
+          "_key": "smg-m186",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/4-days-yogyakarta-borobudur-prambanan-merapi"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "contentStatus": "live",
+  "destinationPrimary": "java",
+  "experienceTags": [
+    "temples",
+    "colonial_architecture",
+    "street_food",
+    "train_travel",
+    "highlands"
+  ],
+  "faq": [
+    {
+      "_key": "smg-f189",
+      "answer": "Two or three days is enough. One day covers Lawang Sewu and Chinatown, a second covers Kota Lama and Sam Poo Kong, and a third takes you to the hills for the Gedong Songo temples and the Ambarawa railway museum.",
+      "question": "How many days do you need in Semarang?"
+    },
+    {
+      "_key": "smg-f190",
+      "answer": "Take a train. When we checked 12Go on 30 November 2026, the fastest executive train took about 5 hours and slower services up to 9.5 hours, from about $9 in economy. Flights take about an hour, and buses run day and night.",
+      "question": "How do you get from Jakarta to Semarang?"
+    },
+    {
+      "_key": "smg-f191",
+      "answer": "Door-to-door shuttles take about 1.5 to 3.5 hours, from about $4, and 12Go listed over 1,300 options for one December day, including 16 trains. Check the drop-off point before you book.",
+      "question": "How far is Semarang from Yogyakarta?"
+    },
+    {
+      "_key": "smg-f192",
+      "answer": "Yes, for about two hours. It was the headquarters of the Dutch railway company, built between 1904 and 1907, and it is known for its many doors and stained-glass windows. KAI Wisata runs it and sets the prices and hours, so check before you go.",
+      "question": "Is Lawang Sewu worth visiting?"
+    },
+    {
+      "_key": "smg-f193",
+      "answer": "Yes. A private tour takes 6 to 7 hours and covers both, with about an hour and a half at the temples and time at the railway museum. The tourist train from Ambarawa to Tuntang is an extra, on a limited schedule.",
+      "question": "Can you visit Gedong Songo and Ambarawa in one day from Semarang?"
+    },
+    {
+      "_key": "smg-f194",
+      "answer": "Yes. The Karimunjawa ferry leaves from Jepara, about three hours by road from Semarang, and Semarang has the nearest airport with regular flights. A night in the city before or after the crossing makes the trip less rushed.",
+      "question": "Is Semarang good for a stopover before Karimunjawa?"
+    }
+  ],
+  "focusKeyword": "Semarang itinerary",
+  "heroImage": {
+    "_type": "image",
+    "alt": "Courtyard and white façade of Lawang Sewu, the former Dutch railway headquarters with twin red-domed towers, in Semarang, Central Java",
+    "asset": {
+      "_ref": "image-9ebb9d4929810db0990f9bd961d882affe54e462-3840x2555-jpg",
+      "_type": "reference"
+    },
+    "credit": "Photo: P. Hughes, CC BY 4.0, via Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Semarang_-_Lawang_Sewu_01.jpg"
+  },
+  "intro": "Semarang is Central Java's port city, usually seen only on the way to Karimunjawa or as a cruise stop. This three-day plan walks the Dutch-era old town, visits Lawang Sewu and the Sam Poo Kong temple, eats in Chinatown and spends a day in the hills at the Gedong Songo temples and the Ambarawa railway museum.",
+  "logisticsComplexity": "easy",
+  "metaDescription": "A 3-day Semarang itinerary: Lawang Sewu, the Kota Lama old town, Sam Poo Kong, and a day trip to the Gedong Songo temples and Ambarawa railway museum.",
+  "metaTitle": "Semarang Itinerary: 3 Days, Kota Lama and Gedong Songo",
+  "primaryAffiliatePartner": "12go",
+  "route": "Jakarta by train or Yogyakarta by shuttle to Semarang (2 or 3 nights) with Lawang Sewu, Kota Lama, Sam Poo Kong and Chinatown, then a day trip to the Gedong Songo temples and the Ambarawa railway museum",
+  "routeSummary": "Jakarta or Yogyakarta → Semarang → Kota Lama → Gedong Songo → Ambarawa → onward",
+  "secondaryAffiliatePartners": [
+    "viator",
+    "booking",
+    "airalo"
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "3-days-semarang-kota-lama-lawang-sewu-gedong-songo"
+  },
+  "title": "3 Days in Semarang: Kota Lama, Lawang Sewu, Gedong Songo and Ambarawa",
+  "travelStylePrimary": "culture_temples",
+  "travelStyleSecondary": [
+    "first_time_indonesia"
+  ],
+  "travellerTypes": [
+    "couples",
+    "friends",
+    "solo_travellers"
+  ],
+  "tripLengthBucket": "short_escape",
+  "tripLengthDays": 3,
+  "vibe": "relaxed"
+}
