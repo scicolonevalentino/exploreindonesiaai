@@ -69,7 +69,7 @@ const EN = {
   customizeTopLink: "Adapt this itinerary to your trip in a minute →",
   customizeEndTitle: "Like this itinerary? Make it yours",
   customizeEndBody:
-    "Open this route in our trip planner as a day-by-day plan with places to stay and things to book, then tap Edit to add your dates, budget and who is travelling.",
+    "Open this route in our trip planner as a day-by-day plan with things to book. Tap Edit to tell it your dates, budget and who is travelling, and it rebuilds the trip for you.",
   customizeEndCta: "Customise this trip",
   breadcrumbHome: "Home",
   breadcrumbTrips: "Trips",
@@ -119,7 +119,7 @@ const ID: Dict = {
   customizeTopLink: "Sesuaikan itinerary ini dengan perjalananmu dalam semenit →",
   customizeEndTitle: "Suka itinerary ini? Jadikan milikmu",
   customizeEndBody:
-    "Buka rute ini di perencana perjalanan kami sebagai rencana harian lengkap dengan penginapan dan aktivitas yang bisa dipesan, lalu ketuk Edit untuk menambahkan tanggal, anggaran, dan siapa saja yang ikut.",
+    "Buka rute ini di perencana perjalanan kami sebagai rencana harian dengan aktivitas yang bisa dipesan. Ketuk Ubah untuk menuliskan tanggal, anggaran, dan siapa saja yang ikut, lalu rencananya dibuat ulang.",
   customizeEndCta: "Sesuaikan perjalanan ini",
   breadcrumbHome: "Beranda",
   breadcrumbTrips: "Perjalanan",
