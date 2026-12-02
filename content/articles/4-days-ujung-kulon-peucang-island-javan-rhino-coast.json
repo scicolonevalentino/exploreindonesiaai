@@ -1,0 +1,1735 @@
+{
+  "_createdAt": "2026-12-02T04:13:42Z",
+  "_id": "itinerary-4-days-ujung-kulon-peucang-island-javan-rhino-coast",
+  "_type": "article",
+  "_updatedAt": "2026-12-02T04:22:37Z",
+  "affiliateLinks": [
+    {
+      "_key": "ujk-aff0",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://airalo.tpx.lu/ywUnFTCe",
+      "anchorText": "Indonesia eSIM with Airalo",
+      "experienceCategory": "esim_connectivity",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "airalo",
+      "placeholderId": "AIRALO_INDONESIA",
+      "publicUrl": "https://www.airalo.com/indonesia-esim"
+    },
+    {
+      "_key": "ujk-aff1",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Tanjung+Lesung%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "anchorText": "Tanjung Lesung stays on Booking.com",
+      "experienceCategory": "hotel",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "booking",
+      "placeholderId": "BOOKING_TANJUNG_LESUNG",
+      "publicUrl": "https://www.booking.com/searchresults.html?ss=Tanjung+Lesung%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1"
+    },
+    {
+      "_key": "ujk-aff2",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.viator.com/tours/Jakarta/Ujung-Kulon-National-Park/d4633-163186P15?pid=P00303362&mcid=42383&medium=link&campaign=ujung-kulon-3-day",
+      "anchorText": "3-day private Ujung Kulon tour from Jakarta on Viator",
+      "experienceCategory": "tour",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "viator",
+      "placeholderId": "VIATOR_UJUNG_KULON_3_DAY",
+      "publicUrl": "https://www.viator.com/tours/Jakarta/Ujung-Kulon-National-Park/d4633-163186P15"
+    }
+  ],
+  "articleCommercialTier": "standard",
+  "articleCreatedDate": "2026-12-02T04:13:30.000Z",
+  "author": {
+    "_ref": "author-editorial-team",
+    "_type": "reference"
+  },
+  "bestSeason": "May to September",
+  "body": [
+    {
+      "_key": "ujk-b1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s2",
+          "_type": "span",
+          "marks": [],
+          "text": "Is Ujung Kulon National Park worth visiting?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s4",
+          "_type": "span",
+          "marks": [],
+          "text": "Yes, if you want wild coast and rainforest within a day of Jakarta and accept basic lodges and long transfers. Ujung Kulon, at the south-western tip of Java, is Indonesia's oldest national park and has been a UNESCO World Heritage Site since 1991, according to the official Indonesia tourism site. You will almost certainly not see a Javan rhino."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s6",
+          "_type": "span",
+          "marks": [],
+          "text": "That last point is the tension of this trip. Ujung Kulon is the only place on earth where wild Javan rhinos live: the Ministry of Forestry put the population at about 87 to 100 animals in August 2025, as reported by Antara, and camera traps recorded new calves in 2026, one in the Cigenter block in January according to Koran Jakarta, another in October according to Katadata. But the rhinos are shy, few and spread through thick forest, and contact with them is forbidden. You come for what you can see: banteng wild cattle and peafowl on the Cidaon meadow, a canoe up the Cigenter river, the coast at Karang Copong and the white sand and reef of Peucang Island."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s8",
+          "_type": "span",
+          "marks": [],
+          "text": "Who this trip is for, and who it is not"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s10",
+          "_type": "span",
+          "marks": [],
+          "text": "This route suits couples, friends and solo travellers based in Jakarta or passing through it, who like wildlife, jungle walks and snorkelling and do not need comfort. It does not suit travellers who want resort service, guaranteed rhino sightings, a landing on Krakatau, or a trip in the rough-sea months."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b11",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s12",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Good fit:"
+        },
+        {
+          "_key": "ujk-s13",
+          "_type": "span",
+          "marks": [],
+          "text": " nature lovers with a long weekend from Jakarta, birdwatchers, travellers who have done Bali and want a quieter coast, people happy with simple rooms and early starts."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b14",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s15",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Poor fit:"
+        },
+        {
+          "_key": "ujk-s16",
+          "_type": "span",
+          "marks": [],
+          "text": " families with small children, anyone prone to seasickness, travellers short on time, anyone who needs air-conditioned comfort and fast Wi-Fi every night."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b17",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s18",
+          "_type": "span",
+          "marks": [],
+          "text": "Trip at a glance"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b19",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s20",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Duration:"
+        },
+        {
+          "_key": "ujk-s21",
+          "_type": "span",
+          "marks": [],
+          "text": " 4 days, 3 nights: 1 on the Banten coast, 2 on Peucang Island."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b22",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s23",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Route:"
+        },
+        {
+          "_key": "ujk-s24",
+          "_type": "span",
+          "marks": [],
+          "text": " Jakarta, Tanjung Lesung, Sumur harbour, boat to the Cigenter river, Peucang Island, Cidaon, Karang Copong, then back to Jakarta."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b25",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s26",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Pace:"
+        },
+        {
+          "_key": "ujk-s27",
+          "_type": "span",
+          "marks": [],
+          "text": " slow on the coast, early starts in the park."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b28",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s29",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_key": "ujk-s30",
+          "_type": "span",
+          "marks": [],
+          "text": " couples, friends, solo travellers who like wildlife and snorkelling."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b31",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s32",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Budget:"
+        },
+        {
+          "_key": "ujk-s33",
+          "_type": "span",
+          "marks": [],
+          "text": " moderate if you join or build a small group, high for a private tour."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b34",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s35",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Logistics:"
+        },
+        {
+          "_key": "ujk-s36",
+          "_type": "span",
+          "marks": [],
+          "text": " moderate. A long road day each way and boat legs that depend on the sea."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-t37",
+      "_type": "comparisonTable",
+      "caption": "Ujung Kulon in four days at a glance. Times are working estimates and depend on traffic and the sea.",
+      "columns": [
+        "Day",
+        "Main thing",
+        "Start",
+        "Travel"
+      ],
+      "rows": [
+        {
+          "_key": "ujk-r38",
+          "cells": [
+            "1",
+            "Drive from Jakarta to the Banten coast",
+            "Late morning",
+            "Several hours by car"
+          ]
+        },
+        {
+          "_key": "ujk-r39",
+          "cells": [
+            "2",
+            "Boat into the park, Cigenter canoe, Peucang",
+            "Early morning",
+            "Short drive, then boat legs"
+          ]
+        },
+        {
+          "_key": "ujk-r40",
+          "cells": [
+            "3",
+            "Karang Copong walk, snorkelling, Cidaon at dusk",
+            "About 07:00",
+            "Walking and short boat hops"
+          ]
+        },
+        {
+          "_key": "ujk-r41",
+          "cells": [
+            "4",
+            "Last swim, boat out, drive to Jakarta",
+            "Early morning",
+            "Boat, then a long road day"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "ujk-b42",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s43",
+          "_type": "span",
+          "marks": [],
+          "text": "Why this route makes sense"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b44",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s45",
+          "_type": "span",
+          "marks": [],
+          "text": "Most Jakarta operators run Ujung Kulon in three days with a night drive: one shared package we read meets guests in Jakarta between 20:00 and 21:00, drives to Sumur through the night and boards the boat at 05:00. That saves a day but you start the park exhausted. This plan spends the first night on the Banten coast at Tanjung Lesung instead, so day 2 begins with a short drive and a fresh boat crossing."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b46",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s47",
+          "_type": "span",
+          "marks": [],
+          "text": "Peucang Island is the base for two nights because it puts you next to Cidaon, Karang Copong and the island's reef, so the wildlife hours at dawn and dusk do not need a long boat ride. The Cigenter river sits on the way in, so it goes on day 2. Krakatau is left out on purpose: see below."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b48",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s49",
+          "_type": "span",
+          "marks": [],
+          "text": "How do you get to Ujung Kulon from Jakarta?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b50",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s51",
+          "_type": "span",
+          "marks": [],
+          "text": "By road to a harbour on the park's edge, usually Sumur, then by boat. The operator schedules we read allow about 6 to 7 hours by road from Jakarta and about 3.5 to 4 hours by wooden boat to Peucang, depending on the boat and the sea. There is no airport nearby and no scheduled public boat."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b52",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s53",
+          "_type": "span",
+          "marks": [],
+          "text": "Most visitors book a package that bundles the car, boat, guide, permits and lodge. New toll road sections towards Panimbang are opening in stages, so ask your driver which route is fastest on the day. Boats are chartered through your operator or lodge, and the crossing time quoted to you is a calm-sea time."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-t54",
+      "_type": "comparisonTable",
+      "caption": "Three ways to do Ujung Kulon from Jakarta. Prices are those listed when we checked in December 2026 and change often.",
+      "columns": [
+        "Option",
+        "What you get",
+        "Price seen",
+        "Best for"
+      ],
+      "rows": [
+        {
+          "_key": "ujk-r55",
+          "cells": [
+            "Private tour",
+            "Car from your Jakarta hotel, boat, guide, lodge, meals, 3 days",
+            "From $839 per person on Viator, non-refundable",
+            "Couples who want everything arranged"
+          ]
+        },
+        {
+          "_key": "ujk-r56",
+          "cells": [
+            "Domestic open trip",
+            "Shared transport and boat, shared rooms on Peucang, 3 days",
+            "About Rp 745,000 per person from Jakarta, Rp 600,000 from the harbour (Haraduta, May 2026 trips)",
+            "Budget travellers who speak some Indonesian"
+          ]
+        },
+        {
+          "_key": "ujk-r57",
+          "cells": [
+            "Self-arranged",
+            "Your own car and driver, boat and guide booked locally",
+            "Varies widely",
+            "Small groups with time and a local contact"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "ujk-b58",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s59",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 1: Jakarta to Tanjung Lesung on the Banten coast"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b60",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s61",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "ujk-s62",
+          "_type": "span",
+          "marks": [],
+          "text": " Leave Jakarta after the morning rush and drive west towards Serang, then south along the coast. Hire a car with driver for the whole trip if you are not on a package, because you need it again on day 2 and day 4."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b63",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s64",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "ujk-s65",
+          "_type": "span",
+          "marks": [],
+          "text": " Arrive at Tanjung Lesung, a beach area on the west coast of Banten, on the coast road towards Sumur. Swim, rest, and confirm the next day's boat and guide by message with your operator or lodge."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b66",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s67",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "ujk-s68",
+          "_type": "span",
+          "marks": [],
+          "text": " Early dinner and an early night. Pack a small dry bag for the boat legs, with sunscreen, insect repellent and a raincoat, plus long sleeves, high socks and trousers, which the official visitor guide recommends against thorns and leeches."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b69",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s70",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "ujk-s71",
+          "_type": "span",
+          "marks": [],
+          "text": " Tanjung Lesung, 1 night. Compare "
+        },
+        {
+          "_key": "ujk-s73",
+          "_type": "span",
+          "marks": [
+            "ujk-m72"
+          ],
+          "text": "Tanjung Lesung stays on Booking.com"
+        },
+        {
+          "_key": "ujk-s74",
+          "_type": "span",
+          "marks": [],
+          "text": ", mostly beach villas, lodges and homestays."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "ujk-m72",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "BOOKING_TANJUNG_LESUNG"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b75",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s76",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "ujk-s77",
+          "_type": "span",
+          "marks": [],
+          "text": " book the Peucang lodge and the boat before this night, not on arrival. Rooms on the island are limited and boats are arranged in advance."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b78",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s79",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "ujk-s80",
+          "_type": "span",
+          "marks": [],
+          "text": " buy an eSIM before you leave Jakarta, such as the "
+        },
+        {
+          "_key": "ujk-s82",
+          "_type": "span",
+          "marks": [
+            "ujk-m81"
+          ],
+          "text": "Indonesia eSIM with Airalo"
+        },
+        {
+          "_key": "ujk-s83",
+          "_type": "span",
+          "marks": [],
+          "text": ". Signal is patchy past Sumur and can disappear on Peucang, so download offline maps and message your contacts before the boat."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "ujk-m81",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "AIRALO_INDONESIA"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b84",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s85",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 2: Into the park, the Cigenter river and Peucang Island"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b86",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s87",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "ujk-s88",
+          "_type": "span",
+          "marks": [],
+          "text": " Drive on to Sumur and board your boat. Tickets and the Simaksi entry form are needed for the park; operators usually handle both. If you arrange it yourself, the official visitor guide says tickets are sold during office hours, 07:30 to 16:00, and that every visitor must be accompanied by an official park guide or a licensed nature guide."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b89",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s90",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "ujk-s91",
+          "_type": "span",
+          "marks": [],
+          "text": " Canoe up the Cigenter river with your guide. Wikivoyage puts the paddle at around 45 minutes to an hour, and one shared package blocks two hours for it. This is the block where the January 2026 rhino calf was filmed, which tells you how good the habitat is, not that you will see one. Keep your voice down and watch the banks. Continue by boat to Peucang."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b92",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s93",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "ujk-s94",
+          "_type": "span",
+          "marks": [],
+          "text": " Check in on Peucang and walk the beach at sunset. Wikivoyage lists monkeys, deer and wild boar on the island, so keep food and bags closed in your room and never feed them."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b95",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s96",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "ujk-s97",
+          "_type": "span",
+          "marks": [],
+          "text": " Peucang Island, 2 nights. Rooms are simple and booked through your operator. In 2021 Mongabay Indonesia reported rooms on Peucang from about Rp 450,000 to 750,000 in the barrack class and Rp 1.2 to 2 million per room per night in the hotel class; treat that as an old guide and ask for a current quote."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b98",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s99",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "ujk-s100",
+          "_type": "span",
+          "marks": [],
+          "text": " the "
+        },
+        {
+          "_key": "ujk-s102",
+          "_type": "span",
+          "marks": [
+            "ujk-m101"
+          ],
+          "text": "3-day private Ujung Kulon tour from Jakarta on Viator"
+        },
+        {
+          "_key": "ujk-s103",
+          "_type": "span",
+          "marks": [],
+          "text": " covers the same core (Peucang Island and the Karang Copong walk, though resellers of the same tour put its first night on Handeuleum Island rather than Peucang) with Jakarta hotel pickup at 05:00, listed from $839 per person and non-refundable when we checked. Book it if you want the boat and permits handled, and add the Tanjung Lesung night yourself only if the operator agrees to start from there."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "ujk-m101",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "VIATOR_UJUNG_KULON_3_DAY"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b104",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s105",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "ujk-s106",
+          "_type": "span",
+          "marks": [],
+          "text": " the Cigenter canoe is sometimes sold as an optional extra in shared packages, so check it is included before you pay."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b107",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s108",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 3: Karang Copong, the reef and Cidaon at dusk"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b109",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s110",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "ujk-s111",
+          "_type": "span",
+          "marks": [],
+          "text": " Walk north through the tall forest of Peucang to Karang Copong, a walk included in the Viator itinerary above. Go early, while it is cool, and with your guide: the official visitor guide says this applies to all activities, hiking included."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b112",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s113",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "ujk-s114",
+          "_type": "span",
+          "marks": [],
+          "text": " Snorkel off Peucang's white-sand beach and at the reef spots your guide chooses. The guide rule covers snorkelling too, so do not swim off alone. Rest through the hottest hours."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b115",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s116",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "ujk-s117",
+          "_type": "span",
+          "marks": [],
+          "text": " Take the boat to the Cidaon meadow on the mainland in the late afternoon. Wikivoyage says you can see banteng, the wild cattle of Java, and peacocks there, and that banteng are easier to see in the afternoon than in the morning. Stay quiet at the edge of the field and let the guide set the distance."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b118",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s119",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "ujk-s120",
+          "_type": "span",
+          "marks": [],
+          "text": " Peucang Island."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b121",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s122",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "ujk-s123",
+          "_type": "span",
+          "marks": [],
+          "text": " a long lens or binoculars make Cidaon much better. The animals keep their distance, and the light goes quickly after sunset."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b124",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s125",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 4: Last swim and back to Jakarta"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b126",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s127",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "ujk-s128",
+          "_type": "span",
+          "marks": [],
+          "text": " Swim or snorkel at first light, then take the boat back towards Sumur. Some shared packages stop at Badul Island on the way out; ask your boat crew if the sea is calm enough."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b129",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s130",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "ujk-s131",
+          "_type": "span",
+          "marks": [],
+          "text": " Drive back to Jakarta. Expect to arrive in the evening, later on Sunday afternoons when weekend traffic heads back to the city."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b132",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s133",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "ujk-s134",
+          "_type": "span",
+          "marks": [],
+          "text": " Stay near your onward connection. If you fly out the next morning, a hotel near Soekarno-Hatta airport saves a second long drive."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b135",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s136",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "ujk-s137",
+          "_type": "span",
+          "marks": [],
+          "text": " do not book an international flight on day 4. A boat held back by the sea, or slow traffic out of Banten, can cost you half a day."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b138",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s139",
+          "_type": "span",
+          "marks": [],
+          "text": "Can you visit Krakatau from Ujung Kulon right now?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b140",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s141",
+          "_type": "span",
+          "marks": [],
+          "text": "Not on this plan. Anak Krakatau was lowered from Level III to Level II (Waspada) on 26 November 2026, according to IDN Times, but nobody may enter within 2 km of the eruption centre or within 1 km of the new island. Landing on it is off, and the alert level keeps changing. Check MAGMA Indonesia before any boat trip."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b142",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s143",
+          "_type": "span",
+          "marks": [],
+          "text": "The volcano was raised to Level III on 9 October 2026, according to Kompas, after being lowered in September, so its status has moved up and down several times this year. Do not rely on a tour listing that still advertises a landing, and if Krakatau is your main reason to travel, book only with a licensed operator who follows the current exclusion zone."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b144",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s145",
+          "_type": "span",
+          "marks": [],
+          "text": "What is the best time to visit Ujung Kulon?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b146",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s147",
+          "_type": "span",
+          "marks": [],
+          "text": "The drier months, roughly May to September, are the safest window: seas are calmer for the boat legs and snorkelling, and forest trails are less muddy. From about October to April, rain is heavier and rough seas can delay or cancel boats, so travel guides advise leaving buffer days in those months."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b148",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s149",
+          "_type": "span",
+          "marks": [],
+          "text": "Even in the dry season, the crossing time you are quoted is a calm-sea estimate. Ask your operator what happens if the boat cannot sail, whether you get a refund or a new date, before you pay. Weekends and Indonesian school holidays fill Peucang's rooms first."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b150",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s151",
+          "_type": "span",
+          "marks": [],
+          "text": "How much does Ujung Kulon National Park cost to enter?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b152",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s153",
+          "_type": "span",
+          "marks": [],
+          "text": "The foreign entry fee is around Rp 150,000 to 225,000 per person, about $10 to $15, according to the official Indonesia tourism site, with tickets sold from 07:30 to 16:00. Boats, guides, lodges and activities are paid on top. Confirm the current rate with the park office or your operator before you go."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b154",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s155",
+          "_type": "span",
+          "marks": [],
+          "text": "Packages usually include the entry ticket. If you are paying separately, ask whether the fee is charged per entry or per day, since you spend three days inside the park on this route, and get the Simaksi entry form done before you board."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b156",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s157",
+          "_type": "span",
+          "marks": [],
+          "text": "What to book early, and what to keep flexible"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b158",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s159",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Book early:"
+        },
+        {
+          "_key": "ujk-s160",
+          "_type": "span",
+          "marks": [],
+          "text": " the Peucang lodge, your boat and guide, and the private tour if you use one. Rooms on the island are few and weekends sell out."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b161",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s162",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Book early:"
+        },
+        {
+          "_key": "ujk-s163",
+          "_type": "span",
+          "marks": [],
+          "text": " a car and driver for days 1, 2 and 4 if you are not on a package."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b164",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s165",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Keep flexible:"
+        },
+        {
+          "_key": "ujk-s166",
+          "_type": "span",
+          "marks": [],
+          "text": " your Jakarta return day. Leave a free day before any flight."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b167",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s168",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Keep flexible:"
+        },
+        {
+          "_key": "ujk-s169",
+          "_type": "span",
+          "marks": [],
+          "text": " the order of days 3 and 4. Your guide will move Cidaon, Karang Copong and snorkelling around the tide, the weather and the boat."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b170",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s171",
+          "_type": "span",
+          "marks": [],
+          "text": "Mistakes travellers make in Ujung Kulon"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b172",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s173",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Expecting to see a rhino."
+        },
+        {
+          "_key": "ujk-s174",
+          "_type": "span",
+          "marks": [],
+          "text": " Almost nobody does. Treat a footprint or a wallow pointed out by your guide as a good day."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b175",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s176",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Doing it as a day trip."
+        },
+        {
+          "_key": "ujk-s177",
+          "_type": "span",
+          "marks": [],
+          "text": " Six hours or more each way by road, plus the boat, leaves almost no time inside the park."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b178",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s179",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Ignoring the season."
+        },
+        {
+          "_key": "ujk-s180",
+          "_type": "span",
+          "marks": [],
+          "text": " A December or January trip can mean a cancelled boat and a lost deposit on a non-refundable package."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b181",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s182",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Walking into the forest alone."
+        },
+        {
+          "_key": "ujk-s183",
+          "_type": "span",
+          "marks": [],
+          "text": " It is against the park rules and the trails are easy to lose."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b184",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s185",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking a Krakatau landing."
+        },
+        {
+          "_key": "ujk-s186",
+          "_type": "span",
+          "marks": [],
+          "text": " The volcano is still on alert with a no-entry zone; check the status first."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b187",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s188",
+          "_type": "span",
+          "marks": [],
+          "text": "What to cut, adapt or upgrade"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b189",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s190",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Cut:"
+        },
+        {
+          "_key": "ujk-s191",
+          "_type": "span",
+          "marks": [],
+          "text": " the Tanjung Lesung night if you join a package with a night drive; you save a day but arrive tired."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b192",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s193",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Adapt:"
+        },
+        {
+          "_key": "ujk-s194",
+          "_type": "span",
+          "marks": [],
+          "text": " in a rough-sea week, spend more time on the sheltered Cigenter river and less on the open-water legs."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b195",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s196",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Upgrade:"
+        },
+        {
+          "_key": "ujk-s197",
+          "_type": "span",
+          "marks": [],
+          "text": " a private boat and guide for all four days, so you can be at Cidaon at dawn and dusk and skip the shared schedule."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b198",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s199",
+          "_type": "span",
+          "marks": [],
+          "text": "Before you build this trip"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b200",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s201",
+          "_type": "span",
+          "marks": [],
+          "text": "Bring cash, insect repellent, a rain jacket, long trousers, closed shoes for the forest and reef-safe sunscreen. Medical help is far away, so pack your own medicines and tell your operator about any condition before you go."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b202",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s203",
+          "_type": "span",
+          "marks": [],
+          "text": "Download offline maps and your booking confirmations before leaving Jakarta. Ask your operator in writing what the price includes: park tickets per day, boat fuel, guide, meals and the canoe."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b204",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s205",
+          "_type": "span",
+          "marks": [],
+          "text": "Final verdict"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b206",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s207",
+          "_type": "span",
+          "marks": [],
+          "text": "Ujung Kulon is the wildest place you can reach from Jakarta in one road day, and four days is the right length for it. Go in the dry season, give up on the rhino before you start, and judge the trip on Cidaon at dusk, the Cigenter canoe and the reef off Peucang. If you want comfort or a sure wildlife sighting, choose another park."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ujk-b208",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s209",
+          "_type": "span",
+          "marks": [],
+          "text": "Related itineraries"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ujk-b210",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ujk-s211",
+          "_type": "span",
+          "marks": [],
+          "text": "For the capital before or after, see "
+        },
+        {
+          "_key": "ujk-s213",
+          "_type": "span",
+          "marks": [
+            "ujk-m212"
+          ],
+          "text": "4 days in Jakarta, Old Batavia and the Thousand Islands"
+        },
+        {
+          "_key": "ujk-s214",
+          "_type": "span",
+          "marks": [],
+          "text": ". For a first loop across the island, read "
+        },
+        {
+          "_key": "ujk-s216",
+          "_type": "span",
+          "marks": [
+            "ujk-m215"
+          ],
+          "text": "10 days in Java from Jakarta to Bandung, Yogyakarta and Bromo"
+        },
+        {
+          "_key": "ujk-s217",
+          "_type": "span",
+          "marks": [],
+          "text": ", and for wildlife at the other end of Java, the "
+        },
+        {
+          "_key": "ujk-s219",
+          "_type": "span",
+          "marks": [
+            "ujk-m218"
+          ],
+          "text": "7-day East Java wildlife trip to Baluran and Alas Purwo"
+        },
+        {
+          "_key": "ujk-s220",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "ujk-m212",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/4-days-jakarta-old-batavia-thousand-islands"
+        },
+        {
+          "_key": "ujk-m215",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/10-days-java-jakarta-bandung-yogyakarta-bromo"
+        },
+        {
+          "_key": "ujk-m218",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/7-days-east-java-wildlife-baluran-alas-purwo"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "contentStatus": "draft",
+  "destinationPrimary": "java",
+  "experienceTags": [
+    "wildlife",
+    "snorkeling",
+    "beaches",
+    "islands",
+    "remote"
+  ],
+  "faq": [
+    {
+      "_key": "ujk-f221",
+      "answer": "Almost certainly not. The whole wild population, put at about 87 to 100 animals by the Ministry of Forestry in 2025, lives in thick forest inside the park and contact is forbidden. Visitors see banteng and peafowl at Cidaon and monkeys and deer on Peucang instead.",
+      "question": "Can you see Javan rhinos in Ujung Kulon?"
+    },
+    {
+      "_key": "ujk-f222",
+      "answer": "Three days is the minimum and four is better. Operators run three-day trips with an overnight drive from Jakarta; adding one night on the Banten coast gives you a rested start and two full nights on Peucang Island.",
+      "question": "How many days do you need for Ujung Kulon?"
+    },
+    {
+      "_key": "ujk-f223",
+      "answer": "Drive to Sumur, about 6 to 7 hours in the operator schedules we read, then take a chartered wooden boat, about 3.5 to 4 hours depending on the boat and the sea. Most visitors book a package that includes the car, boat, guide and lodge.",
+      "question": "How do you get to Peucang Island from Jakarta?"
+    },
+    {
+      "_key": "ujk-f224",
+      "answer": "For foreign visitors, around Rp 150,000 to 225,000 per person according to the official Indonesia tourism site, sold from 07:30 to 16:00. Boats, guides, lodges and activities cost extra. Confirm the current rate before you go.",
+      "question": "How much is the entrance fee for Ujung Kulon National Park?"
+    },
+    {
+      "_key": "ujk-f225",
+      "answer": "Not as part of this plan. Anak Krakatau was lowered to Level II on 26 November 2026, according to IDN Times, but entry within 2 km of the eruption centre is still banned. Check the official MAGMA Indonesia status before booking any boat trip to the volcano.",
+      "question": "Can you visit Krakatau from Ujung Kulon?"
+    },
+    {
+      "_key": "ujk-f226",
+      "answer": "Roughly May to September, when seas are calmer for the boat legs and snorkelling. From about October to April, heavy rain and rough seas can delay or cancel boats, so leave buffer days if you travel then.",
+      "question": "When is the best time to visit Ujung Kulon?"
+    }
+  ],
+  "focusKeyword": "Ujung Kulon itinerary",
+  "heroImage": {
+    "_type": "image",
+    "alt": "Wooden jetty with an Indonesian flag over clear shallow water at Peucang Island, with the forested Ujung Kulon peninsula behind, Banten, Java",
+    "asset": {
+      "_ref": "image-5e6b9373ba1d8ff2fe32c3c0be7807cc454e75f7-3840x1854-jpg",
+      "_type": "reference"
+    },
+    "credit": "Photo: NiaKurniawati11, CC BY-SA 4.0, via Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:In_peucang_island,_Banten.jpg"
+  },
+  "intro": "Ujung Kulon, at the south-western tip of Java, is the last home of the wild Javan rhino and the wildest coast you can reach from Jakarta in a day. This four-day plan breaks the drive with a night on the Banten coast, canoes the Cigenter river, and spends two nights on Peucang Island for the reef, the Karang Copong walk and the banteng of Cidaon.",
+  "logisticsComplexity": "moderate",
+  "metaDescription": "A 4-day Ujung Kulon itinerary from Jakarta: Peucang Island, the Cigenter river canoe, Cidaon banteng and Karang Copong, with fees, boats and seasons.",
+  "metaTitle": "Ujung Kulon Itinerary: 4 Days, Peucang Island from Jakarta",
+  "primaryAffiliatePartner": "viator",
+  "route": "Jakarta by road to Tanjung Lesung (1 night), then Sumur harbour and by boat to the Cigenter river and Peucang Island (2 nights) with Karang Copong and Cidaon, then back to Jakarta",
+  "routeSummary": "Jakarta → Tanjung Lesung → Sumur → Cigenter → Peucang → Cidaon → Jakarta",
+  "secondaryAffiliatePartners": [
+    "booking",
+    "airalo"
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "4-days-ujung-kulon-peucang-island-javan-rhino-coast"
+  },
+  "title": "4 Days in Ujung Kulon: Peucang Island, Cidaon and the Javan Rhino Coast",
+  "travelStylePrimary": "wildlife_nature",
+  "travelStyleSecondary": [
+    "remote_offbeat"
+  ],
+  "travellerTypes": [
+    "couples",
+    "friends",
+    "solo_travellers"
+  ],
+  "tripLengthBucket": "short_escape",
+  "tripLengthDays": 4,
+  "vibe": "remote"
+}
