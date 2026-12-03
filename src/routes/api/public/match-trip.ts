@@ -11,7 +11,7 @@ import { ItineraryItemSchema } from "@/lib/trip/types";
 import { matchItems } from "@/lib/trip/match.server";
 
 const BodySchema = z.object({
-  items: z.array(ItineraryItemSchema).min(1).max(150),
+  items: z.array(ItineraryItemSchema).min(1).max(200),
 });
 
 function json(body: unknown, status = 200) {

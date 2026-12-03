@@ -357,6 +357,8 @@ export function P1Page({
       const decoder = new TextDecoder();
       let buf = "";
       let streamError = false;
+      let tooLong = false;
+      let finished = false; // only a `done` event means the plan is complete
       let refusalReason = "";
 
       for (;;) {
@@ -374,6 +376,7 @@ export function P1Page({
             item?: ItineraryItem;
             insights?: Insight[];
             reason?: string;
+            error?: string;
           };
           try {
             msg = JSON.parse(dataLine.slice(5).trim());
@@ -394,8 +397,11 @@ export function P1Page({
             if (got.length) trackEvent("insights_shown", { count: got.length });
           } else if (msg.type === "refusal") {
             refusalReason = msg.reason || B.refusalDefault;
+          } else if (msg.type === "done") {
+            finished = true;
           } else if (msg.type === "error") {
             streamError = true;
+            tooLong = msg.error === "trip_too_long";
           }
         }
       }
@@ -406,7 +412,8 @@ export function P1Page({
         trackEvent("trip_refused", {});
         throw new Error(refusalReason);
       }
-      if (streamError || collected.length === 0) {
+      if (tooLong) throw new Error(B.tripTooLong);
+      if (streamError || !finished || collected.length === 0) {
         throw new Error(B.buildFailed);
       }
       trackEvent("trip_generated", { days: meta.days, items: collected.length });

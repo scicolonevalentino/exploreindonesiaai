@@ -9,7 +9,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { z } from "zod";
 import { type ItineraryItem, TripPreferencesSchema, recommendedCap } from "@/lib/trip/types";
-import { streamTripParts, type TripMeta } from "@/lib/trip/generate.server";
+import { streamTripParts, TripTooLongError, type TripMeta } from "@/lib/trip/generate.server";
 import { selectInsights } from "@/lib/trip/insights";
 import { screenInput } from "@/lib/trip/guard";
 
@@ -160,7 +160,10 @@ export const Route = createFileRoute("/api/public/build-trip")({
               send({ type: "done" });
             } catch (err) {
               console.error("build-trip stream failed:", err);
-              send({ type: "error", error: "generation_failed" });
+              send({
+                type: "error",
+                error: err instanceof TripTooLongError ? "trip_too_long" : "generation_failed",
+              });
             } finally {
               controller.close();
             }

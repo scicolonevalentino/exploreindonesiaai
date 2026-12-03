@@ -568,6 +568,7 @@ const BUILDER_EN = {
   uploadFailed: "Couldn't read that file. Try pasting the text.",
   fallbackTitle: "Your Indonesia Trip",
   buildFailed: "Couldn't build your trip right now, please try again.",
+  tripTooLong: "We can plan up to 45 days at a time. Try a shorter trip, or one leg of it.",
   somethingWrong: "Something went wrong",
   refusalDefault: "That doesn't look like a trip. Tell me where in Indonesia you'd like to go.",
   matchingUnavailable: "Matching unavailable, try again later",
@@ -673,6 +674,8 @@ const BUILDER_ID: BuilderDict = {
   uploadFailed: "File itu belum bisa dibaca. Coba tempel teksnya saja.",
   fallbackTitle: "Perjalananmu di Indonesia",
   buildFailed: "Perjalananmu belum bisa disusun sekarang, coba lagi ya.",
+  tripTooLong:
+    "Maksimal 45 hari per rencana ya. Coba perjalanan yang lebih pendek, atau per bagian.",
   somethingWrong: "Ada yang tidak beres, coba lagi ya.",
   refusalDefault:
     "Sepertinya ini bukan rencana perjalanan. Ceritakan ke mana kamu ingin pergi di Indonesia.",
