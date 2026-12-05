@@ -15,6 +15,7 @@ import { PUBLIC_AUTH_UI } from "@/lib/public-auth-ui";
 
 export function HelloBar() {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const searchStr = useRouterState({ select: (s) => s.location.searchStr });
   // English twin slug of the Indonesian article being shown, if any.
   // Indonesian twin slug of the English article being shown, if any.
   const idTwinSlug = useRouterState({
@@ -71,16 +72,27 @@ export function HelloBar() {
   // ("/" or "/p1-home") it scrolls to the embedded builder (#try-it); on every
   // other page it links to the homepage, where the builder lives.
   const isProductHome = pathname === "/" || pathname === "/p1-home" || pathname === "/id";
-  const switchHref = languageSwitchHref(pathname, enTwinSlug, idTwinSlug);
+  // The two listings share their filters, so switching language keeps them.
+  const isListing = pathname === "/trips" || pathname === "/id/trips";
+  const switchHref =
+    languageSwitchHref(pathname, enTwinSlug, idTwinSlug) + (isListing ? searchStr : "");
 
   const scrollToBuilder = (e: React.MouseEvent<HTMLAnchorElement>) => {
     const el = document.getElementById("try-it");
     if (el) {
       e.preventDefault();
       el.scrollIntoView({ behavior: "smooth", block: "start" });
-      window.setTimeout(() => {
-        el.querySelector<HTMLTextAreaElement>("textarea")?.focus({ preventScroll: true });
-      }, 600);
+      // The builder is lazy-loaded: keep trying for a few seconds until its
+      // textarea exists, then focus it.
+      let tries = 0;
+      const focusWhenReady = () => {
+        const ta = el.querySelector<HTMLTextAreaElement>("textarea");
+        if (ta) {
+          el.scrollIntoView({ behavior: "smooth", block: "start" });
+          ta.focus({ preventScroll: true });
+        } else if (++tries < 20) window.setTimeout(focusWhenReady, 250);
+      };
+      window.setTimeout(focusWhenReady, 600);
     }
   };
 

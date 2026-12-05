@@ -1,7 +1,8 @@
 // Ask Komo chat launcher (Camille white-label) + Camille Ambient pretrip planner.
 //
 // Path decisions run on every client-side navigation (not once at first load):
-// - Komo chat: hidden on the trip builder (/p1, /p1-home) and legal pages.
+// - Komo chat: hidden on the trip builder (/p1, /p1-home), on legal pages, and
+//   while the embedded builder shows a trip (it would cover the totals bar).
 //   It is functional and sets no cookies, but its floating bar covers the
 //   cookie banner buttons on mobile, so it only loads once the visitor has made
 //   a consent decision (any decision, accept or reject).
@@ -17,6 +18,8 @@ import { hasConsentDecision, onConsentChange } from "@/lib/consent";
 import { shouldLoadPretrip } from "@/lib/pretrip-rule";
 
 const HIDE_CLASS = "ei-hide-komo";
+// Set by the trip builder while a trip is shown (see P1Page).
+const BUILDER_CLASS = "ei-builder-active";
 const BANNER_SELECTOR = '[role="dialog"][aria-label="Cookie preferences"]';
 const LABEL = "Open the ExploreIndonesia travel assistant chat";
 
@@ -127,6 +130,6 @@ export function CamilleWidgets() {
   }, [pathname]);
 
   return (
-    <style>{`html.${HIDE_CLASS} [data-camille-floating], html.${HIDE_CLASS} #launcher { display: none !important; }`}</style>
+    <style>{`html.${HIDE_CLASS} [data-camille-floating], html.${HIDE_CLASS} #launcher, html.${BUILDER_CLASS} [data-camille-floating], html.${BUILDER_CLASS} #launcher { display: none !important; }`}</style>
   );
 }

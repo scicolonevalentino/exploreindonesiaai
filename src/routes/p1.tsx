@@ -208,6 +208,16 @@ export function P1Page({
     }
   }, [stage, embedded]);
 
+  // While a trip is on screen, the floating Komo chat would sit on top of the
+  // sticky totals bar (Edit / Save & Download) on phones. CamilleWidgets hides
+  // Komo while this class is on <html>.
+  useEffect(() => {
+    if (stage === "input") return;
+    const root = document.documentElement;
+    root.classList.add("ei-builder-active");
+    return () => root.classList.remove("ei-builder-active");
+  }, [stage]);
+
   // After a signed-out visitor builds a trip and clicks "Save & Download",
   // they register in the modal and come back here signed in (magic link or
   // Google). Finish the action they originally asked for: restore the stashed
