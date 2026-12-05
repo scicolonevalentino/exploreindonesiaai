@@ -5,7 +5,6 @@ import { urlFor } from "@/lib/sanity";
 import { articleHeroImageUrl } from "@/lib/image-urls";
 import { JsonLd } from "@/components/JsonLd";
 import { ComparisonTable } from "@/components/ComparisonTable";
-import { LanguageSwitch } from "@/components/LanguageSwitch";
 import {
   DESTINATIONS,
   TRIP_LENGTHS,
@@ -254,7 +253,6 @@ export function TripArticleView({
   lang,
   related,
   destGuides,
-  switchHref,
   idSlugByEnSlug,
 }: {
   article: Article;
@@ -264,7 +262,6 @@ export function TripArticleView({
   destGuides: GuideListItem[];
   /** Target of the EN/ID switcher (twin article, or the other language's home). */
   /** Omit to render no switcher (EN articles without an ID twin keep main's markup). */
-  switchHref?: string;
   /** ID pages only: EN slug -> live ID twin slug, for internal body links. */
   idSlugByEnSlug?: Record<string, string>;
 }) {
@@ -550,22 +547,13 @@ export function TripArticleView({
           <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/40 to-black/80" />
         )}
         <div className="relative z-10 flex flex-col min-h-[60vh] sm:min-h-[72vh] p-6 sm:p-10">
-          {/* On Indonesian pages the switch lives in the sticky top bar. */}
-          {switchHref && lang === "en" ? (
-            <div className="flex items-center justify-between gap-3">
-              <Link to="/trips" className="text-sm text-white/80 hover:text-white">
-                {d.allTrips}
-              </Link>
-              <LanguageSwitch current={lang} href={switchHref} />
-            </div>
-          ) : (
-            <Link
-              to={lang === "id" ? "/id/trips" : "/trips"}
-              className="text-sm text-white/80 hover:text-white"
-            >
-              {d.allTrips}
-            </Link>
-          )}
+          {/* The EN/ID switch lives in the sticky top bar on every page. */}
+          <Link
+            to={lang === "id" ? "/id/trips" : "/trips"}
+            className="text-sm text-white/80 hover:text-white"
+          >
+            {d.allTrips}
+          </Link>
           <div className="mx-auto max-w-4xl w-full text-center my-auto py-12">
             <p className="text-[11px] sm:text-xs font-medium uppercase tracking-[0.3em] mb-5 text-white/80">
               {labelForLang(TRIP_LENGTHS, a.tripLengthBucket, lang)}

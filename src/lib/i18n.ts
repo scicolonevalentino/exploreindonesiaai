@@ -150,7 +150,7 @@ export function hreflangLinks(enPath: string, idPath: string) {
  * ID -> EN direction is one-way until then. Evaluated per request, so it
  * switches on without a deploy.
  */
-export const EN_ARTICLE_TWIN_LINKS_FROM = "2026-12-25";
+export const EN_ARTICLE_TWIN_LINKS_FROM = "2026-12-05";
 
 /** True once English article pages may reference their Indonesian twin. */
 export function enArticleTwinLinksActive(now: Date = new Date()): boolean {

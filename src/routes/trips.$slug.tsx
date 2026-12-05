@@ -225,13 +225,6 @@ function ArticleInner() {
   );
   const { data: destGuides = [] } = useQuery(guidesForDestQO(a.destinationPrimary));
   return (
-    <TripArticleView
-      article={a}
-      slug={slug}
-      lang="en"
-      related={related}
-      destGuides={destGuides}
-      switchHref={a.idTwinSlug ? tripPath("id", a.idTwinSlug) : undefined}
-    />
+    <TripArticleView article={a} slug={slug} lang="en" related={related} destGuides={destGuides} />
   );
 }

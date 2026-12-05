@@ -16,6 +16,14 @@ import { PUBLIC_AUTH_UI } from "@/lib/public-auth-ui";
 export function HelloBar() {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   // English twin slug of the Indonesian article being shown, if any.
+  // Indonesian twin slug of the English article being shown, if any.
+  const idTwinSlug = useRouterState({
+    select: (s) => {
+      const m = s.matches.find((x) => x.routeId === "/trips/$slug");
+      const d = m?.loaderData as { idTwinSlug?: string | null } | undefined;
+      return d?.idTwinSlug ?? null;
+    },
+  });
   const enTwinSlug = useRouterState({
     select: (s) => {
       const m = s.matches.find((x) => x.routeId === "/id/trips/$slug");
@@ -63,7 +71,7 @@ export function HelloBar() {
   // ("/" or "/p1-home") it scrolls to the embedded builder (#try-it); on every
   // other page it links to the homepage, where the builder lives.
   const isProductHome = pathname === "/" || pathname === "/p1-home" || pathname === "/id";
-  const switchHref = languageSwitchHref(pathname, enTwinSlug);
+  const switchHref = languageSwitchHref(pathname, enTwinSlug, idTwinSlug);
 
   const scrollToBuilder = (e: React.MouseEvent<HTMLAnchorElement>) => {
     const el = document.getElementById("try-it");
@@ -94,14 +102,12 @@ export function HelloBar() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 py-2.5 relative flex items-center justify-between sm:justify-center gap-2 sm:gap-3">
         {/* EN/ID switch: only on pages with a counterpart (home, listing, Indonesian
             articles). English article pages return null here, so their HTML is unchanged. */}
-        {switchHref ? (
-          <LanguageSwitch
-            current={lang}
-            href={switchHref}
-            compact
-            className="shrink-0 sm:absolute sm:left-6 sm:top-1/2 sm:-translate-y-1/2"
-          />
-        ) : null}
+        <LanguageSwitch
+          current={lang}
+          href={switchHref}
+          compact
+          className="shrink-0 sm:absolute sm:left-6 sm:top-1/2 sm:-translate-y-1/2"
+        />
         <p className="min-w-0 text-center leading-snug font-medium">
           {/* Decorative lead-in: desktop only. On mobile it's dropped so the CTA
               and the auth links fit a phone width without overlapping. */}
@@ -183,13 +189,22 @@ function AccountNav({ c }: { c: ChromeDict }) {
   );
 }
 
-/** Where the EN/ID switch points from a given page, or null when it has no twin. */
-function languageSwitchHref(pathname: string, enTwinSlug: string | null): string | null {
+/**
+ * Where the EN/ID switch points from a given page. Every page gets a switch:
+ * pages with a twin go to it, the others go to the other language's home, so
+ * a visitor can always get back to the language they came from.
+ */
+function languageSwitchHref(
+  pathname: string,
+  enTwinSlug: string | null,
+  idTwinSlug: string | null,
+): string {
   const p = pathname.replace(/\/+$/, "") || "/";
   if (p === "/") return "/id";
   if (p === "/id") return "/";
   if (p === "/trips") return "/id/trips";
   if (p === "/id/trips") return "/trips";
   if (p.startsWith("/id/trips/")) return enTwinSlug ? tripPath("en", enTwinSlug) : "/trips";
-  return null;
+  if (p.startsWith("/trips/")) return idTwinSlug ? tripPath("id", idTwinSlug) : "/id/trips";
+  return p === "/id" || p.startsWith("/id/") ? "/" : "/id";
 }

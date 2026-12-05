@@ -47,6 +47,7 @@ import { sendWelcomeEmailOnce } from "@/lib/welcome-email.functions";
 import { AuthSaveModal } from "@/components/AuthSaveModal";
 import { GenerationLimitModal } from "@/components/GenerationLimitModal";
 import { AuthStatus } from "@/components/AuthStatus";
+import { LanguageSwitch } from "@/components/LanguageSwitch";
 import { PUBLIC_AUTH_UI } from "@/lib/public-auth-ui";
 import { toast } from "sonner";
 import { builderT, noMatchReasonLabel, slotLabel, type Lang } from "@/lib/i18n";
@@ -459,6 +460,15 @@ export function P1Page({
       className={embedded ? "flex flex-col" : "min-h-screen flex flex-col"}
       style={{ backgroundColor: "#faf9f5" }}
     >
+      {!embedded && (
+        <LanguageSwitch
+          current={lang}
+          href={lang === "id" ? "/p1" : "/id/p1"}
+          compact
+          tone="light"
+          className="!absolute left-4 top-4 z-40"
+        />
+      )}
       {PUBLIC_AUTH_UI && !embedded && <AuthStatus lang={lang} />}
       {stage === "input" && (
         <InputStage

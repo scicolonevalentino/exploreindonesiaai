@@ -214,7 +214,6 @@ function IdArticleInner() {
       lang="id"
       related={related}
       destGuides={[]}
-      switchHref={a.enTwinSlug ? tripPath("en", a.enTwinSlug) : "/"}
       idSlugByEnSlug={idSlugByEnSlug}
     />
   );
