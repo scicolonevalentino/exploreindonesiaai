@@ -1,0 +1,2082 @@
+{
+  "_id": "itinerary-5-days-ambon-saparua-lease-islands",
+  "_type": "article",
+  "affiliateLinks": [
+    {
+      "_key": "amb-aff0",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://airalo.tpx.lu/ywUnFTCe",
+      "anchorText": "Indonesia eSIM with Airalo",
+      "experienceCategory": "esim_connectivity",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "airalo",
+      "placeholderId": "AIRALO_INDONESIA",
+      "publicUrl": "https://www.airalo.com/indonesia-esim"
+    },
+    {
+      "_key": "amb-aff1",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/jakarta/ambon?z=16022946",
+      "anchorText": "Jakarta to Ambon flights on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_JAKARTA_AMBON",
+      "publicUrl": "https://12go.asia/en/travel/jakarta/ambon"
+    },
+    {
+      "_key": "amb-aff2",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/makassar/ambon?z=16022946",
+      "anchorText": "Makassar to Ambon flights on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_MAKASSAR_AMBON",
+      "publicUrl": "https://12go.asia/en/travel/makassar/ambon"
+    },
+    {
+      "_key": "amb-aff3",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Ambon%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "anchorText": "Ambon hotels on Booking.com",
+      "experienceCategory": "hotel",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "booking",
+      "placeholderId": "BOOKING_AMBON",
+      "publicUrl": "https://www.booking.com/searchresults.html?ss=Ambon%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1"
+    },
+    {
+      "_key": "amb-aff4",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Saparua%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "anchorText": "Saparua listings on Booking.com",
+      "experienceCategory": "hotel",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "booking",
+      "placeholderId": "BOOKING_SAPARUA",
+      "publicUrl": "https://www.booking.com/searchresults.html?ss=Saparua%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1"
+    },
+    {
+      "_key": "amb-aff5",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.viator.com/tours/Ambon/Ambon-Private-Car-Rental-with-English-Speaking-Driver/d5085-92029P510?pid=P00303362&mcid=42383&medium=link&campaign=ambon-driver",
+      "anchorText": "private car and driver in Ambon on Viator",
+      "experienceCategory": "tour",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "viator",
+      "placeholderId": "VIATOR_AMBON_DRIVER",
+      "publicUrl": "https://www.viator.com/tours/Ambon/Ambon-Private-Car-Rental-with-English-Speaking-Driver/d5085-92029P510"
+    },
+    {
+      "_key": "amb-aff6",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.viator.com/tours/Ambon/Maluku-Ambon-Private-Airport-Transfer-with-English-Speaking-Driver/d5085-92029P512?pid=P00303362&mcid=42383&medium=link&campaign=ambon-airport",
+      "anchorText": "private Ambon airport transfer on Viator",
+      "experienceCategory": "transfer",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "viator",
+      "placeholderId": "VIATOR_AMBON_AIRPORT",
+      "publicUrl": "https://www.viator.com/tours/Ambon/Maluku-Ambon-Private-Airport-Transfer-with-English-Speaking-Driver/d5085-92029P512"
+    }
+  ],
+  "articleCommercialTier": "standard",
+  "articleCreatedDate": "2026-12-07T04:13:12.000Z",
+  "author": {
+    "_ref": "author-editorial-team",
+    "_type": "reference"
+  },
+  "bestSeason": "After the mid-year rain peak; check BMKG",
+  "body": [
+    {
+      "_key": "amb-b1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s2",
+          "_type": "span",
+          "marks": [],
+          "text": "Is Ambon worth visiting?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s4",
+          "_type": "span",
+          "marks": [],
+          "text": "Yes, if you want Maluku's history and coast without the long boat legs of Banda or the extra flight to Kei. Ambon has a fort and a mosque older than most of colonial Indonesia, a Commonwealth war cemetery, a reef arch on its south coast and Saparua's fort a short boat ride away. It is not a beach resort."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s6",
+          "_type": "span",
+          "marks": [],
+          "text": "Most travellers only see Ambon from the airport road on the way to somewhere else. That is a mistake if you have five days and an interest in how the spice trade shaped this part of the world. The tension is logistics: the island is small, but the roads bend around two bays, the airport sits on the far side of Ambon Bay from the city, and the only way to Saparua is a boat that waits on the weather. This plan keeps the boat in the middle of the trip, with slack on both sides."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s8",
+          "_type": "span",
+          "marks": [],
+          "text": "Who this trip is for, and who it is not"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s10",
+          "_type": "span",
+          "marks": [],
+          "text": "This route suits history readers, repeat Indonesia travellers, couples and solo travellers who are happy with a working port city, simple island guesthouses and a lot of driving with a local driver. It does not suit anyone after resort beaches, nightlife, polished museums or a plan that runs to the minute."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b11",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s12",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Good fit:"
+        },
+        {
+          "_key": "amb-s13",
+          "_type": "span",
+          "marks": [],
+          "text": " travellers who have done Bali and Java, anyone heading on to Banda or Kei who wants to see Ambon properly, divers with a spare day for Ambon Bay."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b14",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s15",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Poor fit:"
+        },
+        {
+          "_key": "amb-s16",
+          "_type": "span",
+          "marks": [],
+          "text": " first-time visitors to Indonesia, travellers who need English everywhere, anyone who gets anxious when a boat timetable is a rumour."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b17",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s18",
+          "_type": "span",
+          "marks": [],
+          "text": "Trip at a glance"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b19",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s20",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Duration:"
+        },
+        {
+          "_key": "amb-s21",
+          "_type": "span",
+          "marks": [],
+          "text": " 5 days, 4 nights: 3 in Ambon city, 1 on Saparua."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b22",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s23",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Route:"
+        },
+        {
+          "_key": "amb-s24",
+          "_type": "span",
+          "marks": [],
+          "text": " Ambon city, the Leihitu north coast for the old mosque at Kaitetu and Fort Amsterdam at Hila, Natsepa beach and Tulehu harbour, a fast boat to Saparua for Fort Duurstede and the pottery village of Ouw, back to Ambon for Pintu Kota and the war cemetery."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b25",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s26",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Pace:"
+        },
+        {
+          "_key": "amb-s27",
+          "_type": "span",
+          "marks": [],
+          "text": " balanced. One long drive day, one boat day, the rest in and around the city."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b28",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s29",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_key": "amb-s30",
+          "_type": "span",
+          "marks": [],
+          "text": " couples, solo travellers, repeat visitors."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b31",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s32",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Budget:"
+        },
+        {
+          "_key": "amb-s33",
+          "_type": "span",
+          "marks": [],
+          "text": " low to moderate. Entry fees are a few thousand rupiah; a car and driver is the main cost."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b34",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s35",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Logistics:"
+        },
+        {
+          "_key": "amb-s36",
+          "_type": "span",
+          "marks": [],
+          "text": " moderate. The boat to Saparua is the fragile link."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-t37",
+      "_type": "comparisonTable",
+      "caption": "Ambon and Saparua in five days at a glance. Drive times are working estimates and depend on traffic.",
+      "columns": [
+        "Day",
+        "Main thing",
+        "Base",
+        "Travel"
+      ],
+      "rows": [
+        {
+          "_key": "amb-r38",
+          "cells": [
+            "1",
+            "Land, city centre, World Peace Gong",
+            "Ambon",
+            "Airport road"
+          ]
+        },
+        {
+          "_key": "amb-r39",
+          "cells": [
+            "2",
+            "Leihitu coast: Wapauwe mosque, Fort Amsterdam",
+            "Ambon",
+            "Car with driver, about an hour each way"
+          ]
+        },
+        {
+          "_key": "amb-r40",
+          "cells": [
+            "3",
+            "Natsepa, Tulehu, boat to Saparua, Fort Duurstede",
+            "Saparua",
+            "Car, then fast boat"
+          ]
+        },
+        {
+          "_key": "amb-r41",
+          "cells": [
+            "4",
+            "Ouw pottery, boat back, Pintu Kota at sunset",
+            "Ambon",
+            "Fast boat, then car"
+          ]
+        },
+        {
+          "_key": "amb-r42",
+          "cells": [
+            "5",
+            "Ambon War Cemetery, fly out",
+            "None",
+            "Airport road"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "amb-b43",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s44",
+          "_type": "span",
+          "marks": [],
+          "text": "Why this route makes sense"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b45",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s46",
+          "_type": "span",
+          "marks": [],
+          "text": "The plan puts the boat on Day 3, not Day 4 or 5, so a cancelled crossing costs a day of the trip rather than your flight home. If the sea is rough on Day 3, swap it with Day 4's Ambon sights and try again the next morning."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b47",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s48",
+          "_type": "span",
+          "marks": [],
+          "text": "The two driving days go in opposite directions on purpose. The Leihitu coast, where the mosque and Fort Amsterdam stand, is on the north side of the island, and Tulehu harbour is on the east. Doing each in its own day means no doubling back across the city. Pintu Kota, on the south coast, fits an afternoon because it is close: indonesia.travel puts it about 34 minutes and 14.8 km from the city centre."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b49",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s50",
+          "_type": "span",
+          "marks": [],
+          "text": "How do you get to Ambon?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b51",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s52",
+          "_type": "span",
+          "marks": [],
+          "text": "Most travellers fly from Jakarta or Makassar to Pattimura Airport. When we checked in December 2026, 12Go listed 33 departures a day from Jakarta, the fastest about 3 hours 35 minutes, and 3 a day from Makassar at about 1 hour 40 minutes. From Bali there is no direct flight, so connect through Jakarta or Makassar."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b53",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s54",
+          "_type": "span",
+          "marks": [],
+          "text": "Compare "
+        },
+        {
+          "_key": "amb-s56",
+          "_type": "span",
+          "marks": [
+            "amb-m55"
+          ],
+          "text": "Jakarta to Ambon flights on 12Go"
+        },
+        {
+          "_key": "amb-s57",
+          "_type": "span",
+          "marks": [],
+          "text": ", or "
+        },
+        {
+          "_key": "amb-s59",
+          "_type": "span",
+          "marks": [
+            "amb-m58"
+          ],
+          "text": "Makassar to Ambon flights on 12Go"
+        },
+        {
+          "_key": "amb-s60",
+          "_type": "span",
+          "marks": [],
+          "text": " if you are coming from Sulawesi. The airport sits on the far side of Ambon Bay from the city, and sources disagree on the road distance, so ask your hotel how long the drive takes at your arrival time. A "
+        },
+        {
+          "_key": "amb-s62",
+          "_type": "span",
+          "marks": [
+            "amb-m61"
+          ],
+          "text": "private Ambon airport transfer on Viator"
+        },
+        {
+          "_key": "amb-s63",
+          "_type": "span",
+          "marks": [],
+          "text": " was listed from about $48 per group when we checked."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "amb-m55",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_JAKARTA_AMBON"
+        },
+        {
+          "_key": "amb-m58",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_MAKASSAR_AMBON"
+        },
+        {
+          "_key": "amb-m61",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "VIATOR_AMBON_AIRPORT"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b64",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s65",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 1: Land in Ambon and walk the centre"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b66",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s67",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "amb-s68",
+          "_type": "span",
+          "marks": [],
+          "text": " Fly into Ambon. Set up an "
+        },
+        {
+          "_key": "amb-s70",
+          "_type": "span",
+          "marks": [
+            "amb-m69"
+          ],
+          "text": "Indonesia eSIM with Airalo"
+        },
+        {
+          "_key": "amb-s71",
+          "_type": "span",
+          "marks": [],
+          "text": " before you leave home, so you can call your driver and check maps from the arrivals hall."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "amb-m69",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "AIRALO_INDONESIA"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b72",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s73",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "amb-s74",
+          "_type": "span",
+          "marks": [],
+          "text": " Check in and rest. Ambon is a working port city, and the first afternoon is best spent getting your bearings rather than chasing sights."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b75",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s76",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "amb-s77",
+          "_type": "span",
+          "marks": [],
+          "text": " Walk to the World Peace Gong, Gong Perdamaian Dunia, in the centre on Jalan Pattimura. According to indonesia.travel, it was inaugurated on 25 November 2009, is about two metres across, and costs Rp 5,000 per person, citing the city government. It was built as a symbol of peace after the 1999 to 2002 conflict. Eat ikan asar, smoked fish, with colo-colo chilli sauce for dinner."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b78",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s79",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "amb-s80",
+          "_type": "span",
+          "marks": [],
+          "text": " Ambon city, 3 nights in total, split around the Saparua night. Compare "
+        },
+        {
+          "_key": "amb-s82",
+          "_type": "span",
+          "marks": [
+            "amb-m81"
+          ],
+          "text": "Ambon hotels on Booking.com"
+        },
+        {
+          "_key": "amb-s83",
+          "_type": "span",
+          "marks": [],
+          "text": " and pick somewhere central, since every day starts from the city."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "amb-m81",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "BOOKING_AMBON"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b84",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s85",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "amb-s86",
+          "_type": "span",
+          "marks": [],
+          "text": " book the Ambon nights before and after Saparua as refundable rooms, so you can move a night if the boat moves."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b87",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s88",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "amb-s89",
+          "_type": "span",
+          "marks": [],
+          "text": " the UK government's travel advice asks visitors to take particular care on Ambon Island and Haruku, because of past unrest between religious and tribal groups. Check the current advice before you go and follow local news while you are there."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b90",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s91",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 2: The Leihitu coast, the old mosque and Fort Amsterdam"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b92",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s93",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "amb-s94",
+          "_type": "span",
+          "marks": [],
+          "text": " Leave early with a car and driver for the north coast of Leihitu. The Wapauwe old mosque in Kaitetu is about an hour by road from Ambon, according to Good News From Indonesia in August 2026, and is believed to date from 1414, which would make it one of the oldest mosques in the country. Dress modestly and ask before you go inside."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b95",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s96",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "amb-s97",
+          "_type": "span",
+          "marks": [],
+          "text": " Walk to Fort Amsterdam at Hila, a short distance from the mosque. Wikipedia records a Portuguese trade lodge on the site from 1512 and a Dutch East India Company blockhouse from 1637, though some sources give a later date for the Dutch building. We found no published entry fee for either site; carry small notes for a donation or a caretaker."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b98",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s99",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "amb-s100",
+          "_type": "span",
+          "marks": [],
+          "text": " Drive back to the city for dinner. Save your energy: tomorrow starts early."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b101",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s102",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "amb-s103",
+          "_type": "span",
+          "marks": [],
+          "text": " a "
+        },
+        {
+          "_key": "amb-s105",
+          "_type": "span",
+          "marks": [
+            "amb-m104"
+          ],
+          "text": "private car and driver in Ambon on Viator"
+        },
+        {
+          "_key": "amb-s106",
+          "_type": "span",
+          "marks": [],
+          "text": " was listed from $85 for up to two people for 12 hours when we checked, with fuel and pickup included and entry tickets and parking not. It is non-refundable, and one of its two reviews says the driver spoke little English, so agree the stops in writing the evening before."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "amb-m104",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "VIATOR_AMBON_DRIVER"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b107",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s108",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "amb-s109",
+          "_type": "span",
+          "marks": [],
+          "text": " this is a long day in a car for two sights. If you only care about one, the mosque is the more unusual of the two."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b110",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s111",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 3: Natsepa, Tulehu and the boat to Saparua"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b112",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s113",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "amb-s114",
+          "_type": "span",
+          "marks": [],
+          "text": " Drive east to Natsepa beach, about 18 km and 30 minutes from the city according to Jawa Pos, which cites an entry ticket of Rp 1,000 per person from the city tourism site; other recent reports give higher prices, so expect a few thousand rupiah. Stop for the rujak fruit salad stalls the beach is known for, then continue to Tulehu harbour, which Jawa Pos puts at 45 minutes to an hour from the city, longer at rush hour."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b115",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s116",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "amb-s117",
+          "_type": "span",
+          "marks": [],
+          "text": " Take a fast boat from Tulehu to Saparua. Antara reported in 2024 that Tulehu's port office had five fast boats serving Haruku, Saparua and Masohi. We found no published fare or timetable, so buy your ticket at the harbour on the day and ask about the return sailing before you leave. On arrival, visit Fort Duurstede, the fort that Pattimura's fighters stormed in May 1817."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b118",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s119",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "amb-s120",
+          "_type": "span",
+          "marks": [],
+          "text": " Eat early in Saparua town and sleep on the island."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b121",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s122",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "amb-s123",
+          "_type": "span",
+          "marks": [],
+          "text": " Saparua, 1 night. Rooms are scarce: when we checked, Booking.com showed no properties in Saparua town itself and one lodge elsewhere on the island. Compare "
+        },
+        {
+          "_key": "amb-s125",
+          "_type": "span",
+          "marks": [
+            "amb-m124"
+          ],
+          "text": "Saparua listings on Booking.com"
+        },
+        {
+          "_key": "amb-s126",
+          "_type": "span",
+          "marks": [],
+          "text": ", and ask your Ambon hotel to phone ahead to a guesthouse if nothing fits."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "amb-m124",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "BOOKING_SAPARUA"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b127",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s128",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "amb-s129",
+          "_type": "span",
+          "marks": [],
+          "text": " do not prepay the Saparua night far ahead. If the boat does not run, you want to lose a deposit, not a full night."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b130",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s131",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "amb-s132",
+          "_type": "span",
+          "marks": [],
+          "text": " fast boats on this route stop when the sea is too high. The transport office in Maluku told Antara in 2024 that it suspends sailings when waves are dangerous. Check the marine forecast for the Ambon and Lease waters on the BMKG website the evening before."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b133",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s134",
+          "_type": "span",
+          "marks": [],
+          "text": "How do you get from Ambon to Saparua?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b135",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s136",
+          "_type": "span",
+          "marks": [],
+          "text": "By sea from Tulehu, on Ambon's east coast. Fast boats run to Saparua and the slower car ferry crosses too, but neither publishes a fare or timetable online that we could find. 12Go showed no trips on the route when we checked. Treat any price you read online as a rough guide."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-t137",
+      "_type": "comparisonTable",
+      "caption": "Ambon to Saparua, the two ways across. Sources are named in each row; check times at Tulehu on the day.",
+      "columns": [
+        "Option",
+        "From",
+        "What we found",
+        "Watch out for"
+      ],
+      "rows": [
+        {
+          "_key": "amb-r138",
+          "cells": [
+            "Fast boat",
+            "Tulehu harbour",
+            "Antara (2024): five fast boats from Tulehu serving Haruku, Saparua and Masohi",
+            "No published fare or timetable; suspended in high waves"
+          ]
+        },
+        {
+          "_key": "amb-r139",
+          "cells": [
+            "Car ferry",
+            "Tulehu",
+            "Wikivoyage: a slow car and passenger ferry to the port near Kulur",
+            "Slower, few sailings, schedule changes"
+          ]
+        },
+        {
+          "_key": "amb-r140",
+          "cells": [
+            "Online booking",
+            "None",
+            "12Go listed 0 trips from Ambon to Saparua in December 2026",
+            "Buy at the harbour"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "amb-b141",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s142",
+          "_type": "span",
+          "marks": [],
+          "text": "What happened at Fort Duurstede?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b143",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s144",
+          "_type": "span",
+          "marks": [],
+          "text": "Fort Duurstede, on Saparua, is where the 1817 uprising led by Thomas Matulessy, known as Pattimura, began: his fighters stormed the Dutch fort in mid May 1817. Wikipedia dates the assault to 15 May, while indonesia.travel and RRI give 16 May. Pattimura is now a national hero, and 15 May is marked as Pattimura Day."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b145",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s146",
+          "_type": "span",
+          "marks": [],
+          "text": "RRI reported in September 2026 that the fort is kept as a heritage site and historical attraction. We found no official opening hours or entry fee, so go in daylight and expect to pay little or nothing. Pattimura's face appeared on the Rp 1,000 note issued from 2000 until 2016, which is a good conversation starter in Saparua town."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b147",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s148",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 4: Ouw pottery, back to Ambon, Pintu Kota at sunset"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b149",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s150",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "amb-s151",
+          "_type": "span",
+          "marks": [],
+          "text": " Visit Ouw, on the east of Saparua, a village known for clay pottery, including the round sempe pots. Wikivoyage calls it the best place on the island to watch potters at work. Then take a late morning boat back to Tulehu."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b152",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s153",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "amb-s154",
+          "_type": "span",
+          "marks": [],
+          "text": " Drive back to the city and rest. If the boat ran late, stop here; the evening is optional."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b155",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s156",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "amb-s157",
+          "_type": "span",
+          "marks": [],
+          "text": " Drive to Pintu Kota on the south coast, about 34 minutes from the city according to indonesia.travel, for the large rock arch that gives the beach its name, the city gate. Go for the late light and leave before dark."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b158",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s159",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "amb-s160",
+          "_type": "span",
+          "marks": [],
+          "text": " if the sea kept you on Saparua, this is the day you lose. Skip Pintu Kota and catch the first boat back."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b161",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s162",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 5: Ambon War Cemetery and fly out"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b163",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s164",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "amb-s165",
+          "_type": "span",
+          "marks": [],
+          "text": " Visit Ambon War Cemetery in Tantui, built on the site of a wartime prisoner of war camp. The Commonwealth War Graves Commission records 1,959 Commonwealth burials of the Second World War there, 357 unidentified. Its gates are open while staff are on site, 08:00 to 17:00 on weekdays, and the main gate stays unlocked after hours."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b166",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s167",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "amb-s168",
+          "_type": "span",
+          "marks": [],
+          "text": " Head to the airport. If you have a few hours before your flight, the Siwalima Museum in Amahusu holds the province's ethnographic and history collections, but its opening hours differ between sources, so phone before you go."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b169",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s170",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "amb-s171",
+          "_type": "span",
+          "marks": [],
+          "text": " leave a long margin between Ambon and any international connection in Jakarta or Makassar. One late flight should not cost you the next one."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b172",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s173",
+          "_type": "span",
+          "marks": [],
+          "text": "What to see in Ambon: distances and fees"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b174",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s175",
+          "_type": "span",
+          "marks": [],
+          "text": "Most Ambon sights cost a few thousand rupiah or nothing at all; the real cost is the car to reach them. The table lists the sights in this plan with the distance from the city and the fee we found, each with its source. Fees are low and change, so carry small notes."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-t176",
+      "_type": "comparisonTable",
+      "caption": "Ambon and Saparua sights in this plan. Fees and distances as published by the named source; check on site.",
+      "columns": [
+        "Sight",
+        "Distance from Ambon city",
+        "Fee found",
+        "Source"
+      ],
+      "rows": [
+        {
+          "_key": "amb-r177",
+          "cells": [
+            "World Peace Gong",
+            "In the centre",
+            "Rp 5,000",
+            "indonesia.travel"
+          ]
+        },
+        {
+          "_key": "amb-r178",
+          "cells": [
+            "Wapauwe old mosque, Kaitetu",
+            "About 1 hour by road",
+            "None published",
+            "Good News From Indonesia, 2026"
+          ]
+        },
+        {
+          "_key": "amb-r179",
+          "cells": [
+            "Natsepa beach",
+            "About 18 km, 30 minutes",
+            "Rp 1,000, parking Rp 2,500, may have risen",
+            "Jawa Pos, citing ambon.go.id"
+          ]
+        },
+        {
+          "_key": "amb-r180",
+          "cells": [
+            "Pintu Kota",
+            "About 14.8 km, 34 minutes",
+            "None published",
+            "indonesia.travel"
+          ]
+        },
+        {
+          "_key": "amb-r181",
+          "cells": [
+            "Liang beach",
+            "About 40 km, 1.5 hours",
+            "Rp 7,000",
+            "indonesia.travel"
+          ]
+        },
+        {
+          "_key": "amb-r182",
+          "cells": [
+            "Ambon War Cemetery",
+            "Tantui, in the city",
+            "Free",
+            "CWGC"
+          ]
+        },
+        {
+          "_key": "amb-r183",
+          "cells": [
+            "Fort Duurstede, Saparua",
+            "Boat from Tulehu",
+            "None published",
+            "RRI, 2026"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "amb-b184",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s185",
+          "_type": "span",
+          "marks": [],
+          "text": "When is the best time to visit Ambon?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b186",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s187",
+          "_type": "span",
+          "marks": [],
+          "text": "Ambon's rainy season runs against the pattern most visitors know from Bali. A BRIN researcher told Antara that rain in Maluku should peak around June, sometimes stretching into July or August. The second half of the year after that peak is the usual window, but confirm the season with BMKG before you book."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b188",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s189",
+          "_type": "span",
+          "marks": [],
+          "text": "Wet months also bring higher seas on the boat legs, so the Saparua crossing is the part of this plan most likely to be affected. If you travel in the rainy months, keep two nights of slack instead of one and treat Saparua as optional."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b190",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s191",
+          "_type": "span",
+          "marks": [],
+          "text": "Can you dive in Ambon Bay?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b192",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s193",
+          "_type": "span",
+          "marks": [],
+          "text": "Yes. Ambon Bay is known for muck diving, slow dives over sand and rubble looking for small, rare animals. Bluewater Dive Travel describes the bay as having an incredible array of rare critters, including Rhinopias and frogfish. If you are certified, add a dive day between Days 4 and 5, which makes the trip six days."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b194",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s195",
+          "_type": "span",
+          "marks": [],
+          "text": "Dive centres around the bay sell boat dives and packages; we did not find a verified 2026 price per dive, so ask several operators. Do not fly within 18 hours of your last dive, which means the dive day cannot be Day 5."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b196",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s197",
+          "_type": "span",
+          "marks": [],
+          "text": "What to book early, and what to keep flexible"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b198",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s199",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Book early:"
+        },
+        {
+          "_key": "amb-s200",
+          "_type": "span",
+          "marks": [],
+          "text": " your flights to and from Ambon, and the Ambon nights either side of Saparua, as refundable rooms."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b201",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s202",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Book early:"
+        },
+        {
+          "_key": "amb-s203",
+          "_type": "span",
+          "marks": [],
+          "text": " a car and driver for Day 2, and ideally Days 3 and 4 as well."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b204",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s205",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Keep flexible:"
+        },
+        {
+          "_key": "amb-s206",
+          "_type": "span",
+          "marks": [],
+          "text": " the Saparua night and the boat in both directions. Buy boat tickets at Tulehu on the day."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b207",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s208",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Keep flexible:"
+        },
+        {
+          "_key": "amb-s209",
+          "_type": "span",
+          "marks": [],
+          "text": " the order of Days 3 and 4. If the sea is rough on Day 3, do Pintu Kota and the museum and try the crossing the next morning."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b210",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s211",
+          "_type": "span",
+          "marks": [],
+          "text": "Mistakes travellers make in Ambon"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b212",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s213",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Treating Ambon as a one-night stopover."
+        },
+        {
+          "_key": "amb-s214",
+          "_type": "span",
+          "marks": [],
+          "text": " You see the airport road and nothing else."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b215",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s216",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking the Saparua boat for the last day."
+        },
+        {
+          "_key": "amb-s217",
+          "_type": "span",
+          "marks": [],
+          "text": " If it does not sail, you miss your flight."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b218",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s219",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Expecting to book everything online."
+        },
+        {
+          "_key": "amb-s220",
+          "_type": "span",
+          "marks": [],
+          "text": " Boats, guides and many guesthouses work by phone and cash."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b221",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s222",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Underestimating the driving."
+        },
+        {
+          "_key": "amb-s223",
+          "_type": "span",
+          "marks": [],
+          "text": " The island looks small, but the roads follow the coast around two bays."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b224",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s225",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Arriving without cash."
+        },
+        {
+          "_key": "amb-s226",
+          "_type": "span",
+          "marks": [],
+          "text": " Carry rupiah for boats, entry fees, donations and food stalls."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b227",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s228",
+          "_type": "span",
+          "marks": [],
+          "text": "What to cut, adapt or upgrade"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b229",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s230",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Cut:"
+        },
+        {
+          "_key": "amb-s231",
+          "_type": "span",
+          "marks": [],
+          "text": " Saparua, if you have only three days or the sea is rough; Ambon's two coasts and the city fill three days."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b232",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s233",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Adapt:"
+        },
+        {
+          "_key": "amb-s234",
+          "_type": "span",
+          "marks": [],
+          "text": " add a beach afternoon at Liang beach, about 40 km from the city according to indonesia.travel, as a short detour beyond Tulehu."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b235",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s236",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Upgrade:"
+        },
+        {
+          "_key": "amb-s237",
+          "_type": "span",
+          "marks": [],
+          "text": " extend to Banda or Kei. Ambon is the gateway to both, and this plan works as the first half of either trip."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b238",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s239",
+          "_type": "span",
+          "marks": [],
+          "text": "Before you build this trip"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b240",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s241",
+          "_type": "span",
+          "marks": [],
+          "text": "Bring enough rupiah for the boats, fees and guesthouse on Saparua, where cards are of little use. Download offline maps of Ambon and Saparua before you land, and keep your driver's number in your phone."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b242",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s243",
+          "_type": "span",
+          "marks": [],
+          "text": "Dress modestly in villages and religious sites; Ambon has large Christian and Muslim communities. Check the UK or your own government's travel advice for Maluku, and the BMKG marine forecast before any boat day."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b244",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s245",
+          "_type": "span",
+          "marks": [],
+          "text": "Final verdict"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b246",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s247",
+          "_type": "span",
+          "marks": [],
+          "text": "Ambon deserves more than the night most travellers give it on the way to Banda or Kei. Five days is enough for the old mosque and Fort Amsterdam, a night on Saparua at Fort Duurstede, Pintu Kota and the war cemetery, without rushing. Book the flights and city nights early, leave the boat loose, and keep one day of slack."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "amb-b248",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s249",
+          "_type": "span",
+          "marks": [],
+          "text": "Related itineraries"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "amb-b250",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "amb-s251",
+          "_type": "span",
+          "marks": [],
+          "text": "Ambon is the gateway for the "
+        },
+        {
+          "_key": "amb-s253",
+          "_type": "span",
+          "marks": [
+            "amb-m252"
+          ],
+          "text": "9-day Banda Islands spice route"
+        },
+        {
+          "_key": "amb-s254",
+          "_type": "span",
+          "marks": [],
+          "text": " and the "
+        },
+        {
+          "_key": "amb-s256",
+          "_type": "span",
+          "marks": [
+            "amb-m255"
+          ],
+          "text": "7-day Kei Islands beach trip"
+        },
+        {
+          "_key": "amb-s257",
+          "_type": "span",
+          "marks": [],
+          "text": ". For more of Maluku, see "
+        },
+        {
+          "_key": "amb-s259",
+          "_type": "span",
+          "marks": [
+            "amb-m258"
+          ],
+          "text": "Ternate and Tidore in 7 days"
+        },
+        {
+          "_key": "amb-s260",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "amb-m252",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/9-days-banda-islands-spice-route"
+        },
+        {
+          "_key": "amb-m255",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/7-days-kei-islands-maluku-beaches"
+        },
+        {
+          "_key": "amb-m258",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/7-days-ternate-tidore-volcano-sultanates"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "contentStatus": "live",
+  "destinationPrimary": "wild_indonesia",
+  "experienceTags": [
+    "colonial_architecture",
+    "island_day_trip",
+    "private_drivers",
+    "local_villages",
+    "beach_sunset",
+    "maluku"
+  ],
+  "faq": [
+    {
+      "_key": "amb-f261",
+      "answer": "Three days covers Ambon city, the north coast at Hila and Kaitetu, and Pintu Kota. Five days lets you add a night on Saparua for Fort Duurstede and the pottery village of Ouw, with a spare day for the boat. One night, as a stopover, shows you very little.",
+      "question": "How many days do you need in Ambon?"
+    },
+    {
+      "_key": "amb-f262",
+      "answer": "Drive to Tulehu harbour on Ambon's east coast, 45 minutes to an hour from the city according to Jawa Pos, longer at rush hour, and take a fast boat. We found no published fare or timetable and 12Go listed no trips, so buy tickets at the harbour on the day.",
+      "question": "How do you get from Ambon to Saparua?"
+    },
+    {
+      "_key": "amb-f263",
+      "answer": "Ambon's 1999 to 2002 conflict ended with the Malino II agreement in 2002, and the World Peace Gong in the city was built as a symbol of peace. The UK government still advises particular care on Ambon Island and Haruku, so check current travel advice and local news before and during your trip.",
+      "question": "Is Ambon safe for tourists?"
+    },
+    {
+      "_key": "amb-f264",
+      "answer": "The Wapauwe old mosque in Kaitetu, on Ambon's north coast, is believed to date from 1414, according to Good News From Indonesia and Wikipedia. The date comes from local tradition, so treat it as believed rather than proven. It is about an hour's drive from Ambon city.",
+      "question": "How old is the Wapauwe mosque?"
+    },
+    {
+      "_key": "amb-f265",
+      "answer": "Avoid the middle of the year. A BRIN researcher told Antara that rain in Maluku peaks around June and can run into July or August, the reverse of Bali. Plan for the months after that peak and check the BMKG forecast before booking boats.",
+      "question": "What is the best time to visit Ambon?"
+    },
+    {
+      "_key": "amb-f266",
+      "answer": "Yes. RRI reported in 2026 that the fort is kept as a heritage site and historical attraction. Pattimura's fighters stormed it in May 1817. We found no official opening hours or fee, so visit in daylight and carry small notes.",
+      "question": "Can you visit Fort Duurstede on Saparua?"
+    }
+  ],
+  "focusKeyword": "Ambon itinerary",
+  "heroImage": {
+    "_type": "image",
+    "alt": "Sunset over Natsepa beach on Ambon island, Maluku, with wet sand reflecting the light and hills behind the shore",
+    "asset": {
+      "_ref": "image-1c24dcbc48f9b5db7bb5eda948a87565f5d9004d-3840x2560-jpg",
+      "_type": "reference"
+    },
+    "credit": "Photo: Sitanalarenny, CC BY-SA 4.0, via Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Natsepa_beach_sunset.jpg"
+  },
+  "intro": "Ambon is where most travellers change planes for Banda or Kei, and almost nobody stays. This five-day plan does: the old mosque at Kaitetu and Fort Amsterdam on the north coast, a night on Saparua for Fort Duurstede and the potters of Ouw, Pintu Kota's rock arch and the Commonwealth war cemetery, with the weather-dependent boat placed where a cancellation cannot cost you your flight.",
+  "logisticsComplexity": "moderate",
+  "metaDescription": "A 5-day Ambon itinerary: Wapauwe mosque, Fort Amsterdam, a night on Saparua for Fort Duurstede, Pintu Kota, the war cemetery, boats and fees.",
+  "metaTitle": "Ambon Itinerary: 5 Days in Ambon and Saparua",
+  "primaryAffiliatePartner": "12go",
+  "route": "Ambon city (3 nights), a day on the Leihitu coast for Kaitetu and Hila, Natsepa and Tulehu, a fast boat to Saparua (1 night) for Fort Duurstede and Ouw, back to Ambon for Pintu Kota and the war cemetery",
+  "routeSummary": "Ambon → Hila → Tulehu → Saparua → Ambon",
+  "secondaryAffiliatePartners": [
+    "viator",
+    "booking",
+    "airalo"
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "5-days-ambon-saparua-lease-islands"
+  },
+  "title": "5 Days in Ambon and Saparua: Forts, an Old Mosque and the Lease Islands",
+  "travelStylePrimary": "culture_temples",
+  "travelStyleSecondary": [
+    "remote_offbeat"
+  ],
+  "travellerTypes": [
+    "repeat_travellers",
+    "couples",
+    "solo_travellers"
+  ],
+  "tripLengthBucket": "short_escape",
+  "tripLengthDays": 5,
+  "vibe": "balanced"
+}
