@@ -19,7 +19,13 @@ const env = Object.fromEntries(
     .filter((l) => l.includes("=") && !l.trim().startsWith("#"))
     .map((l) => {
       const i = l.indexOf("=");
-      return [l.slice(0, i).trim(), l.slice(i + 1).trim().replace(/^["']|["']$/g, "")];
+      return [
+        l.slice(0, i).trim(),
+        l
+          .slice(i + 1)
+          .trim()
+          .replace(/^["']|["']$/g, ""),
+      ];
     }),
 );
 const TOKEN = env.SANITY_API_WRITE_TOKEN;
@@ -36,7 +42,9 @@ const SPANS = [
 
 async function read() {
   const q = encodeURIComponent(`*[_id=="${DOC}"][0]{body}`);
-  const r = await fetch(`${BASE}/query/production?query=${q}`, { headers: { Authorization: `Bearer ${TOKEN}` } });
+  const r = await fetch(`${BASE}/query/production?query=${q}`, {
+    headers: { Authorization: `Bearer ${TOKEN}` },
+  });
   return (await r.json()).result;
 }
 
