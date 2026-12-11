@@ -1,0 +1,1866 @@
+{
+  "_id": "itinerary-4-days-malang-batu-tumpak-sewu",
+  "_type": "article",
+  "affiliateLinks": [
+    {
+      "_key": "mlg-aff0",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://airalo.tpx.lu/ywUnFTCe",
+      "anchorText": "Indonesia eSIM with Airalo",
+      "experienceCategory": "esim_connectivity",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "airalo",
+      "placeholderId": "AIRALO_INDONESIA",
+      "publicUrl": "https://www.airalo.com/indonesia-esim"
+    },
+    {
+      "_key": "mlg-aff1",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/jakarta/malang?z=16022946",
+      "anchorText": "Jakarta to Malang flights and trains on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_JAKARTA_MALANG",
+      "publicUrl": "https://12go.asia/en/travel/jakarta/malang"
+    },
+    {
+      "_key": "mlg-aff2",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/surabaya/malang?z=16022946",
+      "anchorText": "Surabaya to Malang trains and buses on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_SURABAYA_MALANG",
+      "publicUrl": "https://12go.asia/en/travel/surabaya/malang"
+    },
+    {
+      "_key": "mlg-aff3",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.viator.com/tours/Malang/Exploring-the-magnificent-Tumpak-Sewu-Waterfall-1-day-Tour/d50503-436814P2?pid=P00303362&mcid=42383&medium=link&campaign=tumpak-sewu",
+      "anchorText": "private Tumpak Sewu day trip from Malang on Viator",
+      "experienceCategory": "tour",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "viator",
+      "placeholderId": "VIATOR_TUMPAK_SEWU",
+      "publicUrl": "https://www.viator.com/tours/Malang/Exploring-the-magnificent-Tumpak-Sewu-Waterfall-1-day-Tour/d50503-436814P2"
+    },
+    {
+      "_key": "mlg-aff4",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://klook.tpx.lu/QYeSR2G9?u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F33373-tumpak-sewu-waterfall-trekking-experience-malang%2F",
+      "anchorText": "Tumpak Sewu and Goa Tetes trek from Malang on Klook",
+      "experienceCategory": "tour",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "klook",
+      "placeholderId": "KLOOK_TUMPAK_SEWU",
+      "publicUrl": "https://www.klook.com/en-US/activity/33373-tumpak-sewu-waterfall-trekking-experience-malang/"
+    },
+    {
+      "_key": "mlg-aff5",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Malang%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "anchorText": "Malang hotels on Booking.com",
+      "experienceCategory": "hotel",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "booking",
+      "placeholderId": "BOOKING_MALANG",
+      "publicUrl": "https://www.booking.com/searchresults.html?ss=Malang%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1"
+    },
+    {
+      "_key": "mlg-aff6",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Batu%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "anchorText": "Batu hotels on Booking.com",
+      "experienceCategory": "hotel",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "booking",
+      "placeholderId": "BOOKING_BATU",
+      "publicUrl": "https://www.booking.com/searchresults.html?ss=Batu%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1"
+    }
+  ],
+  "articleCommercialTier": "standard",
+  "articleCreatedDate": "2026-12-11T04:15:59.000Z",
+  "author": {
+    "_ref": "author-editorial-team",
+    "_type": "reference"
+  },
+  "bestSeason": "Dry season, roughly May to October; Tumpak Sewu base trek riskier in the rains",
+  "body": [
+    {
+      "_key": "mlg-b1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s2",
+          "_type": "span",
+          "marks": [],
+          "text": "Is Malang worth visiting without Bromo?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s4",
+          "_type": "span",
+          "marks": [],
+          "text": "Yes. Malang and Batu work as a short trip of their own: a cool, walkable Dutch-era city, a 13th-century royal temple, highland Batu with its orchards and ridge-top views, and Tumpak Sewu, the curtain waterfall that most visitors to East Java only see on someone else's phone. Bromo is an add-on here, not the reason to come."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s6",
+          "_type": "span",
+          "marks": [],
+          "text": "Most itineraries treat Malang as a bed between the train and a midnight Bromo jeep. That wastes the region. The real tension in this plan is Tumpak Sewu itself: it is the highlight, it is a long day trip, and in the rainy months the river below it can flood with volcanic mud from Mount Semeru. The route puts it on Day 2, with a spare morning later in the trip, and tells you plainly when not to go down."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s8",
+          "_type": "span",
+          "marks": [],
+          "text": "Who this trip is for, and who it is not"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s10",
+          "_type": "span",
+          "marks": [],
+          "text": "This route suits couples, friends and solo travellers who are fit enough for steep, wet stairs, like a mix of nature and history, and want four days in Java without overnight transfers. It does not suit young children, anyone with bad knees or vertigo, travellers who want beaches, or anyone unwilling to change plans around the weather."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b11",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s12",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Good fit:"
+        },
+        {
+          "_key": "mlg-s13",
+          "_type": "span",
+          "marks": [],
+          "text": " travellers coming from Yogyakarta or Surabaya with four spare days, photographers, repeat visitors to Java who have already done Bromo."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b14",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s15",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Poor fit:"
+        },
+        {
+          "_key": "mlg-s16",
+          "_type": "span",
+          "marks": [],
+          "text": " families with small children (our family version of this region is linked at the end), and travellers on a tight timetable in the wettest months, when Tumpak Sewu can close at short notice."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b17",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s18",
+          "_type": "span",
+          "marks": [],
+          "text": "Trip at a glance"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b19",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s20",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Duration:"
+        },
+        {
+          "_key": "mlg-s21",
+          "_type": "span",
+          "marks": [],
+          "text": " 4 days, 3 nights: 2 in Malang, 1 in Batu."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b22",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s23",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Route:"
+        },
+        {
+          "_key": "mlg-s24",
+          "_type": "span",
+          "marks": [],
+          "text": " Malang city, a day trip south to Tumpak Sewu, Candi Singosari north of Malang, up to Batu for Gunung Banyak and Selecta, Coban Rondo on the last morning, then out from Malang or Surabaya."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b25",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s26",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Pace:"
+        },
+        {
+          "_key": "mlg-s27",
+          "_type": "span",
+          "marks": [],
+          "text": " active on Day 2, easy on the other days."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b28",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s29",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_key": "mlg-s30",
+          "_type": "span",
+          "marks": [],
+          "text": " couples, friends, solo travellers."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b31",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s32",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Budget:"
+        },
+        {
+          "_key": "mlg-s33",
+          "_type": "span",
+          "marks": [],
+          "text": " moderate. The Tumpak Sewu day with car and guide is the main cost; entry fees in Malang and Batu are low."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b34",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s35",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Logistics:"
+        },
+        {
+          "_key": "mlg-s36",
+          "_type": "span",
+          "marks": [],
+          "text": " easy, apart from Tumpak Sewu, which depends on the river."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-t37",
+      "_type": "comparisonTable",
+      "caption": "Malang, Batu and Tumpak Sewu in four days at a glance. Travel times are working estimates and depend on traffic.",
+      "columns": [
+        "Day",
+        "Main thing",
+        "Base",
+        "Travel"
+      ],
+      "rows": [
+        {
+          "_key": "mlg-r38",
+          "cells": [
+            "1",
+            "Arrive, Jalan Ijen, Kampung Warna-Warni Jodipan, Toko Oen",
+            "Malang",
+            "Flight or train to Malang"
+          ]
+        },
+        {
+          "_key": "mlg-r39",
+          "cells": [
+            "2",
+            "Tumpak Sewu waterfall and Goa Tetes",
+            "Malang",
+            "Car or tour, about 7 to 9 hours door to door"
+          ]
+        },
+        {
+          "_key": "mlg-r40",
+          "cells": [
+            "3",
+            "Candi Singosari, then Batu: Selecta and Gunung Banyak at sunset",
+            "Batu",
+            "Short drives"
+          ]
+        },
+        {
+          "_key": "mlg-r41",
+          "cells": [
+            "4",
+            "Coban Rondo early, then leave",
+            "None",
+            "Down to Malang or Surabaya"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "mlg-b42",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s43",
+          "_type": "span",
+          "marks": [],
+          "text": "Why this route makes sense"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b44",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s45",
+          "_type": "span",
+          "marks": [],
+          "text": "Tumpak Sewu goes on Day 2 because it is the one part of the trip that can fail. If the river is closed or the morning is pouring, you swap it with Day 3 and try again; Singosari and Batu work in any weather. Putting the waterfall on the last day would leave no second chance."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b46",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s47",
+          "_type": "span",
+          "marks": [],
+          "text": "Malang comes first and Batu last because Batu sits above Malang on the road west, and Coban Rondo, the easier waterfall, is beyond Batu on the same side. Singosari, about 10 kilometres north of the city according to Wikipedia, slots in on the morning you move up to Batu, so nothing is driven twice."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b48",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s49",
+          "_type": "span",
+          "marks": [],
+          "text": "How do you get to Malang?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b50",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s51",
+          "_type": "span",
+          "marks": [],
+          "text": "Fly to Malang's Abdul Rachman Saleh Airport from Jakarta, or come by train or bus from Surabaya. When we checked in December 2026, 12Go listed 169 departures a day between Jakarta and Malang across flights, trains and buses, and 142 options on a sample day from Surabaya, the fastest about 1 hour 30 minutes."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b52",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s53",
+          "_type": "span",
+          "marks": [],
+          "text": "Compare "
+        },
+        {
+          "_key": "mlg-s55",
+          "_type": "span",
+          "marks": [
+            "mlg-m54"
+          ],
+          "text": "Jakarta to Malang flights and trains on 12Go"
+        },
+        {
+          "_key": "mlg-s56",
+          "_type": "span",
+          "marks": [],
+          "text": ", or "
+        },
+        {
+          "_key": "mlg-s58",
+          "_type": "span",
+          "marks": [
+            "mlg-m57"
+          ],
+          "text": "Surabaya to Malang trains and buses on 12Go"
+        },
+        {
+          "_key": "mlg-s59",
+          "_type": "span",
+          "marks": [],
+          "text": " if you land in Surabaya from abroad or from Bali. From Yogyakarta, the train east to Malang takes roughly six to nine hours depending on the service, as a working estimate, so pick a daytime departure."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "mlg-m54",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_JAKARTA_MALANG"
+        },
+        {
+          "_key": "mlg-m57",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_SURABAYA_MALANG"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b60",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s61",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 1: Arrive in Malang, Jalan Ijen and the painted village"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b62",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s63",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "mlg-s64",
+          "_type": "span",
+          "marks": [],
+          "text": " Arrive in Malang. Set up an "
+        },
+        {
+          "_key": "mlg-s66",
+          "_type": "span",
+          "marks": [
+            "mlg-m65"
+          ],
+          "text": "Indonesia eSIM with Airalo"
+        },
+        {
+          "_key": "mlg-s67",
+          "_type": "span",
+          "marks": [],
+          "text": " before you fly, because drivers and guesthouses confirm everything on WhatsApp."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "mlg-m65",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "AIRALO_INDONESIA"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b68",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s69",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "mlg-s70",
+          "_type": "span",
+          "marks": [],
+          "text": " Walk Jalan Ijen, the boulevard of Dutch-era villas west of the centre, then the Alun-Alun Tugu, the round square in front of the city hall. In the late afternoon, cross to Kampung Warna-Warni Jodipan, the riverside neighbourhood where every house is painted in bright colours. Detik listed the entry at Rp 5,000 in 2024; a 2026 report gave Rp 5,000 to 10,000, so carry small notes."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b71",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s72",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "mlg-s73",
+          "_type": "span",
+          "marks": [],
+          "text": " Dinner at Toko Oen on Jalan Basuki Rahmat, a restaurant and ice cream parlour open since 1930 according to TIMES Indonesia. Early night: tomorrow starts before dawn."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b74",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s75",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "mlg-s76",
+          "_type": "span",
+          "marks": [],
+          "text": " Malang, 2 nights. Compare "
+        },
+        {
+          "_key": "mlg-s78",
+          "_type": "span",
+          "marks": [
+            "mlg-m77"
+          ],
+          "text": "Malang hotels on Booking.com"
+        },
+        {
+          "_key": "mlg-s79",
+          "_type": "span",
+          "marks": [],
+          "text": " and stay near the Alun-Alun Tugu or Jalan Ijen, which are the most walkable areas."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "mlg-m77",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "BOOKING_MALANG"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b80",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s81",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "mlg-s82",
+          "_type": "span",
+          "marks": [],
+          "text": " book the Tumpak Sewu car or tour for Day 2 before you arrive, but only with an operator that will move the date if the waterfall is closed."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b83",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s84",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "mlg-s85",
+          "_type": "span",
+          "marks": [],
+          "text": " if you are coming from Yogyakarta on a long train, skip the afternoon walk and keep only Toko Oen."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b86",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s87",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 2: Tumpak Sewu and Goa Tetes"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b88",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s89",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "mlg-s90",
+          "_type": "span",
+          "marks": [],
+          "text": " Leave Malang around 6 a.m. for Tumpak Sewu, in Lumajang Regency. Start at the panorama viewpoint at the top, where the water falls in a wide curtain into a green amphitheatre. Kompas puts the height at about 120 metres, fed by seepage from the cliffs and the Glidik river on the slopes of Semeru."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b91",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s92",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "mlg-s93",
+          "_type": "span",
+          "marks": [],
+          "text": " If the guides say the river is safe, go down to the base. The way down is steep stairs, wet rock and river crossings; Klook's listings advise shoes with grip that can get wet. Goa Tetes, a dripping cave nearby, is usually combined with the base trek on tours. Kompas reported in November 2026 that visitors must start down by 14:00; after that a guide is compulsory, at Rp 200,000 for a group of up to five."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b94",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s95",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "mlg-s96",
+          "_type": "span",
+          "marks": [],
+          "text": " Drive back to Malang, tired and muddy. Dinner close to the hotel."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b97",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s98",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "mlg-s99",
+          "_type": "span",
+          "marks": [],
+          "text": " a "
+        },
+        {
+          "_key": "mlg-s101",
+          "_type": "span",
+          "marks": [
+            "mlg-m100"
+          ],
+          "text": "private Tumpak Sewu day trip from Malang on Viator"
+        },
+        {
+          "_key": "mlg-s102",
+          "_type": "span",
+          "marks": [],
+          "text": " runs about 7 to 9 hours with hotel pickup, and was bookable when we checked in December 2026. A "
+        },
+        {
+          "_key": "mlg-s104",
+          "_type": "span",
+          "marks": [
+            "mlg-m103"
+          ],
+          "text": "Tumpak Sewu and Goa Tetes trek from Malang on Klook"
+        },
+        {
+          "_key": "mlg-s105",
+          "_type": "span",
+          "marks": [],
+          "text": " is a private group trek with hotel pickup. Ask either one what happens to your booking if the river is closed."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "mlg-m100",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "VIATOR_TUMPAK_SEWU"
+        },
+        {
+          "_key": "mlg-m103",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "KLOOK_TUMPAK_SEWU"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b106",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s107",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "mlg-s108",
+          "_type": "span",
+          "marks": [],
+          "text": " if it rained hard on Semeru overnight, stay at the viewpoint. On 2 November 2026, Koran Jakarta reported that lahar, a flood of volcanic mud, swept the Tumpak Sewu area after a night of heavy rain on the mountain, and visitors were told to stay out of the river."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b109",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s110",
+          "_type": "span",
+          "marks": [],
+          "text": "Is Tumpak Sewu safe to visit?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b111",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s112",
+          "_type": "span",
+          "marks": [],
+          "text": "The viewpoint at the top is the safe part. The risk is the river at the base, where lahar can arrive from heavy rain on Semeru's upper slopes even when it is sunny at the waterfall. Koran Jakarta recalled that in January 2024, about twenty guides had to evacuate visitors trapped below the falls by one."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b113",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s114",
+          "_type": "span",
+          "marks": [],
+          "text": "Mount Semeru was still at Level III, Siaga, after an eruption on 10 December 2026, according to Kompas, which reported that PVMBG asks people to stay out of the south-east sector along the Besuk Kobokan river, up to 13 kilometres from the summit. Kompas describes Tumpak Sewu as fed by the Glidik, not the Besuk Kobokan, but local officials warn that ash left on the slopes can become lahar in any river that rises on Semeru. In practice: go in the morning, go down only when the guides at the ticket booth agree, leave the river bed the moment they call you out, and check current news before you set off."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b115",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s116",
+          "_type": "span",
+          "marks": [],
+          "text": "Tumpak Sewu or Coban Rondo: which waterfall should you choose?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b117",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s118",
+          "_type": "span",
+          "marks": [],
+          "text": "Choose Tumpak Sewu if you want the bigger sight and can manage a hard descent; choose Coban Rondo if you want an easy walk, a shorter drive or a rainy-season backup. This plan does both: Tumpak Sewu on Day 2 and Coban Rondo, which is beyond Batu on the same side as your last night, on Day 4."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-t119",
+      "_type": "comparisonTable",
+      "caption": "Tumpak Sewu and Coban Rondo compared. Fees as published by the named source in 2026; check at the gate.",
+      "columns": [
+        "",
+        "Tumpak Sewu",
+        "Coban Rondo"
+      ],
+      "rows": [
+        {
+          "_key": "mlg-r120",
+          "cells": [
+            "Height",
+            "About 120 m (Kompas)",
+            "About 84 m (Tribun Travel)"
+          ]
+        },
+        {
+          "_key": "mlg-r121",
+          "cells": [
+            "Entry fee",
+            "Rp 100,000 foreign visitors, Rp 20,000 Indonesians (Kompas, November 2026)",
+            "About Rp 35,000 weekdays, Rp 40,000 weekends, domestic price (Tribun Travel, 2026)"
+          ]
+        },
+        {
+          "_key": "mlg-r122",
+          "cells": [
+            "Opening hours",
+            "06:00 to 17:00, start down by 14:00 (Kompas)",
+            "08:00 to 16:00 (Berita Jawa Timur)"
+          ]
+        },
+        {
+          "_key": "mlg-r123",
+          "cells": [
+            "Effort",
+            "Steep stairs, wet rock, river crossings",
+            "Short walk from the car park"
+          ]
+        },
+        {
+          "_key": "mlg-r124",
+          "cells": [
+            "From",
+            "A day trip from Malang, about 7 to 9 hours on tours",
+            "West of Batu, an easy morning from Batu"
+          ]
+        },
+        {
+          "_key": "mlg-r125",
+          "cells": [
+            "Weather risk",
+            "Lahar from Semeru after heavy rain",
+            "Cloud and mist in the afternoon"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "mlg-b126",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s127",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 3: Candi Singosari, then up to Batu"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b128",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s129",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "mlg-s130",
+          "_type": "span",
+          "marks": [],
+          "text": " Check out and drive about 10 kilometres north to Candi Singosari. Wikipedia describes it as a 13th-century syncretic Buddhist temple and the funerary temple of King Kertanagara, the last king of Singhasari, killed in 1292; the unfinished carving over its doorway is still visible. An older 2022 report gave the entry as Rp 5,000 and the hours as 08:00 to 16:00, so check on site."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b131",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s132",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "mlg-s133",
+          "_type": "span",
+          "marks": [],
+          "text": " Drive west to Batu and walk Selecta, a flower garden and spring-fed pool that the Dutch built in 1920 according to Wonderful Indonesia, open 07:00 to 17:00. If you prefer fruit to flowers, the villages of Tulungrejo and Punten offer pick-your-own apples with an orchard guide."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b134",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s135",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "mlg-s136",
+          "_type": "span",
+          "marks": [],
+          "text": " Go up Gunung Banyak, the ridge above Batu, for sunset at Taman Langit, about 1,315 metres up, Rp 15,000 per person according to Berita Jawa Timur. The paragliding launch is next to it: Detik Jatim listed entry at Rp 10,000 on weekdays and Rp 15,000 at weekends, with tandem flights priced separately at the site. Finish with street food on the Alun-Alun Batu."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b137",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s138",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "mlg-s139",
+          "_type": "span",
+          "marks": [],
+          "text": " Batu, 1 night. Compare "
+        },
+        {
+          "_key": "mlg-s141",
+          "_type": "span",
+          "marks": [
+            "mlg-m140"
+          ],
+          "text": "Batu hotels on Booking.com"
+        },
+        {
+          "_key": "mlg-s142",
+          "_type": "span",
+          "marks": [],
+          "text": "; evenings are cool, so a room with hot water matters more than a pool."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "mlg-m140",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "BOOKING_BATU"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b143",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s144",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "mlg-s145",
+          "_type": "span",
+          "marks": [],
+          "text": " do not book a tandem flight in advance. Wind and cloud decide whether anyone flies, and you can only judge that on the ridge."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b146",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s147",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "mlg-s148",
+          "_type": "span",
+          "marks": [],
+          "text": " Batu fills with domestic visitors at weekends and in school holidays, and the roads in and out jam. Do Batu on a weekday if you can."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b149",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s150",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 4: Coban Rondo, then leave"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b151",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s152",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "mlg-s153",
+          "_type": "span",
+          "marks": [],
+          "text": " Go to Coban Rondo when it opens at 08:00, before the afternoon cloud. It is a short walk from the car park to the falls, with forest around it."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b154",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s155",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "mlg-s156",
+          "_type": "span",
+          "marks": [],
+          "text": " Drive down to Malang airport, or on to Surabaya for international flights and Bali. The family version of this region allows two and a half to three hours by road from Batu to Surabaya, more on Friday afternoons."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b157",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s158",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "mlg-s159",
+          "_type": "span",
+          "marks": [],
+          "text": " if you lost Day 2 to rain, use this morning for a second try at Tumpak Sewu instead, and leave Coban Rondo out."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b160",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s161",
+          "_type": "span",
+          "marks": [],
+          "text": "What does Tumpak Sewu cost?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b162",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s163",
+          "_type": "span",
+          "marks": [],
+          "text": "For a foreign visitor, the gate costs Rp 100,000 per person, paid once at the upper ticket booth, according to Kompas in November 2026. A guide is compulsory only if you start down after 14:00, at Rp 200,000 per group. The bigger cost is the car from Malang, which most visitors book as a day tour."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b164",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s165",
+          "_type": "span",
+          "marks": [],
+          "text": "Kompas also reported that visitors no longer pay a second fee at the river bed, which was a long-standing complaint. Other 2026 sources still quote Rp 20,000 or Rp 50,000 for foreigners; the Kompas figure is the newest we found, so budget for it and treat anything lower as a bonus."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b166",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s167",
+          "_type": "span",
+          "marks": [],
+          "text": "What to book early, and what to keep flexible"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b168",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s169",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Book early:"
+        },
+        {
+          "_key": "mlg-s170",
+          "_type": "span",
+          "marks": [],
+          "text": " your flight or train into Malang, the Malang hotel, and the Tumpak Sewu tour or driver, with a free date change."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b171",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s172",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Book early:"
+        },
+        {
+          "_key": "mlg-s173",
+          "_type": "span",
+          "marks": [],
+          "text": " the Batu night if your dates include a weekend, late December or Indonesian school holidays."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b174",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s175",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Keep flexible:"
+        },
+        {
+          "_key": "mlg-s176",
+          "_type": "span",
+          "marks": [],
+          "text": " the order of Days 2 and 3, so you can move the waterfall around the weather."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b177",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s178",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Keep flexible:"
+        },
+        {
+          "_key": "mlg-s179",
+          "_type": "span",
+          "marks": [],
+          "text": " the paragliding. Decide on the ridge, not online."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b180",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s181",
+          "_type": "span",
+          "marks": [],
+          "text": "Mistakes travellers make in Malang and Batu"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b182",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s183",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Doing Tumpak Sewu as a day trip from Surabaya or Bromo."
+        },
+        {
+          "_key": "mlg-s184",
+          "_type": "span",
+          "marks": [],
+          "text": " It turns a long day into an exhausting one, and leaves no time for the base trek."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b185",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s186",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Going down after rain on the mountain."
+        },
+        {
+          "_key": "mlg-s187",
+          "_type": "span",
+          "marks": [],
+          "text": " Sunshine at the waterfall says nothing about the weather on Semeru."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b188",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s189",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Starting late."
+        },
+        {
+          "_key": "mlg-s190",
+          "_type": "span",
+          "marks": [],
+          "text": " After 14:00 you need a guide, and the light at the base is gone sooner than you expect."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b191",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s192",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Spending a whole day in Batu's theme parks."
+        },
+        {
+          "_key": "mlg-s193",
+          "_type": "span",
+          "marks": [],
+          "text": " Unless you love them, Gunung Banyak and an orchard give you more of the place."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b194",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s195",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Packing only for the heat."
+        },
+        {
+          "_key": "mlg-s196",
+          "_type": "span",
+          "marks": [],
+          "text": " Batu evenings are cool, and you will be wet after Tumpak Sewu."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b197",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s198",
+          "_type": "span",
+          "marks": [],
+          "text": "What to cut, adapt or upgrade"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b199",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s200",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Cut:"
+        },
+        {
+          "_key": "mlg-s201",
+          "_type": "span",
+          "marks": [],
+          "text": " with three days, drop Batu and do Coban Rondo as a morning trip from Malang on Day 3."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b202",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s203",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Adapt:"
+        },
+        {
+          "_key": "mlg-s204",
+          "_type": "span",
+          "marks": [],
+          "text": " in the wettest months, treat Tumpak Sewu as viewpoint only, and give the time to Coban Rondo and Singosari."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b205",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s206",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Upgrade:"
+        },
+        {
+          "_key": "mlg-s207",
+          "_type": "span",
+          "marks": [],
+          "text": " add Bromo. A fifth day turns this into a full East Java trip; the "
+        },
+        {
+          "_key": "mlg-s209",
+          "_type": "span",
+          "marks": [
+            "mlg-m208"
+          ],
+          "text": "4-day Bromo and Ijen volcano crossing"
+        },
+        {
+          "_key": "mlg-s210",
+          "_type": "span",
+          "marks": [],
+          "text": " continues east from the same region."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "mlg-m208",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/4-days-bromo-ijen-volcano-crossing"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b211",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s212",
+          "_type": "span",
+          "marks": [],
+          "text": "Before you build this trip"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b213",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s214",
+          "_type": "span",
+          "marks": [],
+          "text": "Pack shoes with grip that can get wet, a dry bag for your phone, a light rain jacket and a warm layer for Batu. Carry rupiah in small notes for entry fees, parking and food stalls, since many small sites are cash only."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b215",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s216",
+          "_type": "span",
+          "marks": [],
+          "text": "Check the Semeru alert level and any Tumpak Sewu closure in Indonesian news the evening before Day 2, and ask your driver or tour operator to confirm that the base trek is open."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b217",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s218",
+          "_type": "span",
+          "marks": [],
+          "text": "Final verdict"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b219",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s220",
+          "_type": "span",
+          "marks": [],
+          "text": "Malang and Batu deserve four days of their own, not a night before Bromo. Tumpak Sewu is the reason to come and the part most likely to go wrong, so give it an early start, a second chance, and the humility to stay at the top when the river is up. Around it, Singosari, the Batu ridge and Coban Rondo make an easy, varied trip."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "mlg-b221",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s222",
+          "_type": "span",
+          "marks": [],
+          "text": "Related itineraries"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "mlg-b223",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mlg-s224",
+          "_type": "span",
+          "marks": [],
+          "text": "Travelling with children? See our "
+        },
+        {
+          "_key": "mlg-s226",
+          "_type": "span",
+          "marks": [
+            "mlg-m225"
+          ],
+          "text": "7-day East Java itinerary with kids in Malang, Batu and Bromo"
+        },
+        {
+          "_key": "mlg-s227",
+          "_type": "span",
+          "marks": [],
+          "text": ". For the classic volcano route, see "
+        },
+        {
+          "_key": "mlg-s229",
+          "_type": "span",
+          "marks": [
+            "mlg-m228"
+          ],
+          "text": "5 days in Yogyakarta and Bromo"
+        },
+        {
+          "_key": "mlg-s230",
+          "_type": "span",
+          "marks": [],
+          "text": " and the "
+        },
+        {
+          "_key": "mlg-s232",
+          "_type": "span",
+          "marks": [
+            "mlg-m231"
+          ],
+          "text": "4-day Bromo and Ijen volcano crossing"
+        },
+        {
+          "_key": "mlg-s233",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "mlg-m225",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/7-days-east-java-malang-batu-bromo-with-kids"
+        },
+        {
+          "_key": "mlg-m228",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/5-days-yogyakarta-bromo"
+        },
+        {
+          "_key": "mlg-m231",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/4-days-bromo-ijen-volcano-crossing"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "contentStatus": "live",
+  "destinationPrimary": "java",
+  "experienceTags": [
+    "waterfalls",
+    "temples",
+    "colonial_architecture",
+    "highlands",
+    "private_drivers",
+    "paragliding"
+  ],
+  "faq": [
+    {
+      "_key": "mlg-f234",
+      "answer": "Four days, as in this plan, covers Malang, a full day at Tumpak Sewu, Candi Singosari, the Batu highlands and Coban Rondo, with a spare morning if rain moves the waterfall. Three days works if you drop Batu. Add a fifth day for Bromo.",
+      "question": "How many days do you need in Malang and Batu?"
+    },
+    {
+      "_key": "mlg-f235",
+      "answer": "Kompas reported in November 2026 that foreign visitors pay Rp 100,000 and Indonesians Rp 20,000, paid once at the upper ticket booth. Visitors who start down to the base after 14:00 must hire a guide at Rp 200,000 for up to five people. Fees change, so check at the gate.",
+      "question": "How much is the Tumpak Sewu entrance fee for foreigners?"
+    },
+    {
+      "_key": "mlg-f236",
+      "answer": "Yes, but plan for the viewpoint only. Heavy rain on Mount Semeru can send lahar, volcanic mud, down the river below the falls, and after one on 2 November 2026 visitors were told to stay out of the river, according to Koran Jakarta. Go in the morning and only go down when the guides allow it.",
+      "question": "Can you visit Tumpak Sewu in the rainy season?"
+    },
+    {
+      "_key": "mlg-f237",
+      "answer": "Day tours from Malang listed on Viator run about 7 to 9 hours door to door, including the viewpoint, the base trek and Goa Tetes. Leave Malang by about 6 a.m. so you reach the base well before the 14:00 cut-off for going down without a guide.",
+      "question": "How long is the trip from Malang to Tumpak Sewu?"
+    },
+    {
+      "_key": "mlg-f238",
+      "answer": "Stay in Malang for the city, Tumpak Sewu and the airport, and in Batu for the highlands, Gunung Banyak and Coban Rondo. This plan uses both: two nights in Malang, then one in Batu, so the last morning starts close to Coban Rondo.",
+      "question": "Is it better to stay in Malang or Batu?"
+    },
+    {
+      "_key": "mlg-f239",
+      "answer": "Semeru was at Level III in December 2026, and Kompas reported that the danger zone runs along the Besuk Kobokan river, south-east of the summit, up to 13 kilometres. Kompas describes Tumpak Sewu as fed by the Glidik river instead. The real risk there is lahar after heavy rain, so check local news before you go.",
+      "question": "Is Mount Semeru dangerous for visitors to Tumpak Sewu?"
+    }
+  ],
+  "focusKeyword": "Malang Batu itinerary",
+  "heroImage": {
+    "_type": "image",
+    "alt": "Tumpak Sewu waterfall seen from the canyon floor, water falling in curtains down a green cliff in East Java",
+    "asset": {
+      "_ref": "image-35cd32b70442fa2f1e054562f3e6c2c0fae75f09-3840x2160-jpg",
+      "_type": "reference"
+    }
+  },
+  "intro": "Most travellers see Malang for one night on the way to a midnight Bromo jeep. This four-day plan stays: Jalan Ijen and the painted village of Jodipan, a full day at Tumpak Sewu, the curtain waterfall on the slopes of Semeru, the 13th-century temple at Singosari, sunset on the ridge above Batu, East Java, and Coban Rondo, with the waterfall day placed where rain cannot ruin the trip.",
+  "logisticsComplexity": "easy",
+  "metaDescription": "A 4-day Malang and Batu itinerary: Tumpak Sewu waterfall and when not to go down, Candi Singosari, Gunung Banyak, Coban Rondo, fees and transport.",
+  "metaTitle": "Malang and Batu Itinerary: 4 Days with Tumpak Sewu",
+  "primaryAffiliatePartner": "viator",
+  "route": "Malang (2 nights) with a day trip to Tumpak Sewu, Candi Singosari, Batu (1 night) for Selecta and Gunung Banyak, Coban Rondo, out via Malang or Surabaya",
+  "routeSummary": "Malang → Tumpak Sewu → Singosari → Batu → Coban Rondo",
+  "secondaryAffiliatePartners": [
+    "12go",
+    "klook",
+    "booking",
+    "airalo"
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "4-days-malang-batu-tumpak-sewu"
+  },
+  "title": "4 Days in Malang, Batu and Tumpak Sewu: Waterfalls, a Royal Temple and the Highlands",
+  "travelStylePrimary": "wildlife_nature",
+  "travelStyleSecondary": [
+    "culture_temples",
+    "adventure_volcanoes"
+  ],
+  "travellerTypes": [
+    "couples",
+    "friends",
+    "solo_travellers"
+  ],
+  "tripLengthBucket": "short_escape",
+  "tripLengthDays": 4,
+  "vibe": "active"
+}
