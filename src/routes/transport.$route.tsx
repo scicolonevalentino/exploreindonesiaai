@@ -92,6 +92,9 @@ export const Route = createFileRoute("/transport/$route")({
   ),
 });
 
+// Plural place names need an article inside a sentence ("from the Gili Islands").
+const inProse = (name: string) => (name === "Gili Islands" ? "the Gili Islands" : name);
+
 function TransportPage() {
   const { route: r, relatedTrips, relatedGuides } = Route.useLoaderData() as LoaderData;
 
@@ -186,7 +189,7 @@ function TransportPage() {
             className="font-serif text-xl sm:text-2xl font-semibold mb-3"
             style={{ color: "var(--navy-deep)" }}
           >
-            Our pick
+            What is the best way to get from {inProse(r.fromName)} to {inProse(r.toName)}?
           </h2>
           <p className="text-base leading-relaxed" style={{ color: "var(--slate-muted)" }}>
             {r.recommendation}
@@ -198,7 +201,7 @@ function TransportPage() {
           className="font-serif text-2xl sm:text-3xl font-semibold mb-6"
           style={{ color: "var(--navy-deep)" }}
         >
-          Your options
+          What are your transport options?
         </h2>
         <div className="flex flex-col gap-4 mb-14">
           {r.modes.map((m, i) => (
