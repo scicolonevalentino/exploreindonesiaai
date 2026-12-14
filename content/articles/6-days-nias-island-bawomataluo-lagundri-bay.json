@@ -1,0 +1,2099 @@
+{
+  "_id": "itinerary-6-days-nias-island-bawomataluo-lagundri-bay",
+  "_type": "article",
+  "affiliateLinks": [
+    {
+      "_key": "nia-aff0",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://airalo.tpx.lu/ywUnFTCe",
+      "anchorText": "Indonesia eSIM with Airalo",
+      "experienceCategory": "esim_connectivity",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "airalo",
+      "placeholderId": "AIRALO_INDONESIA",
+      "publicUrl": "https://www.airalo.com/indonesia-esim"
+    },
+    {
+      "_key": "nia-aff1",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/medan/gunungsitoli-nias?z=16022946",
+      "anchorText": "Medan to Gunungsitoli flights on 12Go",
+      "experienceCategory": "flight",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_MEDAN_NIAS",
+      "publicUrl": "https://12go.asia/en/travel/medan/gunungsitoli-nias"
+    },
+    {
+      "_key": "nia-aff2",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Gunungsitoli%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "anchorText": "Gunungsitoli hotels on Booking.com",
+      "experienceCategory": "hotel",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "booking",
+      "placeholderId": "BOOKING_GUNUNGSITOLI",
+      "publicUrl": "https://www.booking.com/searchresults.html?ss=Gunungsitoli%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1"
+    },
+    {
+      "_key": "nia-aff3",
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Sorake%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "anchorText": "Sorake and Lagundri guesthouses on Booking.com",
+      "experienceCategory": "hotel",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "booking",
+      "placeholderId": "BOOKING_SORAKE",
+      "publicUrl": "https://www.booking.com/searchresults.html?ss=Sorake%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1"
+    }
+  ],
+  "articleCommercialTier": "standard",
+  "articleCreatedDate": "2026-12-14T04:17:18.000Z",
+  "author": {
+    "_ref": "author-editorial-team",
+    "_type": "reference"
+  },
+  "bestSeason": "June for the least rain; April to October for surf; wettest in November",
+  "body": [
+    {
+      "_key": "nia-b1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s2",
+          "_type": "span",
+          "marks": [],
+          "text": "Is Nias Island worth visiting if you do not surf?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b3",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s4",
+          "_type": "span",
+          "marks": [],
+          "text": "Yes. Nias is known abroad for one wave, but its hill villages are the stronger reason to go: rows of wooden clan houses facing a stone-paved street, carved megaliths outside the doors, and young men who still leap a two-metre stone wall. You can see all of it in six days without touching a surfboard."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s6",
+          "_type": "span",
+          "marks": [],
+          "text": "The tension in this trip is distance. Flights land near Gunungsitoli in the north-east, while the best villages and the surf are about three hours away by road in the far south. Many visitors drive straight to the beach, see one village on a half-day tour and fly home. This route gives the south three nights, uses the north for what it does differently, and keeps the last night near the airport."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s8",
+          "_type": "span",
+          "marks": [],
+          "text": "Who this trip is for, and who it is not"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s10",
+          "_type": "span",
+          "marks": [],
+          "text": "This route suits repeat visitors to Indonesia, couples and solo travellers who care about architecture and living traditions, and surfers travelling with someone who does not surf. It does not suit first-timers with only a week in the country, anyone who wants resort comfort, or travellers who need a trip where every connection has a backup."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b11",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s12",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Good fit:"
+        },
+        {
+          "_key": "nia-s13",
+          "_type": "span",
+          "marks": [],
+          "text": " people who enjoyed Toraja or Samosir and want somewhere with far fewer visitors, photographers, and surfers of any level who are honest about which wave is theirs."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b14",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s15",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Poor fit:"
+        },
+        {
+          "_key": "nia-s16",
+          "_type": "span",
+          "marks": [],
+          "text": " travellers looking for postcard beaches. Surf Indonesia, a guide that knows the bay well, says plainly that the beaches of south Nias are not that pretty by Indonesian standards."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b17",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s18",
+          "_type": "span",
+          "marks": [],
+          "text": "Trip at a glance"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b19",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s20",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Duration:"
+        },
+        {
+          "_key": "nia-s21",
+          "_type": "span",
+          "marks": [],
+          "text": " 6 days, 5 nights: 1 in Gunungsitoli, 3 at Sorake or Lagundri, 1 in Gunungsitoli."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b22",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s23",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Route:"
+        },
+        {
+          "_key": "nia-s24",
+          "_type": "span",
+          "marks": [],
+          "text": " fly Medan to Gunungsitoli, the Nias Heritage Museum, the oval houses of Tumori, south to Lagundri Bay, Bawomataluo and Orahili Fau, Hiliamaetaniha, a beach or surf day, then Hilisimaetano on the way back north."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b25",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s26",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Pace:"
+        },
+        {
+          "_key": "nia-s27",
+          "_type": "span",
+          "marks": [],
+          "text": " balanced, with two long drives."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b28",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s29",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Best for:"
+        },
+        {
+          "_key": "nia-s30",
+          "_type": "span",
+          "marks": [],
+          "text": " repeat travellers, couples, solo travellers, surfers with a non-surfing partner."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b31",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s32",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Budget:"
+        },
+        {
+          "_key": "nia-s33",
+          "_type": "span",
+          "marks": [],
+          "text": " low on the ground, with the flight and the private car as the main costs."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b34",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s35",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Logistics:"
+        },
+        {
+          "_key": "nia-s36",
+          "_type": "span",
+          "marks": [],
+          "text": " moderate. One airport and a long road south, so arrange cash and transport before you leave Gunungsitoli."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-t37",
+      "_type": "comparisonTable",
+      "caption": "Six days on Nias at a glance. Drive times are working estimates from the sources named in the text.",
+      "columns": [
+        "Day",
+        "Main thing",
+        "Base",
+        "Travel"
+      ],
+      "rows": [
+        {
+          "_key": "nia-r38",
+          "cells": [
+            "1",
+            "Arrive, Nias Heritage Museum",
+            "Gunungsitoli",
+            "Flight from Medan, about 1 h 5 min"
+          ]
+        },
+        {
+          "_key": "nia-r39",
+          "cells": [
+            "2",
+            "Tumori oval houses, then south",
+            "Sorake or Lagundri",
+            "About 3 hours by car"
+          ]
+        },
+        {
+          "_key": "nia-r40",
+          "cells": [
+            "3",
+            "Bawomataluo, stone jumping, Orahili Fau",
+            "Sorake or Lagundri",
+            "Short drives"
+          ]
+        },
+        {
+          "_key": "nia-r41",
+          "cells": [
+            "4",
+            "Surf lesson or beach, Hiliamaetaniha",
+            "Sorake or Lagundri",
+            "Ten minutes by road"
+          ]
+        },
+        {
+          "_key": "nia-r42",
+          "cells": [
+            "5",
+            "Hilisimaetano, then north",
+            "Gunungsitoli",
+            "About 3 hours by car"
+          ]
+        },
+        {
+          "_key": "nia-r43",
+          "cells": [
+            "6",
+            "Fly to Medan",
+            "None",
+            "Flight, about 1 h 5 min"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "nia-b44",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s45",
+          "_type": "span",
+          "marks": [],
+          "text": "Why this route makes sense"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b46",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s47",
+          "_type": "span",
+          "marks": [],
+          "text": "The museum comes first because it explains everything you see later: what the megaliths were for, why southern houses stand in tight rows, and why northern houses are oval. Tumori, close to Gunungsitoli, shows that northern style on the morning you leave, so the contrast with the south is fresh when you arrive."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b48",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s49",
+          "_type": "span",
+          "marks": [],
+          "text": "Bawomataluo goes on Day 3, not on the last day, because a stone jump depends on people and weather. If it is pouring or the village is holding a funeral, Day 4 is your second chance. Hilisimaetano sits north of Lagundri, so it fits the drive back."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b50",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s51",
+          "_type": "span",
+          "marks": [],
+          "text": "How do you get to Nias Island?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b52",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s53",
+          "_type": "span",
+          "marks": [],
+          "text": "Fly from Medan. Wings Air covers Kualanamu to Gunungsitoli in about 1 hour 5 minutes, and for 17 December 2026 12Go showed direct departures at 06:30 and 08:05, from about US$100 one way. The airport is Binaka, code GNS, roughly 16 kilometres from Gunungsitoli. An overnight car ferry from Sibolga is the slow alternative."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b54",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s55",
+          "_type": "span",
+          "marks": [],
+          "text": "Compare "
+        },
+        {
+          "_key": "nia-s57",
+          "_type": "span",
+          "marks": [
+            "nia-m56"
+          ],
+          "text": "Medan to Gunungsitoli flights on 12Go"
+        },
+        {
+          "_key": "nia-s58",
+          "_type": "span",
+          "marks": [],
+          "text": " and pick a direct one: the same search also lists a self-connect trip that takes seven hours. Wikipedia also lists Wings Air flights from Padang, useful if you are coming from West Sumatra, but check that they run on your date."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "nia-m56",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_MEDAN_NIAS"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b59",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s60",
+          "_type": "span",
+          "marks": [],
+          "text": "The ferry is for travellers with time and a vehicle. ASDP has had two ships, KMP Jatra I and KMP Jatra II, on the Sibolga to Gunungsitoli crossing since 24 June 2026, according to Investigasi News, with tickets sold online at trip.ferizy.com. The travel site Sering Jalan gives about 12 hours for the crossing, usually overnight."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b61",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s62",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 1: Fly to Gunungsitoli and start at the museum"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b63",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s64",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "nia-s65",
+          "_type": "span",
+          "marks": [],
+          "text": " Fly from Medan to Gunungsitoli. Install an "
+        },
+        {
+          "_key": "nia-s67",
+          "_type": "span",
+          "marks": [
+            "nia-m66"
+          ],
+          "text": "Indonesia eSIM with Airalo"
+        },
+        {
+          "_key": "nia-s68",
+          "_type": "span",
+          "marks": [],
+          "text": " before you leave, and expect patchy signal once you are in the hill villages."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "nia-m66",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "AIRALO_INDONESIA"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b69",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s70",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "nia-s71",
+          "_type": "span",
+          "marks": [],
+          "text": " Go to the Nias Heritage Museum, Museum Pusaka Nias, on Jalan Yos Sudarso just north of the centre. It grew from the collection of Johannes Hammerle, a Capuchin priest who came to Nias in 1972. Detik listed the foreign visitor ticket at Rp 20,000 in June 2024, with hours of 08:00 to 18:00 from Monday to Saturday and 12:00 to 18:00 on Sunday. A later Detik article gave shorter hours and a Sunday closure, so do not leave it for a Sunday."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b72",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s73",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "nia-s74",
+          "_type": "span",
+          "marks": [],
+          "text": " Stay by the sea in the museum grounds if you can, and eat at the museum cafe or in town."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b75",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s76",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "nia-s77",
+          "_type": "span",
+          "marks": [],
+          "text": " Gunungsitoli, 1 night. The museum rents out original traditional houses moved to its garden, listed on its website at Rp 500,000 to 600,000 a night for two with breakfast, with no date on the price. For standard rooms, compare "
+        },
+        {
+          "_key": "nia-s79",
+          "_type": "span",
+          "marks": [
+            "nia-m78"
+          ],
+          "text": "Gunungsitoli hotels on Booking.com"
+        },
+        {
+          "_key": "nia-s80",
+          "_type": "span",
+          "marks": [],
+          "text": "; only four places were listed when we checked in December 2026."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "nia-m78",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "BOOKING_GUNUNGSITOLI"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b81",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s82",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "nia-s83",
+          "_type": "span",
+          "marks": [],
+          "text": " message the museum lodges well ahead. There are only four traditional houses."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b84",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s85",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "nia-s86",
+          "_type": "span",
+          "marks": [],
+          "text": " withdraw enough rupiah here for the whole trip, and assume that village fees, guides and stone jumpers are cash only."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b87",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s88",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 2: Tumori's oval houses, then the road south"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b89",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s90",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "nia-s91",
+          "_type": "span",
+          "marks": [],
+          "text": " Drive to Tumori, about 15 minutes from the city centre according to the museum, where ten traditional houses aged roughly 50 to 120 years are still lived in, painted and wired for electricity. They are oval, the northern style, and stand on crossed wooden pillars, a structure that Detik's report on the village credits for their resistance to earthquakes. Sihareo Siwahili, five minutes further on, has similar houses in a plainer state."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b92",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s93",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "nia-s94",
+          "_type": "span",
+          "marks": [],
+          "text": " Drive south to Lagundri Bay. Surf Indonesia allows 2.5 to 3.5 hours from the airport, and Travels ID gives about three hours from Gunungsitoli to Teluk Dalam, the main town of the south. Leave by early afternoon so you are not on the last stretch after dark."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b95",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s96",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "nia-s97",
+          "_type": "span",
+          "marks": [],
+          "text": " Check in, walk to the point at Sorake and watch the last surfers come in."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b98",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s99",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "nia-s100",
+          "_type": "span",
+          "marks": [],
+          "text": " Sorake or Lagundri, 3 nights. Compare "
+        },
+        {
+          "_key": "nia-s102",
+          "_type": "span",
+          "marks": [
+            "nia-m101"
+          ],
+          "text": "Sorake and Lagundri guesthouses on Booking.com"
+        },
+        {
+          "_key": "nia-s103",
+          "_type": "span",
+          "marks": [],
+          "text": ". Choose Sorake to be in front of the main wave, Lagundri for sand and the gentler end of the bay."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "nia-m101",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "BOOKING_SORAKE"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b104",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s105",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "nia-s106",
+          "_type": "span",
+          "marks": [],
+          "text": " ask your guesthouse to send a driver, and agree one price that includes the Tumori stop."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b107",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s108",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "nia-s109",
+          "_type": "span",
+          "marks": [],
+          "text": " these are living villages, not open-air museums. Ask before you photograph people or go inside a house."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b110",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s111",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 3: Bawomataluo and the stone jump"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b112",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s113",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "nia-s114",
+          "_type": "span",
+          "marks": [],
+          "text": " Reach Bawomataluo, \"sun hill\", early: a village guide quoted by PataDaily says sunrise is the best time for photographs. You climb a stairway that UNESCO's Tentative List entry describes as 7 steps and then 70 more, to a long paved street lined with houses. The museum counts more than 140 traditional houses here and calls it the largest and best preserved traditional village on the island. Look for the omo sebua, the chief's great house, with its towering roof and carved stone slabs in front."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b115",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s116",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "nia-s117",
+          "_type": "span",
+          "marks": [],
+          "text": " See the stone jump, called hombo batu or fahombo. The wall is about two metres high, and the village guide quoted by PataDaily says clearing it once showed that a young man was ready to go to war. Then take the stairs down to Orahili Fau, a few hundred metres below, which has some 70 traditional houses, many megaliths and a jumping stone of its own."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b118",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s119",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "nia-s120",
+          "_type": "span",
+          "marks": [],
+          "text": " Back to the bay for dinner."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b121",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s122",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "nia-s123",
+          "_type": "span",
+          "marks": [],
+          "text": " the jump is arranged on request and paid to the jumpers, so ask your guide to call ahead. A full war dance is a separate, much bigger production that tour operators book for groups."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b124",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s125",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "nia-s126",
+          "_type": "span",
+          "marks": [],
+          "text": " if it is raining, accept a postponed jump without arguing. The jumpers take the risk, not you."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b127",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s128",
+          "_type": "span",
+          "marks": [],
+          "text": "What does it cost to see the stone jumping in Bawomataluo?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b129",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s130",
+          "_type": "span",
+          "marks": [],
+          "text": "Budget about Rp 150,000 for a short stone-jumping show, plus an entry fee of Rp 20,000 per person. The tourism ministry's village network lists the jump from Rp 150,000, and PataDaily describes that as the agreed rate for two leaps. The entry fee is from Detik in September 2024."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b131",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s132",
+          "_type": "span",
+          "marks": [],
+          "text": "Fees can change, so confirm both on arrival. PataDaily's advice is to negotiate if a group asks for more. A local guide is extra, so agree the fee before you start walking. The village is open from 08:00 to 18:00 according to Detik, so a sunrise visit is outside those hours and needs to be agreed with a village guide the day before."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b133",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s134",
+          "_type": "span",
+          "marks": [],
+          "text": "Which traditional villages on Nias should you visit?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b135",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s136",
+          "_type": "span",
+          "marks": [],
+          "text": "Visit Bawomataluo for the scale and the stone jump, Orahili Fau because it is next door and has its own megaliths, Hiliamaetaniha for the setting, and Tumori for the oval houses of the north. If you have a driver for one extra stop, add Hilisimaetano on the way back. Each shows something the others do not."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-t137",
+      "_type": "comparisonTable",
+      "caption": "Traditional villages on this route compared. House counts and access as given by the Nias Heritage Museum.",
+      "columns": [
+        "Village",
+        "Traditional houses",
+        "Where it is",
+        "Go for"
+      ],
+      "rows": [
+        {
+          "_key": "nia-r138",
+          "cells": [
+            "Bawomataluo",
+            "More than 140",
+            "Hilltop between Teluk Dalam and Sorake",
+            "The great house and the stone jump"
+          ]
+        },
+        {
+          "_key": "nia-r139",
+          "cells": [
+            "Orahili Fau",
+            "70",
+            "A few hundred metres below Bawomataluo, by stairs",
+            "Megaliths and a second jumping stone"
+          ]
+        },
+        {
+          "_key": "nia-r140",
+          "cells": [
+            "Hiliamaetaniha",
+            "80",
+            "Hilltop, ten minutes' drive from Sorake",
+            "Views, very few modern houses"
+          ]
+        },
+        {
+          "_key": "nia-r141",
+          "cells": [
+            "Hilisimaetano",
+            "About 70",
+            "10 km north of Lagundri",
+            "Carved stone seats and sculptures"
+          ]
+        },
+        {
+          "_key": "nia-r142",
+          "cells": [
+            "Tumori",
+            "10",
+            "15 minutes from Gunungsitoli",
+            "Oval northern houses"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "nia-b143",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s144",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 4: Lagundri Bay, and a hill village at the end of the day"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b145",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s146",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "nia-s147",
+          "_type": "span",
+          "marks": [],
+          "text": " Surf or swim, depending on who you are. The Point at Sorake is a fast right-hander over reef and belongs to experienced surfers. The beach break at the inner end of Lagundri, about 15 minutes on foot from The Point, is where beginners learn, and guesthouses can find you a board and a local instructor."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b148",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s149",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "nia-s150",
+          "_type": "span",
+          "marks": [],
+          "text": " Drive ten minutes up to Hiliamaetaniha, which the museum describes as one of the most traditional villages on Nias, with 80 traditional houses, hardly any modern ones, and wide views from its hilltop. If you would rather walk, Botohili, with 32 traditional houses, is within walking distance up the hill from Sorake."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b151",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s152",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "nia-s153",
+          "_type": "span",
+          "marks": [],
+          "text": " Sunset over the bay, then dinner at your guesthouse."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b154",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s155",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "nia-s156",
+          "_type": "span",
+          "marks": [],
+          "text": " agree the length of a surf lesson, the board and the price the evening before. Prices are set by each camp, so ask two."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b157",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s158",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "nia-s159",
+          "_type": "span",
+          "marks": [],
+          "text": " if Day 3 was rained off, go back to Bawomataluo this morning and surf in the afternoon."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b160",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s161",
+          "_type": "span",
+          "marks": [],
+          "text": "Can beginners surf at Lagundri Bay?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b162",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s163",
+          "_type": "span",
+          "marks": [],
+          "text": "Yes, but not on the famous wave. Surf Indonesia describes the beach break on the very inside of Lagundri as right for beginners on most days, while The Point breaks over reef and draws heavy crowds in season. Take a local instructor, stay on the sand bottom, and leave the reef to surfers who already ride it."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b164",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s165",
+          "_type": "span",
+          "marks": [],
+          "text": "The main season runs from April to October, according to the same guide, and the line-up is crowded for most of it. The guide suggests the off-season to avoid the big crowds, although you trade that for a higher chance of rain."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b166",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s167",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 5: Hilisimaetano, then back north"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b168",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s169",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "nia-s170",
+          "_type": "span",
+          "marks": [],
+          "text": " Check out and drive about 10 kilometres north to Hilisimaetano, one of the largest traditional villages in the south. Part of it is modern now, but the museum still counts some 70 traditional houses and several unusual sculptures, including a chief's stone chair whose armrest is a hand holding a gun. Go with a local guide: the museum notes that people north of Sorake are less used to visitors."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b171",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s172",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "nia-s173",
+          "_type": "span",
+          "marks": [],
+          "text": " Continue to Gunungsitoli. Stop for lunch on the way, and aim to be in town before dark."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b174",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s175",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "nia-s176",
+          "_type": "span",
+          "marks": [],
+          "text": " Pack, and reconfirm tomorrow's flight with the airline."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b177",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s178",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "nia-s179",
+          "_type": "span",
+          "marks": [],
+          "text": " Gunungsitoli, 1 night, so that a blocked road cannot cost you the flight."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b180",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s181",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "nia-s182",
+          "_type": "span",
+          "marks": [],
+          "text": " use one driver for the village stop and the transfer."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b183",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s184",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "nia-s185",
+          "_type": "span",
+          "marks": [],
+          "text": " heavy rain brings landslides on Nias. Agara News reported one that threatened to cut a village road in Nias Regency in November 2026, so ask your driver about the road the evening before."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b186",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s187",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 6: Fly out to Medan"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b188",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s189",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "nia-s190",
+          "_type": "span",
+          "marks": [],
+          "text": " Fly back to Medan. If you leave on a later flight, the view over town from Iraonogeba, where a traditional house stands at a lookout, is the easiest last stop."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b191",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s192",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "nia-s193",
+          "_type": "span",
+          "marks": [],
+          "text": " Connect onwards from Kualanamu, with several hours of margin. Do not book a separate international ticket for the same evening: if the flight from Nias is cancelled, the next one may be tomorrow."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b194",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s195",
+          "_type": "span",
+          "marks": [],
+          "text": "When is the best time to visit Nias?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b196",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s197",
+          "_type": "span",
+          "marks": [],
+          "text": "June is the safest single choice: it has the least rain in Gunungsitoli, about 5.3 inches on average, and falls inside the April to October surf season, according to Weather Spark and Surf Indonesia. November is the wettest month, at about 11.7 inches. Rain is possible all year, so plan flexible days whatever the date."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b198",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s199",
+          "_type": "span",
+          "marks": [],
+          "text": "For culture, look at late July. The Bawomataluo Expo, with dances, crafts and stone jumping, was opened on 27 July 2026 and ran to 2 August, Antara reported, and the culture minister said he hopes it becomes an annual event. Dates for 2027 were not published when we checked."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b200",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s201",
+          "_type": "span",
+          "marks": [],
+          "text": "What to book early, and what to keep flexible"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b202",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s203",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Book early:"
+        },
+        {
+          "_key": "nia-s204",
+          "_type": "span",
+          "marks": [],
+          "text": " the Medan to Gunungsitoli flights, both ways, because Wings Air is the only airline we found selling the route."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b205",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s206",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Book early:"
+        },
+        {
+          "_key": "nia-s207",
+          "_type": "span",
+          "marks": [],
+          "text": " a museum house in Gunungsitoli, and a Sorake guesthouse between June and August."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b208",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s209",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Book early:"
+        },
+        {
+          "_key": "nia-s210",
+          "_type": "span",
+          "marks": [],
+          "text": " the car for Days 2 and 5, through your guesthouse."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b211",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s212",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Keep flexible:"
+        },
+        {
+          "_key": "nia-s213",
+          "_type": "span",
+          "marks": [],
+          "text": " the order of Days 3 and 4, so the stone jump and the surf can swap with the weather."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b214",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s215",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Keep flexible:"
+        },
+        {
+          "_key": "nia-s216",
+          "_type": "span",
+          "marks": [],
+          "text": " surf lessons. Decide when you have seen the waves."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b217",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s218",
+          "_type": "span",
+          "marks": [],
+          "text": "Mistakes travellers make on Nias"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b219",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s220",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Treating Bawomataluo as a one-hour stop."
+        },
+        {
+          "_key": "nia-s221",
+          "_type": "span",
+          "marks": [],
+          "text": " The village, the great house, the jump and the walk down to Orahili Fau fill most of a day."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b222",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s223",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Paddling out at The Point because it looks easy."
+        },
+        {
+          "_key": "nia-s224",
+          "_type": "span",
+          "marks": [],
+          "text": " The paddle is easy. The reef and the crowd are not."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b225",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s226",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Flying in and out of the south in three days."
+        },
+        {
+          "_key": "nia-s227",
+          "_type": "span",
+          "marks": [],
+          "text": " Two of them disappear in the car."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b228",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s229",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Arriving without cash."
+        },
+        {
+          "_key": "nia-s230",
+          "_type": "span",
+          "marks": [],
+          "text": " Assume that villages and drivers do not take cards."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b231",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s232",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Expecting a show on demand."
+        },
+        {
+          "_key": "nia-s233",
+          "_type": "span",
+          "marks": [],
+          "text": " The jumpers are residents with other things to do. Ask ahead and pay fairly."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b234",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s235",
+          "_type": "span",
+          "marks": [],
+          "text": "What to cut, adapt or upgrade"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b236",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s237",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Cut:"
+        },
+        {
+          "_key": "nia-s238",
+          "_type": "span",
+          "marks": [],
+          "text": " with five days, drop Hilisimaetano and the second night in Gunungsitoli, but only if your flight leaves in the afternoon."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b239",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s240",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Adapt:"
+        },
+        {
+          "_key": "nia-s241",
+          "_type": "span",
+          "marks": [],
+          "text": " if nobody in your group surfs, give Day 4 morning to Hilimondregeraya, a village in the hills about 30 minutes from Teluk Dalam with 130 traditional houses and a restored chief's house, according to the museum."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b242",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s243",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Upgrade:"
+        },
+        {
+          "_key": "nia-s244",
+          "_type": "span",
+          "marks": [],
+          "text": " add a seventh day for the megaliths of Gomo, the region Nias people regard as their place of origin. Tetegewo, an abandoned hilltop site, has almost 100 carved stones. The museum puts Gomo at about two and a half hours from Sorake and three from Gunungsitoli, on a rough road, so it needs its own day and a local guide."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b245",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s246",
+          "_type": "span",
+          "marks": [],
+          "text": "Before you build this trip"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b247",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s248",
+          "_type": "span",
+          "marks": [],
+          "text": "Nias lies beside an active subduction zone. The magnitude 8.6 earthquake of March 2005 killed about 1,300 people on the island, according to Wikipedia, so if you feel strong or long shaking near the beach, walk uphill at once without waiting for a warning."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b249",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s250",
+          "_type": "span",
+          "marks": [],
+          "text": "Parts of rural Sumatra carry malaria risk, unlike Bali, and Nias has a long history of it. See a travel-health clinic four to six weeks before you leave about prevention and vaccinations. This is general guidance, not medical advice. Pack repellent, reef shoes, a modest top for the villages and any medicine you need, and plan as if any serious medical care will mean a flight to Medan."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b251",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s252",
+          "_type": "span",
+          "marks": [],
+          "text": "Final verdict"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b253",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s254",
+          "_type": "span",
+          "marks": [],
+          "text": "Go to Nias for the villages and treat the wave as a bonus, not the other way round. Few places let you walk down a stone street between rows of clan houses where people still cook, argue and carve, then be on a beach ten minutes later. Give the south three nights, pay the jumpers properly, sleep near the airport on the last night, and do not try it in a long weekend."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "nia-b255",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s256",
+          "_type": "span",
+          "marks": [],
+          "text": "Related itineraries"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "nia-b257",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nia-s258",
+          "_type": "span",
+          "marks": [],
+          "text": "For another island culture off Sumatra's west coast, see "
+        },
+        {
+          "_key": "nia-s260",
+          "_type": "span",
+          "marks": [
+            "nia-m259"
+          ],
+          "text": "9 days in Siberut with the Mentawai"
+        },
+        {
+          "_key": "nia-s261",
+          "_type": "span",
+          "marks": [],
+          "text": ". To add Batak villages on the mainland, start from Medan with "
+        },
+        {
+          "_key": "nia-s263",
+          "_type": "span",
+          "marks": [
+            "nia-m262"
+          ],
+          "text": "5 days on Lake Toba and Samosir"
+        },
+        {
+          "_key": "nia-s264",
+          "_type": "span",
+          "marks": [],
+          "text": ". If it is your first time on the island of Sumatra, begin with our "
+        },
+        {
+          "_key": "nia-s266",
+          "_type": "span",
+          "marks": [
+            "nia-m265"
+          ],
+          "text": "10-day Sumatra itinerary for first-timers"
+        },
+        {
+          "_key": "nia-s267",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "nia-m259",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/9-days-siberut-mentawai-rainforest-uma"
+        },
+        {
+          "_key": "nia-m262",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/5-days-lake-toba-samosir"
+        },
+        {
+          "_key": "nia-m265",
+          "_type": "externalLink",
+          "blank": false,
+          "href": "/trips/10-days-sumatra-first-timers"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "contentStatus": "live",
+  "destinationPrimary": "sumatra",
+  "experienceTags": [
+    "local_villages",
+    "village_culture",
+    "surfing",
+    "museums",
+    "beaches",
+    "long_road_transfers",
+    "sumatra"
+  ],
+  "faq": [
+    {
+      "_key": "nia-f268",
+      "answer": "Six days is a comfortable minimum for the museum, the oval houses near Gunungsitoli, three nights in the south and a last night near the airport. Five works if you skip one village. Add a seventh day if you want the megaliths of Gomo, which are on a rough road.",
+      "question": "How many days do you need on Nias Island?"
+    },
+    {
+      "_key": "nia-f269",
+      "answer": "By car, in about three hours. Surf Indonesia allows 2.5 to 3.5 hours from Binaka Airport, depending on the road. Most guesthouses at Sorake and Lagundri arrange a driver, which is easier than public transport and lets you stop at a village on the way.",
+      "question": "How do you get from Gunungsitoli to Lagundri Bay?"
+    },
+    {
+      "_key": "nia-f270",
+      "answer": "It is done on request, so in principle yes, if jumpers are available and the stone is dry. The tourism ministry's village network says it can be watched daily, depending on demand. Ask your guide to call the village the day before, and agree the price first.",
+      "question": "Can you see stone jumping in Bawomataluo every day?"
+    },
+    {
+      "_key": "nia-f271",
+      "answer": "Detik listed the entry at Rp 20,000 per person in September 2024. The stone jump is separate: the tourism ministry's village network lists it from Rp 150,000, which PataDaily reported as the rate for two leaps. Both may have changed, so carry cash in small notes and confirm on arrival.",
+      "question": "How much does it cost to enter Bawomataluo?"
+    },
+    {
+      "_key": "nia-f272",
+      "answer": "Yes. The south has some of Indonesia's best preserved traditional villages, with several within a short drive of Lagundri Bay. Non-surfers can fill the trip with villages, the museum in Gunungsitoli and the calmer inner beach, while surfers in the group use the mornings.",
+      "question": "Is Nias Island good for non-surfers?"
+    },
+    {
+      "_key": "nia-f273",
+      "answer": "Not yet. It has been on Indonesia's Tentative List since October 2009, which is a step before nomination. In July 2026 the culture minister, Fadli Zon, opened the Bawomataluo Expo and promised support for the bid, according to Antara. The village is already a protected national heritage site.",
+      "question": "Is Bawomataluo a UNESCO World Heritage Site?"
+    },
+    {
+      "_key": "nia-f274",
+      "answer": "June, as a working choice: it is the driest month on average in Gunungsitoli, according to Weather Spark, and it falls in the April to October surf season. November is the wettest. Rain can fall at any time of year, so keep one flexible day in the south.",
+      "question": "What is the best month to visit Nias?"
+    }
+  ],
+  "focusKeyword": "Nias Island itinerary",
+  "heroImage": {
+    "_type": "image",
+    "alt": "The omo sebua, the chief's great wooden house with a towering roof, in Bawomataluo village on Nias Island, North Sumatra",
+    "asset": {
+      "_ref": "image-0c0de427376b7ebff35b416bdfdac7b241397faa-3840x2880-jpg",
+      "_type": "reference"
+    },
+    "credit": "Photo: Derius Manao, CC BY-SA 4.0, via Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:OMO_Nifolasara.jpg"
+  },
+  "intro": "Surfers know Nias for one perfect right-hander. The better reason to go is in the hills behind it, where whole villages of wooden clan houses still line stone-paved streets and young men leap a two-metre wall. This six-day plan covers the museum and oval houses of Gunungsitoli, three nights at Lagundri Bay, Bawomataluo, Orahili Fau and Hilisimaetano, with the long drives and the fragile flight placed where they do least harm.",
+  "logisticsComplexity": "moderate",
+  "metaDescription": "A 6-day Nias Island itinerary: Bawomataluo stone jumping and what it costs, the best traditional villages, Lagundri Bay surf, flights and drive times.",
+  "metaTitle": "Nias Island Itinerary: 6 Days of Villages and Surf",
+  "primaryAffiliatePartner": "booking",
+  "route": "Gunungsitoli (1 night), Tumori, Sorake or Lagundri Bay (3 nights) for Bawomataluo, Orahili Fau and Hiliamaetaniha, Hilisimaetano, Gunungsitoli (1 night), out via Medan",
+  "routeSummary": "Gunungsitoli → Tumori → Lagundri Bay → Bawomataluo → Hilisimaetano → Gunungsitoli",
+  "secondaryAffiliatePartners": [
+    "12go",
+    "airalo"
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "6-days-nias-island-bawomataluo-lagundri-bay"
+  },
+  "title": "6 Days on Nias Island: Stone Jumpers, Hilltop Villages and Lagundri Bay",
+  "travelStylePrimary": "culture_temples",
+  "travelStyleSecondary": [
+    "remote_offbeat",
+    "beach_islands"
+  ],
+  "travellerTypes": [
+    "repeat_travellers",
+    "couples",
+    "solo_travellers"
+  ],
+  "tripLengthBucket": "one_week",
+  "tripLengthDays": 6,
+  "vibe": "remote"
+}
