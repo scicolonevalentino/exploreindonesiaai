@@ -31,7 +31,13 @@ const env = Object.fromEntries(
     .filter((l) => l.includes("=") && !l.trim().startsWith("#"))
     .map((l) => {
       const i = l.indexOf("=");
-      return [l.slice(0, i).trim(), l.slice(i + 1).trim().replace(/^["']|["']$/g, "")];
+      return [
+        l.slice(0, i).trim(),
+        l
+          .slice(i + 1)
+          .trim()
+          .replace(/^["']|["']$/g, ""),
+      ];
     }),
 );
 const TOKEN = env.SANITY_API_WRITE_TOKEN;
@@ -92,10 +98,34 @@ const TOP = [
     "The four regions on this route, compared",
     ["Region", "What it gives you", "Days on this route", "How you get there", "Skip it if"],
     [
-      ["Java (Yogyakarta, Bromo, Ijen)", "Borobudur, Prambanan and two active volcanoes", "Days 1 to 7", "Fly into Yogyakarta, then overland east", "You cannot face pre-dawn starts"],
-      ["Flores (Labuan Bajo, Komodo)", "Komodo dragons, Padar, reef snorkelling", "Days 8 to 10", "Flight from Bali to Labuan Bajo", "The sea is rough in your month"],
-      ["Lombok and the Gili Islands", "South Lombok beaches, Senaru waterfalls, car-free islands", "Days 11 to 16", "Flight to Lombok, fast boat to the Gilis", "You already know the Gilis well"],
-      ["North Sumatra (Bukit Lawang, Lake Toba)", "Wild orangutans in Gunung Leuser, a crater lake", "Days 17 to 21", "Flight to Medan, then about three hours by road", "You have fewer than 18 days"],
+      [
+        "Java (Yogyakarta, Bromo, Ijen)",
+        "Borobudur, Prambanan and two active volcanoes",
+        "Days 1 to 7",
+        "Fly into Yogyakarta, then overland east",
+        "You cannot face pre-dawn starts",
+      ],
+      [
+        "Flores (Labuan Bajo, Komodo)",
+        "Komodo dragons, Padar, reef snorkelling",
+        "Days 8 to 10",
+        "Flight from Bali to Labuan Bajo",
+        "The sea is rough in your month",
+      ],
+      [
+        "Lombok and the Gili Islands",
+        "South Lombok beaches, Senaru waterfalls, car-free islands",
+        "Days 11 to 16",
+        "Flight to Lombok, fast boat to the Gilis",
+        "You already know the Gilis well",
+      ],
+      [
+        "North Sumatra (Bukit Lawang, Lake Toba)",
+        "Wild orangutans in Gunung Leuser, a crater lake",
+        "Days 17 to 21",
+        "Flight to Medan, then about three hours by road",
+        "You have fewer than 18 days",
+      ],
     ],
   ),
   block("normal", [
@@ -104,7 +134,10 @@ const TOP = [
     ", ",
     ["10 days in Komodo and Flores", "/trips/10-days-komodo-flores"],
     " and the ",
-    ["7-day Bukit Lawang and Lake Toba itinerary", "/trips/7-days-bukit-lawang-lake-toba-orangutans"],
+    [
+      "7-day Bukit Lawang and Lake Toba itinerary",
+      "/trips/7-days-bukit-lawang-lake-toba-orangutans",
+    ],
     ".",
   ]),
 ];
@@ -118,9 +151,24 @@ const DAYS = [
     "How to shorten this route",
     ["Trip length", "Keep", "Drop", "Closest ready-made plan"],
     [
-      ["10 days", "Java and Flores, or Lombok and the Gilis", "Sumatra and one island region", "10 days in Komodo and Flores"],
-      ["14 days", "Java, Flores, and Lombok or the Gilis", "Sumatra", "14 days across Bali, Java and Komodo"],
-      ["21 days (this plan)", "All four regions", "Nothing, but rest days are thin", "This itinerary"],
+      [
+        "10 days",
+        "Java and Flores, or Lombok and the Gilis",
+        "Sumatra and one island region",
+        "10 days in Komodo and Flores",
+      ],
+      [
+        "14 days",
+        "Java, Flores, and Lombok or the Gilis",
+        "Sumatra",
+        "14 days across Bali, Java and Komodo",
+      ],
+      [
+        "21 days (this plan)",
+        "All four regions",
+        "Nothing, but rest days are thin",
+        "This itinerary",
+      ],
     ],
   ),
   block("normal", [
@@ -132,11 +180,26 @@ const DAYS = [
 
 // Leaked generation artefacts: [blockKey, spanKey, from, to]
 const FIXES = [
-  ["ko", "kn", "as a working guide the article puts mid-range travellers at roughly", "as a working guide, mid-range travellers spend roughly"],
+  [
+    "ko",
+    "kn",
+    "as a working guide the article puts mid-range travellers at roughly",
+    "as a working guide, mid-range travellers spend roughly",
+  ],
   ["ko", "kn", "and budget travellers at around", "and budget travellers around"],
   ["k13", "k12", "As the article is honest about, this is", "To be honest about it, this is"],
-  ["k1a", "k19", "The article suggests seeing a travel-health clinic", "See a travel-health clinic"],
-  ["k77", "k74", " as the article notes, Bukit Lawang jungle activities", " Bukit Lawang jungle activities"],
+  [
+    "k1a",
+    "k19",
+    "The article suggests seeing a travel-health clinic",
+    "See a travel-health clinic",
+  ],
+  [
+    "k77",
+    "k74",
+    " as the article notes, Bukit Lawang jungle activities",
+    " Bukit Lawang jungle activities",
+  ],
 ];
 
 const doc = await query(`*[_type=="article" && slug.current=="${SLUG}"][0]`);
@@ -146,13 +209,23 @@ if (doc.body.some((b) => b._key?.startsWith("bb28-"))) {
 }
 writeFileSync(
   join(root, "docs/reinforce-21-days-indonesia-beyond-bali-2026-10-28.body.json"),
-  JSON.stringify({ metaTitle: doc.metaTitle, metaDescription: doc.metaDescription, bestSeason: doc.bestSeason, body: doc.body }, null, 2),
+  JSON.stringify(
+    {
+      metaTitle: doc.metaTitle,
+      metaDescription: doc.metaDescription,
+      bestSeason: doc.bestSeason,
+      body: doc.body,
+    },
+    null,
+    2,
+  ),
 );
 
 const body = structuredClone(doc.body);
 for (const [bk, sk, from, to] of FIXES) {
   const span = body.find((b) => b._key === bk)?.children.find((c) => c._key === sk);
-  if (!span || !span.text.includes(from)) throw new Error(`fix not applicable: ${bk}/${sk} "${from}"`);
+  if (!span || !span.text.includes(from))
+    throw new Error(`fix not applicable: ${bk}/${sk} "${from}"`);
   span.text = span.text.replace(from, to);
 }
 const at = body.findIndex((b) => b._key === "k7q"); // "What to book early, and what to keep flexible"
@@ -161,13 +234,20 @@ const newBody = [...TOP, ...body.slice(0, at), ...DAYS, ...body.slice(at)];
 
 const out = JSON.stringify({ newBody, NEW_META_TITLE, NEW_META_DESC });
 if (/—|–/.test(out)) throw new Error("em/en dash in new content");
-if (/the article|paradise|off.the.beaten|must.see|hidden gem/i.test(out)) throw new Error("banned phrase or artefact");
+if (/the article|paradise|off.the.beaten|must.see|hidden gem/i.test(out))
+  throw new Error("banned phrase or artefact");
 if (NEW_META_TITLE.length > 60 || NEW_META_DESC.length > 155) throw new Error("meta too long");
 const words = (blocks) =>
-  blocks.filter((b) => b._type === "block").flatMap((b) => b.children.map((c) => c.text)).join(" ").split(/\s+/).length;
+  blocks
+    .filter((b) => b._type === "block")
+    .flatMap((b) => b.children.map((c) => c.text))
+    .join(" ")
+    .split(/\s+/).length;
 console.log(`metaTitle ${NEW_META_TITLE.length}c, metaDescription ${NEW_META_DESC.length}c`);
 console.log(`answer blocks: ${words([TOP[1]])} and ${words([DAYS[1]])} words`);
-console.log(`body ${doc.body.length} -> ${newBody.length} blocks, words ${words(doc.body)} -> ${words(newBody)}`);
+console.log(
+  `body ${doc.body.length} -> ${newBody.length} blocks, words ${words(doc.body)} -> ${words(newBody)}`,
+);
 
 if (!COMMIT) {
   console.log("Dry run. Re-run with --commit.");
@@ -177,7 +257,12 @@ await mutate([
   {
     patch: {
       id: doc._id,
-      set: { metaTitle: NEW_META_TITLE, metaDescription: NEW_META_DESC, bestSeason: "April to October", body: newBody },
+      set: {
+        metaTitle: NEW_META_TITLE,
+        metaDescription: NEW_META_DESC,
+        bestSeason: "April to October",
+        body: newBody,
+      },
     },
   },
 ]);
@@ -185,6 +270,10 @@ const after = await query(
   `*[_id=="${doc._id}"][0]{metaTitle, metaDescription, bestSeason, "n": count(body), "leak": count(body[].children[text match "*article*"])}`,
 );
 console.log(after);
-if (after.n !== newBody.length || after.metaTitle !== NEW_META_TITLE || after.bestSeason !== "April to October")
+if (
+  after.n !== newBody.length ||
+  after.metaTitle !== NEW_META_TITLE ||
+  after.bestSeason !== "April to October"
+)
   throw new Error("verification failed");
 console.log("verified");

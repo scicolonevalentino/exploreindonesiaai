@@ -23,7 +23,13 @@ const env = Object.fromEntries(
     .filter((l) => l.includes("=") && !l.trim().startsWith("#"))
     .map((l) => {
       const i = l.indexOf("=");
-      return [l.slice(0, i).trim(), l.slice(i + 1).trim().replace(/^["']|["']$/g, "")];
+      return [
+        l.slice(0, i).trim(),
+        l
+          .slice(i + 1)
+          .trim()
+          .replace(/^["']|["']$/g, ""),
+      ];
     }),
 );
 const TOKEN = env.SANITY_API_WRITE_TOKEN;
@@ -86,11 +92,14 @@ for (const L of LINKS) {
   if (/[—–]/.test(text)) throw new Error("dash in link text");
   console.log(`${L.from} (${doc._id}, ${doc.body.length} blocks) + "${text}"`);
   if (!COMMIT) continue;
-  await mutate([{ patch: { id: doc._id, ifRevisionID: doc._rev, set: { body: [...doc.body, block] } } }]);
+  await mutate([
+    { patch: { id: doc._id, ifRevisionID: doc._rev, set: { body: [...doc.body, block] } } },
+  ]);
   const after = await query(
     `*[_type=="article" && slug.current=="${L.from}"][0]{"n":count(body),"ok":count(body[_key=="${k}-1"])}`,
   );
-  if (after.n !== doc.body.length + 1 || after.ok !== 1) throw new Error(`VERIFY FAILED ${JSON.stringify(after)}`);
+  if (after.n !== doc.body.length + 1 || after.ok !== 1)
+    throw new Error(`VERIFY FAILED ${JSON.stringify(after)}`);
   console.log(`  verified: ${after.n} blocks, link block present`);
 }
 if (!COMMIT) console.log("Dry run. Re-run with --commit to write.");

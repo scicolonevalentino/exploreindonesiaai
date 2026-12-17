@@ -40,7 +40,13 @@ const env = Object.fromEntries(
     .filter((l) => l.includes("=") && !l.trim().startsWith("#"))
     .map((l) => {
       const i = l.indexOf("=");
-      return [l.slice(0, i).trim(), l.slice(i + 1).trim().replace(/^["']|["']$/g, "")];
+      return [
+        l.slice(0, i).trim(),
+        l
+          .slice(i + 1)
+          .trim()
+          .replace(/^["']|["']$/g, ""),
+      ];
     }),
 );
 const TOKEN = env.SANITY_API_WRITE_TOKEN;
@@ -113,7 +119,8 @@ const NEW_AFF = [
     placeholderId: "VIATOR_BUKIT_LAWANG_DAY_TREK",
     affiliateUrl:
       "https://www.viator.com/tours/Medan/Full-Day-Jungle-Trek-Bukit-Lawang-Tour/d4866-193061P1?pid=P00303362&mcid=42383&medium=link&campaign=sumatra15",
-    publicUrl: "https://www.viator.com/tours/Medan/Full-Day-Jungle-Trek-Bukit-Lawang-Tour/d4866-193061P1",
+    publicUrl:
+      "https://www.viator.com/tours/Medan/Full-Day-Jungle-Trek-Bukit-Lawang-Tour/d4866-193061P1",
     anchorText: "full-day Bukit Lawang jungle trek",
     experienceCategory: "wildlife_tour",
   },
@@ -141,7 +148,13 @@ const NEW_AFF = [
     anchorText: "Tuk Tuk and Samosir stays on Booking.com",
     experienceCategory: "hotel",
   },
-].map((a, i) => ({ ...a, _key: `${MARK}aff${i}`, _type: "affiliateLink", linkStatus: "live", notes: null }));
+].map((a, i) => ({
+  ...a,
+  _key: `${MARK}aff${i}`,
+  _type: "affiliateLink",
+  linkStatus: "live",
+  notes: null,
+}));
 
 // Inserted at the very top of the body.
 const TOP = [
@@ -153,20 +166,56 @@ const TOP = [
     "Sumatra itineraries compared by trip length",
     ["Trip length", "Route", "What you get", "What you give up", "Best for"],
     [
-      ["5 days", "Medan, Lake Toba and Samosir", "Four nights on the lake, two road days", "Orangutans, volcanoes", "A short add-on to another trip"],
-      ["7 days", "Medan, Bukit Lawang, Lake Toba", "Orangutan treks and three lake nights", "Berastagi, the coast, any buffer", "Wildlife first, limited time"],
-      ["10 days", "Bukit Lawang, Lake Toba, flight to Banda Aceh, Pulau Weh", "Jungle, lake and a walk-in reef", "Berastagi, slow days", "A first visit that wants the range"],
-      ["15 days (this plan)", "Medan, Bukit Lawang, Berastagi, Lake Toba, Medan", "All of North Sumatra by road, five lake nights, buffer days", "The coast; it stays inland", "Overland travellers, photographers, repeat visitors"],
-      ["7 days, West Sumatra", "Padang, Bukittinggi, Harau Valley", "Minangkabau culture, canyon walls, Lake Maninjau", "Orangutans and Lake Toba, a separate flight", "A second Sumatra trip"],
+      [
+        "5 days",
+        "Medan, Lake Toba and Samosir",
+        "Four nights on the lake, two road days",
+        "Orangutans, volcanoes",
+        "A short add-on to another trip",
+      ],
+      [
+        "7 days",
+        "Medan, Bukit Lawang, Lake Toba",
+        "Orangutan treks and three lake nights",
+        "Berastagi, the coast, any buffer",
+        "Wildlife first, limited time",
+      ],
+      [
+        "10 days",
+        "Bukit Lawang, Lake Toba, flight to Banda Aceh, Pulau Weh",
+        "Jungle, lake and a walk-in reef",
+        "Berastagi, slow days",
+        "A first visit that wants the range",
+      ],
+      [
+        "15 days (this plan)",
+        "Medan, Bukit Lawang, Berastagi, Lake Toba, Medan",
+        "All of North Sumatra by road, five lake nights, buffer days",
+        "The coast; it stays inland",
+        "Overland travellers, photographers, repeat visitors",
+      ],
+      [
+        "7 days, West Sumatra",
+        "Padang, Bukittinggi, Harau Valley",
+        "Minangkabau culture, canyon walls, Lake Maninjau",
+        "Orangutans and Lake Toba, a separate flight",
+        "A second Sumatra trip",
+      ],
     ],
   ),
   block("normal", [
     "Each length has its own plan: the ",
-    ["7-day Bukit Lawang and Lake Toba itinerary", "/trips/7-days-bukit-lawang-lake-toba-orangutans"],
+    [
+      "7-day Bukit Lawang and Lake Toba itinerary",
+      "/trips/7-days-bukit-lawang-lake-toba-orangutans",
+    ],
     ", the ",
     ["10-day Sumatra itinerary for first-timers", "/trips/10-days-sumatra-first-timers"],
     " and, for the other side of the island, the ",
-    ["7-day West Sumatra route through Bukittinggi and Harau", "/trips/7-days-west-sumatra-bukittinggi-harau-valley"],
+    [
+      "7-day West Sumatra route through Bukittinggi and Harau",
+      "/trips/7-days-west-sumatra-bukittinggi-harau-valley",
+    ],
     ". The rest of this page is the fifteen-day version.",
   ]),
 ];
@@ -181,11 +230,36 @@ const MOVE = [
     "Every transfer on the 15-day Sumatra route, with working estimates",
     ["Leg", "How", "Time", "Working cost"],
     [
-      ["Medan to Bukit Lawang", "Private car, or shared minibus from Pinang Baris terminal", "3 to 4 hours", "About $40 to $55 per car"],
-      ["Bukit Lawang to Berastagi", "Private car arranged by your guesthouse", "About 4 hours", "Per vehicle; shared minibuses exist but add changes"],
-      ["Berastagi to Parapat (Lake Toba)", "Private car or shared minibus", "3 to 4 hours", "Per vehicle or per seat; ask your hotel"],
-      ["Parapat to Tuk Tuk (Samosir)", "Public passenger ferry from Tigaraja pier", "30 to 45 minutes", "IDR 15,000 to 25,000 per person"],
-      ["Tuk Tuk to Medan", "First ferry, then private car to the city or Kualanamu", "4 to 5 hours door to door", "About $45 to $55 per car"],
+      [
+        "Medan to Bukit Lawang",
+        "Private car, or shared minibus from Pinang Baris terminal",
+        "3 to 4 hours",
+        "About $40 to $55 per car",
+      ],
+      [
+        "Bukit Lawang to Berastagi",
+        "Private car arranged by your guesthouse",
+        "About 4 hours",
+        "Per vehicle; shared minibuses exist but add changes",
+      ],
+      [
+        "Berastagi to Parapat (Lake Toba)",
+        "Private car or shared minibus",
+        "3 to 4 hours",
+        "Per vehicle or per seat; ask your hotel",
+      ],
+      [
+        "Parapat to Tuk Tuk (Samosir)",
+        "Public passenger ferry from Tigaraja pier",
+        "30 to 45 minutes",
+        "IDR 15,000 to 25,000 per person",
+      ],
+      [
+        "Tuk Tuk to Medan",
+        "First ferry, then private car to the city or Kualanamu",
+        "4 to 5 hours door to door",
+        "About $45 to $55 per car",
+      ],
     ],
   ),
   block("normal", [
@@ -205,7 +279,12 @@ const MOVE = [
 
 // Leaked generation artefact: [blockKey, spanKey, from, to]
 const FIXES = [
-  ["k81", null, ", and the FAQ is right that 15 days is about the ceiling", ", and 15 days is about the ceiling"],
+  [
+    "k81",
+    null,
+    ", and the FAQ is right that 15 days is about the ceiling",
+    ", and 15 days is about the ceiling",
+  ],
 ];
 
 const NEW_FAQ = {
@@ -216,9 +295,26 @@ const NEW_FAQ = {
 };
 
 const BANNED = [
-  "—", "–", "hidden gem", "must-see", "paradise", "immerse yourself", "unforgettable", "something for everyone",
-  "vibrant culture", "crystal-clear", "crystal clear", "breathtaking", "rich history", "local charm",
-  "authentic experience", "off the beaten path", "once-in-a-lifetime", "bucket list", "dream destination", "(SEARCH",
+  "—",
+  "–",
+  "hidden gem",
+  "must-see",
+  "paradise",
+  "immerse yourself",
+  "unforgettable",
+  "something for everyone",
+  "vibrant culture",
+  "crystal-clear",
+  "crystal clear",
+  "breathtaking",
+  "rich history",
+  "local charm",
+  "authentic experience",
+  "off the beaten path",
+  "once-in-a-lifetime",
+  "bucket list",
+  "dream destination",
+  "(SEARCH",
 ];
 
 const doc = await query(`*[_type=="article" && slug.current=="${SLUG}"][0]`);
@@ -253,7 +349,10 @@ if (!existsSync(snapPath)) {
   console.log("Snapshot written:", snapPath);
 }
 
-const body = doc.body.map((b) => ({ ...b, children: b.children ? b.children.map((c) => ({ ...c })) : b.children }));
+const body = doc.body.map((b) => ({
+  ...b,
+  children: b.children ? b.children.map((c) => ({ ...c })) : b.children,
+}));
 for (const [bk, , from, to] of FIXES) {
   const b = body.find((x) => x._key === bk);
   if (!b) throw new Error(`fix anchor ${bk} missing`);
@@ -266,7 +365,10 @@ if (idx < 0) throw new Error("anchor k6z (What to book early) missing");
 const newBody = [...TOP, ...body.slice(0, idx), ...MOVE, ...body.slice(idx)];
 
 const haveIds = new Set((doc.affiliateLinks || []).map((a) => a.placeholderId));
-const newAff = [...(doc.affiliateLinks || []), ...NEW_AFF.filter((a) => !haveIds.has(a.placeholderId))];
+const newAff = [
+  ...(doc.affiliateLinks || []),
+  ...NEW_AFF.filter((a) => !haveIds.has(a.placeholderId)),
+];
 const newFaq = [...(doc.faq || []), NEW_FAQ];
 
 const patch = {
@@ -289,14 +391,22 @@ if (new Set(keys).size !== keys.length) fails.push("duplicate _key");
 const affIds = new Map(newAff.map((a) => [a.placeholderId, a.affiliateUrl]));
 for (const b of newBody)
   for (const m of b.markDefs || [])
-    if (m._type === "affiliateLinkRef" && !affIds.get(m.placeholderId)) fails.push(`aff ${m.placeholderId}`);
+    if (m._type === "affiliateLinkRef" && !affIds.get(m.placeholderId))
+      fails.push(`aff ${m.placeholderId}`);
 for (const [i, b] of newBody.entries())
   if (b.style === "h2" && b.children[0].text.includes("?")) {
-    const w = newBody[i + 1].children.map((c) => c.text).join("").split(/\s+/).length;
-    console.log(`  H2 "${b.children[0].text}" -> ${w} words${w < 40 || w > 60 ? "  <-- OUT OF 40-60" : ""}`);
+    const w = newBody[i + 1].children
+      .map((c) => c.text)
+      .join("")
+      .split(/\s+/).length;
+    console.log(
+      `  H2 "${b.children[0].text}" -> ${w} words${w < 40 || w > 60 ? "  <-- OUT OF 40-60" : ""}`,
+    );
   }
 console.log(`metaTitle ${NEW_META_TITLE.length} / metaDescription ${NEW_META_DESC.length}`);
-console.log(`body ${doc.body.length} -> ${newBody.length} blocks, faq ${doc.faq.length} -> ${newFaq.length}, affiliateLinks ${(doc.affiliateLinks || []).length} -> ${newAff.length}`);
+console.log(
+  `body ${doc.body.length} -> ${newBody.length} blocks, faq ${doc.faq.length} -> ${newFaq.length}, affiliateLinks ${(doc.affiliateLinks || []).length} -> ${newAff.length}`,
+);
 if (fails.length) {
   console.error("VALIDATION FAILED:", fails);
   process.exit(1);
