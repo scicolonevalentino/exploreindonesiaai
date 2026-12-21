@@ -46,9 +46,9 @@ const getPickupLink = createServerFn({ method: "GET" }).handler(() => {
 //                the All Indonesia arrival card.
 // NB: immigration has proposed raising the eVOA to IDR 750,000 with no
 // effective date announced. If that lands, this title changes with it.
-const TITLE = "Indonesia Visa on Arrival Cost 2026: IDR 500,000 ($32)";
+const TITLE = "Indonesia Visa on Arrival Cost 2026: IDR 500,000 ($27)";
 const DESCRIPTION =
-  "Indonesia's visa on arrival costs IDR 500,000, about $32, for 30 days and extends once. The All Indonesia arrival card is free. What Bali's levy adds.";
+  "Indonesia's visa on arrival costs IDR 500,000, about $27, for 30 days and extends once. The All Indonesia arrival card is free. What Bali's levy adds.";
 const URL = "https://exploreindonesia.ai/visa-guide";
 
 // FAQ content, used for both the visible Q&A and the FAQPage JSON-LD so the two
@@ -62,7 +62,7 @@ const FAQS: Array<{ question: string; answer: string }> = [
   {
     question: "How much is the Indonesia visa on arrival in 2026?",
     answer:
-      "IDR 500,000 per person, approximately $32 USD, $50 AUD, or 30 euros. The fee is the same whether you apply online or pay at the airport.",
+      "IDR 500,000 per person, approximately $27 USD, $42 AUD, or 25 euros. The fee is the same whether you apply online or pay at the airport.",
   },
   {
     question: "Can I apply for an Indonesia visa before arriving?",
@@ -79,12 +79,12 @@ const FAQS: Array<{ question: string; answer: string }> = [
   {
     question: "How do you extend an Indonesia visa on arrival?",
     answer:
-      "You can extend once, for another 30 days and a second IDR 500,000 (about $32), making 60 days the maximum on a visa on arrival. Since June 2025 the extension must be filed in person at a local immigration office, before the first 30 days expire.",
+      "You can extend once, for another 30 days and a second IDR 500,000 (about $27), making 60 days the maximum on a visa on arrival. Since June 2025 the extension must be filed in person at a local immigration office, before the first 30 days expire.",
   },
   {
     question: "Is the Bali tourism tax included in the visa fee?",
     answer:
-      "No. The Bali tourism levy (IDR 150,000, about $10) is separate from the eVOA fee and applies only when entering Bali.",
+      "No. The Bali tourism levy (IDR 150,000, about $8) is separate from the eVOA fee and applies only when entering Bali.",
   },
   // Added 2026-09-07. Seven query variants (25 impressions, positions 8.5 to
   // 25.6, zero clicks) ask what the arrival card costs and the page never said.
@@ -96,12 +96,12 @@ const FAQS: Array<{ question: string; answer: string }> = [
   {
     question: "What does it cost in total to enter Indonesia?",
     answer:
-      "IDR 650,000, about $42, for 30 days in Bali: IDR 500,000 for the visa on arrival plus the IDR 150,000 Bali tourism levy, with the arrival card free. Staying the full 60 days costs IDR 1,150,000, about $74, because the one permitted extension costs another IDR 500,000. Outside Bali the levy does not apply.",
+      "IDR 650,000, about $35, for 30 days in Bali: IDR 500,000 for the visa on arrival plus the IDR 150,000 Bali tourism levy, with the arrival card free. Staying the full 60 days costs IDR 1,150,000, about $62, because the one permitted extension costs another IDR 500,000. Outside Bali the levy does not apply.",
   },
   {
     question: "How much does the Bali visa cost?",
     answer:
-      "There is no separate Bali visa. You pay the Indonesia visa on arrival, IDR 500,000 for 30 days, plus the Bali tourism levy of IDR 150,000 on arrival: IDR 650,000 in total, about $42. The arrival card is free. Sixty days costs IDR 1,150,000, about $74.",
+      "There is no separate Bali visa. You pay the Indonesia visa on arrival, IDR 500,000 for 30 days, plus the Bali tourism levy of IDR 150,000 on arrival: IDR 650,000 in total, about $35. The arrival card is free. Sixty days costs IDR 1,150,000, about $62.",
   },
   {
     question: "Do US citizens need a visa for Indonesia?",
@@ -111,7 +111,7 @@ const FAQS: Array<{ question: string; answer: string }> = [
   {
     question: "Do UK citizens need a visa for Indonesia?",
     answer:
-      "Yes. British passport holders need an eVOA, which costs IDR 500,000 (about £25) and covers 30 days, extendable once for the same amount. Your passport needs six months of validity on the day you enter.",
+      "Yes. British passport holders need an eVOA, which costs IDR 500,000 (about £21) and covers 30 days, extendable once for the same amount. Your passport needs six months of validity on the day you enter.",
   },
 ];
 
@@ -309,7 +309,7 @@ function VisaGuidePage() {
               Most EU, US and Australian nationals need a Visa on Arrival (eVOA / B1). You are not
               visa-free.
             </li>
-            <li>Cost: IDR 500,000 (about $32 USD, $50 AUD, or 30 euros) per person.</li>
+            <li>Cost: IDR 500,000 (about $27 USD, $42 AUD, or 25 euros) per person.</li>
             <li>Stay: 30 days, extendable once for another 30 days (60 days maximum).</li>
             <li>
               Apply online before you fly at <OfficialLink domain="molina.imigrasi.go.id" /> or{" "}
@@ -324,7 +324,7 @@ function VisaGuidePage() {
               land.
             </li>
             <li>
-              All in, 30 days in Bali costs IDR 650,000 in entry fees, about $42. See{" "}
+              All in, 30 days in Bali costs IDR 650,000 in entry fees, about $35. See{" "}
               <a
                 href="#entry-cost"
                 className="font-medium underline underline-offset-2"
@@ -362,15 +362,15 @@ function VisaGuidePage() {
           style={{ color: "var(--slate-muted)" }}
         >
           <p>
-            The Indonesia visa on arrival costs <strong>IDR 500,000 per person</strong>, roughly $32
-            USD, $50 AUD or 30 euros. The fee is identical whether you buy the eVOA online
+            The Indonesia visa on arrival costs <strong>IDR 500,000 per person</strong>, roughly $27
+            USD, $42 AUD or 25 euros. The fee is identical whether you buy the eVOA online
             beforehand or pay at the airport counter. It covers a 30-day stay, and extending once
             for a further 30 days costs another IDR 500,000, so the maximum you pay for 60 days is
             IDR 1,000,000.
           </p>
           <p>
             One charge is often confused with it and is separate: the Bali tourism levy of IDR
-            150,000, about $10, which applies only when you enter Bali. The All Indonesia arrival
+            150,000, about $8, which applies only when you enter Bali. The All Indonesia arrival
             card is a separate requirement too, it is free, and it is not part of the visa fee.
           </p>
         </div>
@@ -393,10 +393,10 @@ function VisaGuidePage() {
           style={{ color: "var(--slate-muted)" }}
         >
           <p>
-            Entering Indonesia costs <strong>IDR 500,000</strong>, about $32, for the visa on
-            arrival, plus <strong>IDR 150,000</strong>, about $10, if you land in Bali. The arrival
-            card is free. A 30-day trip to Bali therefore costs IDR 650,000, roughly $42, in
-            mandatory entry fees; staying the full 60 days costs IDR 1,150,000, roughly $74.
+            Entering Indonesia costs <strong>IDR 500,000</strong>, about $27, for the visa on
+            arrival, plus <strong>IDR 150,000</strong>, about $8, if you land in Bali. The arrival
+            card is free. A 30-day trip to Bali therefore costs IDR 650,000, roughly $35, in
+            mandatory entry fees; staying the full 60 days costs IDR 1,150,000, roughly $62.
           </p>
         </div>
         <div
@@ -416,13 +416,13 @@ function VisaGuidePage() {
               <tr>
                 <Td>Visa on arrival (eVOA / B1)</Td>
                 <Td>500,000</Td>
-                <Td>$32</Td>
+                <Td>$27</Td>
                 <Td>Most EU, UK, US and Australian nationals</Td>
               </tr>
               <tr>
                 <Td>Extension, once only (+30 days)</Td>
                 <Td>500,000</Td>
-                <Td>$32</Td>
+                <Td>$27</Td>
                 <Td>Anyone staying 31 to 60 days</Td>
               </tr>
               <tr>
@@ -434,7 +434,7 @@ function VisaGuidePage() {
               <tr>
                 <Td>Bali tourism levy</Td>
                 <Td>150,000</Td>
-                <Td>$10</Td>
+                <Td>$8</Td>
                 <Td>Everyone entering Bali</Td>
               </tr>
               <tr>
@@ -445,7 +445,7 @@ function VisaGuidePage() {
                   <strong style={{ color: "var(--navy-deep)" }}>650,000</strong>
                 </Td>
                 <Td>
-                  <strong style={{ color: "var(--navy-deep)" }}>$42</strong>
+                  <strong style={{ color: "var(--navy-deep)" }}>$35</strong>
                 </Td>
                 <Td>Visa on arrival plus the Bali levy</Td>
               </tr>
@@ -457,7 +457,7 @@ function VisaGuidePage() {
                   <strong style={{ color: "var(--navy-deep)" }}>1,150,000</strong>
                 </Td>
                 <Td>
-                  <strong style={{ color: "var(--navy-deep)" }}>$74</strong>
+                  <strong style={{ color: "var(--navy-deep)" }}>$62</strong>
                 </Td>
                 <Td>Adds the one permitted extension</Td>
               </tr>
@@ -465,9 +465,9 @@ function VisaGuidePage() {
           </table>
         </div>
         <p className="mt-4 text-sm leading-relaxed" style={{ color: "var(--slate-muted)" }}>
-          Rupiah amounts are the official rates and do not change; the dollar column moves with the
-          exchange rate and is rounded. Nothing else is payable at the border. Outside Bali, the
-          levy does not apply, so 30 days costs IDR 500,000.
+          Rupiah amounts are the official rates; the dollar column is rounded at about IDR 18,400 to
+          $1, the rate in December 2026, and moves with the exchange rate. Nothing else is payable
+          at the border. Outside Bali, the levy does not apply, so 30 days costs IDR 500,000.
         </p>
 
         {/* 2c. Arrival card price. Added 2026-09-07. Seven query variants, 25
@@ -527,7 +527,7 @@ function VisaGuidePage() {
             There is no separate Bali visa. You buy the Indonesia visa on arrival,{" "}
             <strong>IDR 500,000</strong> for 30 days, then pay the Bali tourism levy of{" "}
             <strong>IDR 150,000</strong> once you land. Total <strong>IDR 650,000</strong>, about
-            $42. The All Indonesia arrival card is free. Sixty days costs IDR 1,150,000, about $74.
+            $35. The All Indonesia arrival card is free. Sixty days costs IDR 1,150,000, about $62.
           </p>
           <p>
             The levy is the only part that is specific to Bali, and it is charged per person, once
@@ -625,7 +625,7 @@ function VisaGuidePage() {
           style={{ color: "var(--slate-muted)" }}
         >
           <p>An eVOA is required, with the same process as the EU.</p>
-          <p>Cost is about $50 AUD.</p>
+          <p>Cost is about $42 AUD.</p>
           <p>
             Note: Australia is on the list of countries Indonesia is considering for restored
             visa-free access, but it is not yet confirmed.
@@ -659,7 +659,7 @@ function VisaGuidePage() {
         >
           <p>
             An eVOA is required. British passport holders are not visa-free, and the fee is{" "}
-            <strong>IDR 500,000</strong>, about £25, for a 30-day stay that can be extended once for
+            <strong>IDR 500,000</strong>, about £21, for a 30-day stay that can be extended once for
             the same amount.
           </p>
           <p>
@@ -709,7 +709,7 @@ function VisaGuidePage() {
         <div className="mt-12 space-y-6">
           <Callout title="Bali tourism levy">
             Since February 2024, all international visitors to Bali pay an additional IDR 150,000
-            (about $10 USD) tourism levy. Pay online at{" "}
+            (about $8 USD) tourism levy. Pay online at{" "}
             <OfficialLink domain="lovebali.baliprov.go.id" /> or on arrival. This is separate from
             the visa fee.
           </Callout>
@@ -781,7 +781,7 @@ function VisaGuidePage() {
         >
           <p>
             Yes, once. The eVOA&apos;s 30 days can be extended by another 30 for a second IDR
-            500,000, roughly $32, which makes 60 days the ceiling on a visa on arrival. Since June
+            500,000, roughly $27, which makes 60 days the ceiling on a visa on arrival. Since June
             2025 the extension has to be filed in person at a local immigration office, before the
             first 30 days run out.
           </p>
@@ -812,7 +812,7 @@ function VisaGuidePage() {
                 ["Passport validity required", "6 months from arrival"],
                 ["Return ticket required", "Yes"],
                 ["Emergency passports accepted", "No"],
-                ["Overstay fine", "IDR 1,000,000 (about $65) per day"],
+                ["Overstay fine", "IDR 1,000,000 (about $54) per day"],
                 ["Max stay with eVOA", "60 days (30 plus one extension)"],
               ].map(([k, v]) => (
                 <tr key={k}>

@@ -520,7 +520,7 @@ function TravelCostsPage() {
           <p className="text-xs sm:text-sm">
             On-the-ground spending only: accommodation, food, local transport and activities, at the
             daily rates in the table above. International flights, visa fees and travel insurance
-            are extra. For entry fees, budget IDR 650,000, about $42, for 30 days in Bali, see the{" "}
+            are extra. For entry fees, budget IDR 650,000, about $35, for 30 days in Bali, see the{" "}
             <Link to="/visa-guide" className="underline underline-offset-2" style={teal}>
               visa and entry cost guide
             </Link>
@@ -878,7 +878,7 @@ function TravelCostsPage() {
             in town rather than at the airport.
           </p>
           <ul className="space-y-2 list-disc pl-5">
-            <li>Currency: Indonesian Rupiah (IDR). As of 2026, roughly 15,000 IDR to $1 USD.</li>
+            <li>Currency: Indonesian Rupiah (IDR). In late 2026, about 18,400 IDR to $1 USD.</li>
             <li>Cash is widely used, especially at warungs, markets and small guesthouses.</li>
             <li>
               ATM limits are low (about IDR 1,500,000 to 3,000,000 per transaction); bring a Wise or
@@ -916,9 +916,9 @@ function TravelCostsPage() {
                 <Link to="/visa-guide" className="underline underline-offset-2" style={teal}>
                   eVOA
                 </Link>
-                ): $32
+                ): $27
               </li>
-              <li>Bali levy: $10</li>
+              <li>Bali levy: $8</li>
             </ul>
             <p className="mt-3 font-semibold text-sm" style={{ color: "var(--navy-deep)" }}>
               Total: ~$600 excluding flights
@@ -964,7 +964,7 @@ function TravelCostsPage() {
                 <Link to="/visa-guide" className="underline underline-offset-2" style={teal}>
                   eVOA
                 </Link>
-                ): $32
+                ): $27
               </li>
             </ul>
             <p className="mt-3 font-semibold text-sm" style={{ color: "var(--navy-deep)" }}>

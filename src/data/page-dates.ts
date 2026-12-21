@@ -19,8 +19,8 @@
 export const PAGE_DATES = {
   home: "2026-06-26",
   connect: "2026-08-03",
-  visaGuide: "2026-09-07",
-  travelCosts: "2026-09-07",
+  visaGuide: "2026-12-21",
+  travelCosts: "2026-12-21",
   privacy: "2026-06-16",
   terms: "2026-06-13",
   // Every /transport page (index + the per-route pages) renders from
