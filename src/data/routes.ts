@@ -943,7 +943,7 @@ export const TRANSPORT_ROUTES: TransportRoute[] = [
         label: "Intercity bus (PO ANS, NPM, Minang Jaya)",
         durationText: "About 2 to 3 hours to Aur Kuning terminal",
         priceUsdText:
-          "Around Rp 55,000 to Rp 60,000, roughly $4 to $5 (working estimate); PO ANS lists regular class from Rp 60,000",
+          "Around Rp 55,000 to Rp 60,000, roughly $3 (working estimate); PO ANS lists regular class from Rp 60,000",
         frequencyText: "Regular departures through the day",
         bookingPartner: null,
         notes:
