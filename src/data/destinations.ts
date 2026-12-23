@@ -1269,7 +1269,7 @@ export const DESTINATION_CONTENT: DestinationContent[] = [
       {
         heading: "Can you learn to dive in the Gili Islands?",
         body: [
-          "Yes, and it is one of the most common places in Indonesia to do it. A PADI Open Water course takes three to four days, costs roughly IDR 5,000,000 to 6,900,000 as a working estimate, and runs on shallow, sheltered sites. Warm water and gentle conditions are why so many people certify here rather than at home.",
+          "Yes, and it is one of the most common places in Indonesia to do it. An Open Water course takes three to four days, costs roughly IDR 6,200,000 to 6,900,000 as a working estimate, and runs on shallow, sheltered sites. Warm water and gentle conditions are why so many people certify here rather than at home.",
           "Prices barely vary between schools. Most established centres on Gili Trawangan belong to the Gili Indah Dive Alliance, which sets minimum prices across its members, so compare group size, instructors and gear rather than quotes. Allow more days than the course itself needs, because a cancelled crossing from Bali eats the buffer first.",
         ],
         link: {
