@@ -1683,7 +1683,7 @@ export const DESTINATION_CONTENT: DestinationContent[] = [
       {
         heading: "How much are the Raja Ampat permits, and what do they cover?",
         body: [
-          "Two fees apply to foreign visitors in 2026. The marine park entry card costs IDR 700,000 and is valid for 12 months. The Raja Ampat regency visitor ticket is IDR 1,000,000, up from IDR 300,000. Budget about IDR 1,700,000, roughly US$92, per person, in cash.",
+          "Two fees apply to foreign visitors in 2026. The marine park entry card is valid for 12 months. The authority's July 2026 circular sets it at IDR 1,000,000 from 1 August 2026, but a postponement was reported in late August and some sources still list IDR 700,000. The Raja Ampat regency visitor ticket is IDR 1,000,000, up from IDR 300,000. Budget IDR 1,700,000 to 2,000,000, roughly US$92 to $109, per person, in cash.",
           "The permit is a physical card and guides do check it, so keep it with you rather than in a bag left at the homestay. Children under twelve are generally exempt from the marine park card. Fees and collection methods change, so confirm the current amounts before you travel. Bring the cash from Sorong: ATMs are scarce once you are past Waisai, and boats, village fees and most homestays are cash only.",
         ],
         link: {
