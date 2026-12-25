@@ -1,0 +1,3005 @@
+{
+  "_id": "itinerary-14-days-java-overland-jakarta-to-banyuwangi",
+  "_type": "article",
+  "affiliateLinks": [
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://airalo.tpx.lu/ywUnFTCe",
+      "anchorText": "Indonesia eSIM with Airalo",
+      "experienceCategory": "esim_connectivity",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "airalo",
+      "placeholderId": "AIRALO_INDONESIA",
+      "publicUrl": "https://www.airalo.com/indonesia-esim",
+      "_key": "jv14-aff375"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/jakarta/bandung?z=16022946",
+      "anchorText": "Jakarta to Bandung transport on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_JAKARTA_BANDUNG",
+      "publicUrl": "https://12go.asia/en/travel/jakarta/bandung",
+      "_key": "jv14-aff376"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/bandung/yogyakarta?z=16022946",
+      "anchorText": "Bandung to Yogyakarta trains on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_BANDUNG_YOGYAKARTA",
+      "publicUrl": "https://12go.asia/en/travel/bandung/yogyakarta",
+      "_key": "jv14-aff377"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/yogyakarta/solo?z=16022946",
+      "anchorText": "Yogyakarta to Solo trains on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_YOGYAKARTA_SOLO",
+      "publicUrl": "https://12go.asia/en/travel/yogyakarta/solo",
+      "_key": "jv14-aff378"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/solo/malang?z=16022946",
+      "anchorText": "Solo to Malang trains and buses on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_SOLO_MALANG",
+      "publicUrl": "https://12go.asia/en/travel/solo/malang",
+      "_key": "jv14-aff379"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/malang/banyuwangi?z=16022946",
+      "anchorText": "Malang to Banyuwangi buses and vans on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_MALANG_BANYUWANGI",
+      "publicUrl": "https://12go.asia/en/travel/malang/banyuwangi",
+      "_key": "jv14-aff380"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://12go.asia/en/travel/banyuwangi/bali?z=16022946",
+      "anchorText": "Banyuwangi to Bali ferries and transfers on 12Go",
+      "experienceCategory": "transport",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "12go",
+      "placeholderId": "TWELVEGO_BANYUWANGI_BALI",
+      "publicUrl": "https://12go.asia/en/travel/banyuwangi/bali",
+      "_key": "jv14-aff381"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.viator.com/tours/Bandung/Bandung-private-tour-guide-translator-Car-Rent/d24417-267518P1?pid=P00303362&mcid=42383&medium=link&campaign=java-14-days",
+      "anchorText": "private Bandung day tour on Viator",
+      "experienceCategory": "tour",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "viator",
+      "placeholderId": "VIATOR_BANDUNG_PRIVATE",
+      "publicUrl": "https://www.viator.com/tours/Bandung/Bandung-private-tour-guide-translator-Car-Rent/d24417-267518P1",
+      "_key": "jv14-aff382"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.viator.com/tours/Yogyakarta/Budha-Voyage/d22560-214335P5?pid=P00303362&mcid=42383&medium=link&campaign=java-14-days",
+      "anchorText": "Borobudur summit and Prambanan private tour on Viator",
+      "experienceCategory": "tour",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "viator",
+      "placeholderId": "VIATOR_BOROBUDUR_PRAMBANAN",
+      "publicUrl": "https://www.viator.com/tours/Yogyakarta/Budha-Voyage/d22560-214335P5",
+      "_key": "jv14-aff383"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.viator.com/tours/Malang/Mount-Bromo-Sunrise-trip/d50503-364403P3?pid=P00303362&mcid=42383&medium=link&campaign=java-14-days",
+      "anchorText": "private Mount Bromo sunrise trip from Malang on Viator",
+      "experienceCategory": "tour",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "viator",
+      "placeholderId": "VIATOR_BROMO_MALANG",
+      "publicUrl": "https://www.viator.com/tours/Malang/Mount-Bromo-Sunrise-trip/d50503-364403P3",
+      "_key": "jv14-aff384"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.viator.com/tours/Banyuwangi/Ijen-Blue-Fire-Tours/d50506-27057P1?pid=P00303362&mcid=42383&medium=link&campaign=java-14-days",
+      "anchorText": "Ijen blue fire private night hike on Viator",
+      "experienceCategory": "tour",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "viator",
+      "placeholderId": "VIATOR_IJEN",
+      "publicUrl": "https://www.viator.com/tours/Banyuwangi/Ijen-Blue-Fire-Tours/d50506-27057P1",
+      "_key": "jv14-aff385"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://klook.tpx.lu/QYeSR2G9?u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F90438-cetho-temple-sukuh-temple-surakarta-private-day-land-tour-yogyakarta%2F",
+      "anchorText": "private Sukuh, Cetho and Mangkunegaran day tour on Klook",
+      "experienceCategory": "tour",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "klook",
+      "placeholderId": "KLOOK_LAWU_TEMPLES",
+      "publicUrl": "https://www.klook.com/en-US/activity/90438-cetho-temple-sukuh-temple-surakarta-private-day-land-tour-yogyakarta/",
+      "_key": "jv14-aff386"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Jakarta%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "anchorText": "hotels in Jakarta on Booking.com",
+      "experienceCategory": "hotel",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "booking",
+      "placeholderId": "BOOKING_JAKARTA",
+      "publicUrl": "https://www.booking.com/searchresults.html?ss=Jakarta%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "_key": "jv14-aff387"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Bandung%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "anchorText": "hotels in Bandung on Booking.com",
+      "experienceCategory": "hotel",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "booking",
+      "placeholderId": "BOOKING_BANDUNG",
+      "publicUrl": "https://www.booking.com/searchresults.html?ss=Bandung%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "_key": "jv14-aff388"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Yogyakarta%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "anchorText": "hotels in Yogyakarta on Booking.com",
+      "experienceCategory": "hotel",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "booking",
+      "placeholderId": "BOOKING_YOGYAKARTA",
+      "publicUrl": "https://www.booking.com/searchresults.html?ss=Yogyakarta%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "_key": "jv14-aff389"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Solo%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "anchorText": "hotels in Solo on Booking.com",
+      "experienceCategory": "hotel",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "booking",
+      "placeholderId": "BOOKING_SOLO",
+      "publicUrl": "https://www.booking.com/searchresults.html?ss=Solo%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "_key": "jv14-aff390"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Malang%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "anchorText": "hotels in Malang on Booking.com",
+      "experienceCategory": "hotel",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "booking",
+      "placeholderId": "BOOKING_MALANG",
+      "publicUrl": "https://www.booking.com/searchresults.html?ss=Malang%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "_key": "jv14-aff391"
+    },
+    {
+      "_type": "affiliateLink",
+      "affiliateUrl": "https://www.booking.com/searchresults.html?ss=Banyuwangi%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "anchorText": "hotels in Banyuwangi on Booking.com",
+      "experienceCategory": "hotel",
+      "linkStatus": "live",
+      "notes": null,
+      "partner": "booking",
+      "placeholderId": "BOOKING_BANYUWANGI",
+      "publicUrl": "https://www.booking.com/searchresults.html?ss=Banyuwangi%2C+Indonesia&group_adults=2&group_children=0&no_rooms=1",
+      "_key": "jv14-aff392"
+    }
+  ],
+  "articleCommercialTier": "standard",
+  "articleCreatedDate": "2026-12-23T13:42:35.000Z",
+  "author": {
+    "_ref": "author-editorial-team",
+    "_type": "reference"
+  },
+  "bestSeason": "Dry season, roughly May to September; December to February is usually the wettest period",
+  "body": [
+    {
+      "_key": "jv14-b2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s1",
+          "_type": "span",
+          "marks": [],
+          "text": "Two weeks is the first length at which Java stops being a list of day trips and becomes a crossing. This route starts in Jakarta and ends at the Bali Strait, mostly by train, changing base every two or three days. It is slower than the classic temples-and-volcanoes loop, and that is the point: you see how the island fits together, from the Sundanese highlands to the Javanese courts and the volcanic east."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s3",
+          "_type": "span",
+          "marks": [],
+          "text": "Who is this 14-day Java itinerary for?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s5",
+          "_type": "span",
+          "marks": [],
+          "text": "This itinerary is for travellers with two full weeks who want to cross Java from west to east by train, sleeping in six bases: Jakarta, Bandung, Yogyakarta, Solo, Malang and Banyuwangi. It suits people who like cities as much as volcanoes, can handle two pre-dawn starts, and would rather ride a train than fly between temples."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s7",
+          "_type": "span",
+          "marks": [],
+          "text": "It is a good fit for second-time visitors to Indonesia, couples and friends travelling together, and solo travellers who are comfortable with stations and ride-hailing apps. Days are full but not punishing, and three of them are built around a single transfer, so you get time to rest."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b16",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s9",
+          "_type": "span",
+          "marks": [],
+          "text": "It is not for you if your priority is beaches, if you only have ten days, or if long travel days put you in a bad mood. If you want Bali in the same trip, the "
+        },
+        {
+          "_key": "jv14-s11",
+          "_type": "span",
+          "marks": [
+            "jv14-m10"
+          ],
+          "text": "15-day Java and Bali route"
+        },
+        {
+          "_key": "jv14-s12",
+          "_type": "span",
+          "marks": [],
+          "text": " starts in Yogyakarta and skips the west of the island. For a ten-day version, "
+        },
+        {
+          "_key": "jv14-s14",
+          "_type": "span",
+          "marks": [
+            "jv14-m13"
+          ],
+          "text": "10 days in Java by train"
+        },
+        {
+          "_key": "jv14-s15",
+          "_type": "span",
+          "marks": [],
+          "text": " stops at Bromo."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m10",
+          "_type": "externalLink",
+          "href": "/trips/15-days-java-bali",
+          "blank": false
+        },
+        {
+          "_key": "jv14-m13",
+          "_type": "externalLink",
+          "href": "/trips/10-days-java-jakarta-bandung-yogyakarta-bromo",
+          "blank": false
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b18",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s17",
+          "_type": "span",
+          "marks": [],
+          "text": "Trip at a glance"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-t19",
+      "_type": "comparisonTable",
+      "caption": "Fourteen days, six bases. Travel times are working estimates from 12Go listings and operator pages checked in December 2026.",
+      "columns": [
+        "Days",
+        "Base",
+        "What you do",
+        "Main move"
+      ],
+      "rows": [
+        {
+          "_key": "jv14-r20",
+          "cells": [
+            "1",
+            "Jakarta",
+            "Arrive, old town in the late afternoon",
+            "Airport to the city"
+          ]
+        },
+        {
+          "_key": "jv14-r21",
+          "cells": [
+            "2 to 3",
+            "Bandung",
+            "Colonial core, then Kawah Putih crater",
+            "Whoosh high-speed train, then feeder"
+          ]
+        },
+        {
+          "_key": "jv14-r22",
+          "cells": [
+            "4 to 6",
+            "Yogyakarta",
+            "Borobudur, Prambanan, the Kraton",
+            "Train, about 7 hours"
+          ]
+        },
+        {
+          "_key": "jv14-r23",
+          "cells": [
+            "7 to 8",
+            "Solo",
+            "Mangkunegaran palace, Cetho and Sukuh temples",
+            "KRL commuter train, about 1 to 1.5 hours"
+          ]
+        },
+        {
+          "_key": "jv14-r24",
+          "cells": [
+            "9 to 11",
+            "Malang",
+            "Old town, Bromo sunrise",
+            "Train or bus, about 5 hours"
+          ]
+        },
+        {
+          "_key": "jv14-r25",
+          "cells": [
+            "12 to 13",
+            "Banyuwangi",
+            "Ijen night hike",
+            "Bus, van or train, about 6 to 9 hours"
+          ]
+        },
+        {
+          "_key": "jv14-r26",
+          "cells": [
+            "14",
+            "Leave",
+            "Ferry to Bali or fly out",
+            "Ketapang harbour"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "jv14-b28",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s27",
+          "_type": "span",
+          "marks": [],
+          "text": "Is two weeks enough to cross Java?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b30",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s29",
+          "_type": "span",
+          "marks": [],
+          "text": "Two weeks is enough to cross Java from Jakarta to Banyuwangi without rushing, provided you accept six bases and four long travel days. Ten days gets you from Jakarta to Bromo, but leaves no room for Solo or Ijen. Fourteen days lets you add both, and still sleep properly before each volcano."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b32",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s31",
+          "_type": "span",
+          "marks": [],
+          "text": "The route works because Java's main railway runs the length of the island: the first three moves are trains, and the two eastern legs can be done by train or by road. The order matters too. Going west to east keeps the two hardest mornings, Bromo and Ijen, at the end, when you are already used to the heat and the rhythm, and it leaves you at the ferry to Bali rather than back where you started."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b37",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s33",
+          "_type": "span",
+          "marks": [],
+          "text": "The trade-off is honest: by our own rough count you will spend 25 to 30 hours in transport across the fortnight. If that sounds like too much, the "
+        },
+        {
+          "_key": "jv14-s35",
+          "_type": "span",
+          "marks": [
+            "jv14-m34"
+          ],
+          "text": "7-day Yogyakarta and East Java route"
+        },
+        {
+          "_key": "jv14-s36",
+          "_type": "span",
+          "marks": [],
+          "text": " keeps the temples and the volcanoes and cuts the west."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m34",
+          "_type": "externalLink",
+          "href": "/trips/7-days-yogyakarta-east-java",
+          "blank": false
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b39",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s38",
+          "_type": "span",
+          "marks": [],
+          "text": "How do you get from Jakarta to Banyuwangi by train?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b41",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s40",
+          "_type": "span",
+          "marks": [],
+          "text": "You cross Java in five overland legs, the first three entirely by train: the Whoosh from Jakarta to Bandung, a long-distance train to Yogyakarta and the KRL commuter line to Solo. Solo to Malang and Malang to Banyuwangi go by train, bus or van. Book the long legs a few days ahead."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b43",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s42",
+          "_type": "span",
+          "marks": [],
+          "text": "For a sample Saturday in late December 2026, 12Go listed more than 90 options between Bandung and Yogyakarta, about half of them trains, with the Malabar leaving Bandung at 09:15 and reaching Yogyakarta at 16:21. It listed nearly 60 options from Solo to Malang, trains and buses of about five hours, and close to 40 from Malang to Banyuwangi, mostly buses and shared vans of six to nine hours. Timetables change, so check the times again when you book."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b57",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s44",
+          "_type": "span",
+          "marks": [],
+          "text": "Compare "
+        },
+        {
+          "_key": "jv14-s46",
+          "_type": "span",
+          "marks": [
+            "jv14-m45"
+          ],
+          "text": "Bandung to Yogyakarta trains on 12Go"
+        },
+        {
+          "_key": "jv14-s47",
+          "_type": "span",
+          "marks": [],
+          "text": ", "
+        },
+        {
+          "_key": "jv14-s49",
+          "_type": "span",
+          "marks": [
+            "jv14-m48"
+          ],
+          "text": "Solo to Malang trains and buses on 12Go"
+        },
+        {
+          "_key": "jv14-s50",
+          "_type": "span",
+          "marks": [],
+          "text": " and "
+        },
+        {
+          "_key": "jv14-s52",
+          "_type": "span",
+          "marks": [
+            "jv14-m51"
+          ],
+          "text": "Malang to Banyuwangi buses and vans on 12Go"
+        },
+        {
+          "_key": "jv14-s53",
+          "_type": "span",
+          "marks": [],
+          "text": ". An "
+        },
+        {
+          "_key": "jv14-s55",
+          "_type": "span",
+          "marks": [
+            "jv14-m54"
+          ],
+          "text": "Indonesia eSIM with Airalo"
+        },
+        {
+          "_key": "jv14-s56",
+          "_type": "span",
+          "marks": [],
+          "text": " is worth setting up before you land, because the KAI Access app, ride-hailing and your drivers' WhatsApp messages all need data."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m45",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_BANDUNG_YOGYAKARTA"
+        },
+        {
+          "_key": "jv14-m48",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_SOLO_MALANG"
+        },
+        {
+          "_key": "jv14-m51",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_MALANG_BANYUWANGI"
+        },
+        {
+          "_key": "jv14-m54",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "AIRALO_INDONESIA"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b59",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s58",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 1: Arrive in Jakarta and keep it light"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b62",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s60",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "jv14-s61",
+          "_type": "span",
+          "marks": [],
+          "text": " Land at Soekarno-Hatta and take a taxi or the airport train into the city. Do not plan anything for the first hours: Jakarta traffic makes every move slower than the map suggests."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b65",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s63",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "jv14-s64",
+          "_type": "span",
+          "marks": [],
+          "text": " Late in the day, go to Kota Tua, the old Dutch town around Fatahillah Square, for the colonial buildings and a first walk. It is enough of Jakarta for this route."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b68",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s66",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "jv14-s67",
+          "_type": "span",
+          "marks": [],
+          "text": " Eat near your hotel and go to bed early. Tomorrow starts with the high-speed train."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b74",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s69",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "jv14-s70",
+          "_type": "span",
+          "marks": [],
+          "text": " Jakarta, 1 night. Choose a hotel within easy reach of Halim station, where the Whoosh leaves. Compare "
+        },
+        {
+          "_key": "jv14-s72",
+          "_type": "span",
+          "marks": [
+            "jv14-m71"
+          ],
+          "text": "hotels in Jakarta on Booking.com"
+        },
+        {
+          "_key": "jv14-s73",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m71",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "BOOKING_JAKARTA"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b77",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s75",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "jv14-s76",
+          "_type": "span",
+          "marks": [],
+          "text": " if your flight lands late, move this night to Bandung and go straight there; you lose only the old town."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b79",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s78",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 2: High-speed train to Bandung"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b82",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s80",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "jv14-s81",
+          "_type": "span",
+          "marks": [],
+          "text": " Ride the Whoosh from Halim to Padalarang. A 2024 timetable reported by Investor Trust had the train reaching Padalarang about 30 minutes after leaving Halim, and Metro TV describes the feeder train from Padalarang into Bandung station as a ride of about 19 minutes. CNBC Indonesia listed premium economy at IDR 250,000 in February 2026; fares are dynamic, so check before you go."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b85",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s83",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "jv14-s84",
+          "_type": "span",
+          "marks": [],
+          "text": " Walk the colonial centre: Jalan Braga, the art deco facades and the Asia-Africa area, where the 1955 Bandung Conference was held."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b88",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s86",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "jv14-s87",
+          "_type": "span",
+          "marks": [],
+          "text": " Bandung sits in the highlands and is cooler than Jakarta, and its food scene is the reason many Indonesians visit. Eat out."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b97",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s89",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "jv14-s90",
+          "_type": "span",
+          "marks": [],
+          "text": " Bandung, 2 nights. Compare "
+        },
+        {
+          "_key": "jv14-s92",
+          "_type": "span",
+          "marks": [
+            "jv14-m91"
+          ],
+          "text": "hotels in Bandung on Booking.com"
+        },
+        {
+          "_key": "jv14-s93",
+          "_type": "span",
+          "marks": [],
+          "text": ". If you prefer shuttles or buses to the high-speed train, compare "
+        },
+        {
+          "_key": "jv14-s95",
+          "_type": "span",
+          "marks": [
+            "jv14-m94"
+          ],
+          "text": "Jakarta to Bandung transport on 12Go"
+        },
+        {
+          "_key": "jv14-s96",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m91",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "BOOKING_BANDUNG"
+        },
+        {
+          "_key": "jv14-m94",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_JAKARTA_BANDUNG"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b100",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s98",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "jv14-s99",
+          "_type": "span",
+          "marks": [],
+          "text": " allow roughly two and a half to three hours door to door as a working estimate, because reaching Halim through Jakarta traffic is the slow part."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b102",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s101",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 3: Kawah Putih and the Ciwidey highlands"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b105",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s103",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "jv14-s104",
+          "_type": "span",
+          "marks": [],
+          "text": " Leave early for Kawah Putih, the white-and-turquoise crater lake south of the city. As a working estimate the drive takes about 1.5 to 2 hours each way, and cloud often fills the crater by late morning, so an early start is what makes the visit worth it."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b111",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s106",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "jv14-s107",
+          "_type": "span",
+          "marks": [],
+          "text": " Stop at the tea plantations of Rancabali on the way back. A "
+        },
+        {
+          "_key": "jv14-s109",
+          "_type": "span",
+          "marks": [
+            "jv14-m108"
+          ],
+          "text": "private Bandung day tour on Viator"
+        },
+        {
+          "_key": "jv14-s110",
+          "_type": "span",
+          "marks": [],
+          "text": " lets you set the stops, with hotel pickup and a driver for 6 to 10 hours; entrance fees are paid separately."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m108",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "VIATOR_BANDUNG_PRIVATE"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b114",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s112",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "jv14-s113",
+          "_type": "span",
+          "marks": [],
+          "text": " Pack tonight. Tomorrow's train leaves in the morning."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b117",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s115",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "jv14-s116",
+          "_type": "span",
+          "marks": [],
+          "text": " foreign visitors pay a higher ticket than Indonesians at Kawah Putih, and the sulphur means most people stay only a short time at the water's edge. Bring a warm layer."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b119",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s118",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 4: The long train to Yogyakarta"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b122",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s120",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "jv14-s121",
+          "_type": "span",
+          "marks": [],
+          "text": " Board the train east. The Bandung to Yogyakarta line runs through the Priangan highlands, with rice terraces and river gorges for the first hours. On the December 2026 sample date, the Malabar was listed at 7 hours 6 minutes."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b125",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s123",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "jv14-s124",
+          "_type": "span",
+          "marks": [],
+          "text": " You arrive in Yogyakarta in the late afternoon. Check in and walk to Malioboro for dinner."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b128",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s126",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "jv14-s127",
+          "_type": "span",
+          "marks": [],
+          "text": " Book tomorrow's Borobudur ticket tonight if you have not done it already."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b134",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s129",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "jv14-s130",
+          "_type": "span",
+          "marks": [],
+          "text": " Yogyakarta, 3 nights. Compare "
+        },
+        {
+          "_key": "jv14-s132",
+          "_type": "span",
+          "marks": [
+            "jv14-m131"
+          ],
+          "text": "hotels in Yogyakarta on Booking.com"
+        },
+        {
+          "_key": "jv14-s133",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m131",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "BOOKING_YOGYAKARTA"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b137",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s135",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "jv14-s136",
+          "_type": "span",
+          "marks": [],
+          "text": " this is a rest day in disguise. Buy snacks, choose a day train rather than a night one, and enjoy the views."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b139",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s138",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 5: Borobudur"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b142",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s140",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "jv14-s141",
+          "_type": "span",
+          "marks": [],
+          "text": " Leave around 07:00 for Borobudur, about 90 minutes north-west of the city. The official ticket site lists the temple structure as open from 08:30 to 17:00 WIB; the ticket includes a guide and the woven upanat sandals you wear on the stone. Metro TV listed the foreign adult ticket for climbing the structure at IDR 455,000 in December 2025."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b145",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s143",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "jv14-s144",
+          "_type": "span",
+          "marks": [],
+          "text": " Visit the small temples of Mendut and Pawon nearby, then return to the city for a slow afternoon."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b148",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s146",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "jv14-s147",
+          "_type": "span",
+          "marks": [],
+          "text": " Rest. You have earned it after four days on the move."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b151",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s149",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "jv14-s150",
+          "_type": "span",
+          "marks": [],
+          "text": " climbing slots are limited, so reserve the structure ticket on the official site before you arrive. Metro TV notes that climbing can be closed on some days, such as Mondays, so avoid planning Borobudur for a Monday without checking."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b153",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s152",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 6: Prambanan and the Kraton"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b156",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s154",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "jv14-s155",
+          "_type": "span",
+          "marks": [],
+          "text": " Be at the Kraton, the sultan's palace, when it opens, then walk to Taman Sari, the 18th-century water palace."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b159",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s157",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "jv14-s158",
+          "_type": "span",
+          "marks": [],
+          "text": " Head east to Prambanan, the 9th-century Hindu complex, for the late afternoon light. Two hours is enough for the three main shrines and the Ramayana reliefs. Metro TV put the foreign adult ticket at about IDR 400,000 in June 2026."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b165",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s160",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "jv14-s161",
+          "_type": "span",
+          "marks": [],
+          "text": " If your date falls on a performance night, stay for the open-air Ramayana ballet at Prambanan. Our "
+        },
+        {
+          "_key": "jv14-s163",
+          "_type": "span",
+          "marks": [
+            "jv14-m162"
+          ],
+          "text": "4-day Yogyakarta itinerary"
+        },
+        {
+          "_key": "jv14-s164",
+          "_type": "span",
+          "marks": [],
+          "text": " covers the schedule and Merapi if you want more time here."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m162",
+          "_type": "externalLink",
+          "href": "/trips/4-days-yogyakarta-borobudur-prambanan-merapi",
+          "blank": false
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b171",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s166",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "jv14-s167",
+          "_type": "span",
+          "marks": [],
+          "text": " prefer to see Borobudur and Prambanan in one day? A "
+        },
+        {
+          "_key": "jv14-s169",
+          "_type": "span",
+          "marks": [
+            "jv14-m168"
+          ],
+          "text": "Borobudur summit and Prambanan private tour on Viator"
+        },
+        {
+          "_key": "jv14-s170",
+          "_type": "span",
+          "marks": [],
+          "text": " runs about 8 hours with pickup, and frees Day 6 for the city or Merapi."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m168",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "VIATOR_BOROBUDUR_PRAMBANAN"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b173",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s172",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 7: Commuter train to Solo"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b179",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s174",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "jv14-s175",
+          "_type": "span",
+          "marks": [],
+          "text": " Take the KRL commuter train from Yogyakarta to Solo Balapan. Metro TV gives a flat fare of IDR 8,000 per trip for 2026, and the ride takes about an hour to an hour and a half. Departures run from early morning to night, with some gaps; compare "
+        },
+        {
+          "_key": "jv14-s177",
+          "_type": "span",
+          "marks": [
+            "jv14-m176"
+          ],
+          "text": "Yogyakarta to Solo trains on 12Go"
+        },
+        {
+          "_key": "jv14-s178",
+          "_type": "span",
+          "marks": [],
+          "text": " if you prefer a long-distance train."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m176",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_YOGYAKARTA_SOLO"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b182",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s180",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "jv14-s181",
+          "_type": "span",
+          "marks": [],
+          "text": " Tour the Pura Mangkunegaran, the smaller of Solo's two royal palaces. IDN Times reported in October 2026 that tickets cost IDR 35,000 for local and foreign visitors, booked online for a set slot; the palace site gives hours of 09:00 to 16:00. Wear long trousers or a skirt and closed shoes; IDN Times also lists no parang or lereng batik patterns, no head coverings and no sunglasses."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b185",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s183",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "jv14-s184",
+          "_type": "span",
+          "marks": [],
+          "text": " Walk the batik lanes of Laweyan before dark, then eat at a night market."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b191",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s186",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "jv14-s187",
+          "_type": "span",
+          "marks": [],
+          "text": " Solo, 2 nights. Compare "
+        },
+        {
+          "_key": "jv14-s189",
+          "_type": "span",
+          "marks": [
+            "jv14-m188"
+          ],
+          "text": "hotels in Solo on Booking.com"
+        },
+        {
+          "_key": "jv14-s190",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m188",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "BOOKING_SOLO"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b193",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s192",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 8: Candi Cetho and Candi Sukuh on Mount Lawu"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b196",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s194",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "jv14-s195",
+          "_type": "span",
+          "marks": [],
+          "text": " Hire a car for the day and drive up Mount Lawu to Candi Cetho, a 15th-century Hindu temple of terraces and split gates. One traveller review on Klook put the drive from Solo at about 1.5 hours, so treat that as a working estimate. Pesona Kota lists the foreign ticket at IDR 30,000."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b199",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s197",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "jv14-s198",
+          "_type": "span",
+          "marks": [],
+          "text": " Drop down to Candi Sukuh, a truncated stone pyramid with frank fertility reliefs, unlike any other temple in Java. Expect a similar small fee. Return to Solo by late afternoon."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b202",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s200",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "jv14-s201",
+          "_type": "span",
+          "marks": [],
+          "text": " A quiet dinner and an early night; tomorrow is a travel day."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b208",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s203",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "jv14-s204",
+          "_type": "span",
+          "marks": [],
+          "text": " go early, because cloud often covers the upper slopes by midday. Our "
+        },
+        {
+          "_key": "jv14-s206",
+          "_type": "span",
+          "marks": [
+            "jv14-m205"
+          ],
+          "text": "3-day Solo itinerary"
+        },
+        {
+          "_key": "jv14-s207",
+          "_type": "span",
+          "marks": [],
+          "text": " adds Sangiran and the palace details."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m205",
+          "_type": "externalLink",
+          "href": "/trips/3-days-solo-surakarta-sukuh-cetho-sangiran",
+          "blank": false
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b210",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s209",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 9: Solo to Malang"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b213",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s211",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "jv14-s212",
+          "_type": "span",
+          "marks": [],
+          "text": " Take a train or bus east to Malang, about five hours on the services 12Go listed in December 2026."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b216",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s214",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "jv14-s215",
+          "_type": "span",
+          "marks": [],
+          "text": " Arrive in Malang, the cool hill city that serves as the western gateway to Bromo, and check in."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b219",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s217",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "jv14-s218",
+          "_type": "span",
+          "marks": [],
+          "text": " Walk the old Dutch centre and try a cake at one of the colonial-era cafes."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b225",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s220",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "jv14-s221",
+          "_type": "span",
+          "marks": [],
+          "text": " Malang, 3 nights. Compare "
+        },
+        {
+          "_key": "jv14-s223",
+          "_type": "span",
+          "marks": [
+            "jv14-m222"
+          ],
+          "text": "hotels in Malang on Booking.com"
+        },
+        {
+          "_key": "jv14-s224",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m222",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "BOOKING_MALANG"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b228",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s226",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "jv14-s227",
+          "_type": "span",
+          "marks": [],
+          "text": " three nights here sounds generous, but the Bromo trip eats a night of sleep, and you want a bed to come back to rather than a moving day."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b230",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s229",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 10: Malang at your own pace, then a midnight start"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b233",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s231",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "jv14-s232",
+          "_type": "span",
+          "marks": [],
+          "text": " Sleep in. Visit the painted Jodipan neighbourhood by the river, or simply rest."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b236",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s234",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "jv14-s235",
+          "_type": "span",
+          "marks": [],
+          "text": " Eat early, prepare warm clothes and go to bed before dinner time if you can."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b242",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s237",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "jv14-s238",
+          "_type": "span",
+          "marks": [],
+          "text": " Your Bromo pickup comes in the middle of the night. A "
+        },
+        {
+          "_key": "jv14-s240",
+          "_type": "span",
+          "marks": [
+            "jv14-m239"
+          ],
+          "text": "private Mount Bromo sunrise trip from Malang on Viator"
+        },
+        {
+          "_key": "jv14-s241",
+          "_type": "span",
+          "marks": [],
+          "text": " runs about 12 hours with hotel pickup."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m239",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "VIATOR_BROMO_MALANG"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b245",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s243",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "jv14-s244",
+          "_type": "span",
+          "marks": [],
+          "text": " it is cold at the viewpoints before dawn. Bring a warm jacket, a hat and gloves."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b247",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s246",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 11: Bromo sunrise"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b250",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s248",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "jv14-s249",
+          "_type": "span",
+          "marks": [],
+          "text": " Watch the sunrise over the Tengger caldera from a viewpoint, then cross the sand sea by jeep to climb the steps to Bromo's crater rim. Tribun Travel reported the foreign entry ticket at IDR 255,000, booked through the park's official online system, and noted that the area reopened on 23 October 2026 after fires."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b253",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s251",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "jv14-s252",
+          "_type": "span",
+          "marks": [],
+          "text": " You are back in Malang around midday. Sleep."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b256",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s254",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "jv14-s255",
+          "_type": "span",
+          "marks": [],
+          "text": " Dinner in town, and an early night before the transfer east."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b262",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s257",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Travel note:"
+        },
+        {
+          "_key": "jv14-s258",
+          "_type": "span",
+          "marks": [],
+          "text": " check the park status a few days before. Our "
+        },
+        {
+          "_key": "jv14-s260",
+          "_type": "span",
+          "marks": [
+            "jv14-m259"
+          ],
+          "text": "4-day Bromo and Ijen crossing"
+        },
+        {
+          "_key": "jv14-s261",
+          "_type": "span",
+          "marks": [],
+          "text": " explains the Cemoro Lawang option, closer to the rim."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m259",
+          "_type": "externalLink",
+          "href": "/trips/4-days-bromo-ijen-volcano-crossing",
+          "blank": false
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b264",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s263",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 12: Malang to Banyuwangi"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b267",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s265",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "jv14-s266",
+          "_type": "span",
+          "marks": [],
+          "text": " Leave Malang for Banyuwangi, at the eastern tip of Java. This is the longest move of the trip, about six to nine hours on the buses and vans 12Go listed in December 2026; a train also runs on some dates."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b270",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s268",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "jv14-s269",
+          "_type": "span",
+          "marks": [],
+          "text": " Arrive in Banyuwangi in the late afternoon or early evening and confirm your Ijen pickup."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b273",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s271",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "jv14-s272",
+          "_type": "span",
+          "marks": [],
+          "text": " Eat early and sleep a few hours. The Ijen hike starts in the small hours."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b279",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s274",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Base:"
+        },
+        {
+          "_key": "jv14-s275",
+          "_type": "span",
+          "marks": [],
+          "text": " Banyuwangi, 2 nights. Compare "
+        },
+        {
+          "_key": "jv14-s277",
+          "_type": "span",
+          "marks": [
+            "jv14-m276"
+          ],
+          "text": "hotels in Banyuwangi on Booking.com"
+        },
+        {
+          "_key": "jv14-s278",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m276",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "BOOKING_BANYUWANGI"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b281",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s280",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 13: Ijen night hike"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b287",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s282",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "jv14-s283",
+          "_type": "span",
+          "marks": [],
+          "text": " The Paltuding hiking gate opens at 02:00 WIB, according to the park booking information summarised by ijencrater.net. The walk up to the rim takes roughly 1.5 hours, and you will reach the crater lake for sunrise. An "
+        },
+        {
+          "_key": "jv14-s285",
+          "_type": "span",
+          "marks": [
+            "jv14-m284"
+          ],
+          "text": "Ijen blue fire private night hike on Viator"
+        },
+        {
+          "_key": "jv14-s286",
+          "_type": "span",
+          "marks": [],
+          "text": " runs about 8 hours with hotel pickup."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m284",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "VIATOR_IJEN"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b290",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s288",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "jv14-s289",
+          "_type": "span",
+          "marks": [],
+          "text": " You are back in Banyuwangi by late morning. Rest by the pool."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b293",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s291",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "jv14-s292",
+          "_type": "span",
+          "marks": [],
+          "text": " A last dinner in Java."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b296",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s294",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Booking logic:"
+        },
+        {
+          "_key": "jv14-s295",
+          "_type": "span",
+          "marks": [],
+          "text": " tickets are sold online on the AyoKeTamanNasional platform, cannot be changed or refunded, and the name must match your passport. Ijen closes one Friday a month for a clean-up day, and 2027 dates had not been published when ijencrater.net last checked in December 2026. Visitors must show a health certificate issued no more than 3 days before."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b298",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s297",
+          "_type": "span",
+          "marks": [],
+          "text": "Day 14: Cross to Bali or fly out"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b304",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s299",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Morning."
+        },
+        {
+          "_key": "jv14-s300",
+          "_type": "span",
+          "marks": [],
+          "text": " Cross the Bali Strait from Ketapang harbour. On 12Go, combined ferry and van transfers to Ubud were listed at about 3 hours, among hundreds of options on the sample date; compare "
+        },
+        {
+          "_key": "jv14-s302",
+          "_type": "span",
+          "marks": [
+            "jv14-m301"
+          ],
+          "text": "Banyuwangi to Bali ferries and transfers on 12Go"
+        },
+        {
+          "_key": "jv14-s303",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m301",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "TWELVEGO_BANYUWANGI_BALI"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b307",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s305",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Afternoon."
+        },
+        {
+          "_key": "jv14-s306",
+          "_type": "span",
+          "marks": [],
+          "text": " Arrive in Bali, or fly out of Banyuwangi if you are heading home."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b313",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s308",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Evening."
+        },
+        {
+          "_key": "jv14-s309",
+          "_type": "span",
+          "marks": [],
+          "text": " If you have more time, the "
+        },
+        {
+          "_key": "jv14-s311",
+          "_type": "span",
+          "marks": [
+            "jv14-m310"
+          ],
+          "text": "15-day Java and Bali route"
+        },
+        {
+          "_key": "jv14-s312",
+          "_type": "span",
+          "marks": [],
+          "text": " shows how to spend a slow week on the Bali side."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m310",
+          "_type": "externalLink",
+          "href": "/trips/15-days-java-bali",
+          "blank": false
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b315",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s314",
+          "_type": "span",
+          "marks": [],
+          "text": "How much do the main entry tickets cost?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b317",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s316",
+          "_type": "span",
+          "marks": [],
+          "text": "The main entry tickets on this route add up to roughly IDR 1.3 to 1.5 million per foreign adult, before guides, jeeps and drivers, and without Kawah Putih, the Kraton or Taman Sari. Borobudur is the largest single item, then Prambanan, with Bromo and Ijen after that. Indonesians pay much less at the temples and parks."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-t318",
+      "_type": "comparisonTable",
+      "caption": "Foreign adult entry fees on this route, as reported by the named sources. Fees can change; check the official booking site before you pay.",
+      "columns": [
+        "Place",
+        "Foreign adult ticket",
+        "Source and date"
+      ],
+      "rows": [
+        {
+          "_key": "jv14-r319",
+          "cells": [
+            "Borobudur, temple structure",
+            "IDR 455,000",
+            "Metro TV, December 2025"
+          ]
+        },
+        {
+          "_key": "jv14-r320",
+          "cells": [
+            "Prambanan",
+            "about IDR 400,000",
+            "Metro TV, June 2026"
+          ]
+        },
+        {
+          "_key": "jv14-r321",
+          "cells": [
+            "Bromo Tengger Semeru park",
+            "IDR 255,000",
+            "Tribun Travel, October 2026"
+          ]
+        },
+        {
+          "_key": "jv14-r322",
+          "cells": [
+            "Kawah Ijen",
+            "IDR 150,000 or IDR 310,000",
+            "ijencrater.net, December 2026; Tribun Travel, December 2026"
+          ]
+        },
+        {
+          "_key": "jv14-r323",
+          "cells": [
+            "Pura Mangkunegaran",
+            "IDR 35,000",
+            "IDN Times, October 2026"
+          ]
+        },
+        {
+          "_key": "jv14-r324",
+          "cells": [
+            "Candi Cetho",
+            "IDR 30,000",
+            "Pesona Kota, 2026"
+          ]
+        },
+        {
+          "_key": "jv14-r325",
+          "cells": [
+            "KRL Yogyakarta to Solo",
+            "IDR 8,000 per trip",
+            "Metro TV, 2026"
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "jv14-b327",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s326",
+          "_type": "span",
+          "marks": [],
+          "text": "The Ijen figure is the one to watch. ijencrater.net still listed IDR 150,000 per foreign visitor in December 2026, the rate in force since October 2024, while Tribun Travel reported IDR 310,000 on 20 December 2026, citing the national park booking portal. Check the price on AyoKeTamanNasional when you book."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b329",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s328",
+          "_type": "span",
+          "marks": [],
+          "text": "What to book early, and what to keep flexible"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b331",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s330",
+          "_type": "span",
+          "marks": [],
+          "text": "Book early: the Whoosh and the Bandung to Yogyakarta train, especially around Indonesian holidays; the Borobudur structure ticket, because climbing slots are limited; the Mangkunegaran slot; the Bromo trip with a reliable operator; and the Ijen ticket, which cannot be changed once bought."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b333",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s332",
+          "_type": "span",
+          "marks": [],
+          "text": "Keep flexible: the Solo to Malang and Malang to Banyuwangi legs, which have many daily options; the Kawah Putih day, which depends on the weather; and your last day, since you might prefer a night in Bali to a direct flight home."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b335",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s334",
+          "_type": "span",
+          "marks": [],
+          "text": "Mistakes travellers make on a two-week Java route"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b337",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s336",
+          "_type": "span",
+          "marks": [],
+          "text": "The most common mistake is adding too many places. Six bases in fourteen days is already the limit; adding Dieng, Tumpak Sewu or Karimunjawa to this plan turns it into a transfer marathon."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b339",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s338",
+          "_type": "span",
+          "marks": [],
+          "text": "Other mistakes: underestimating Jakarta traffic on the way to Halim; booking Ijen for a Friday without checking the clean-up calendar; forgetting the health certificate for Ijen; going up Bromo without warm clothes; arriving at the Mangkunegaran without a reservation; and scheduling Bromo and Ijen on consecutive nights, which leaves you exhausted."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b341",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s340",
+          "_type": "span",
+          "marks": [],
+          "text": "What to cut, adapt or upgrade"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b343",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s342",
+          "_type": "span",
+          "marks": [],
+          "text": "Cut: if you have 12 days, drop Bandung and take the train from Jakarta to Yogyakarta, or skip Solo and go from Yogyakarta straight to Malang. If the long trains do not appeal, fly Jakarta to Yogyakarta and lose only the highlands."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b351",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s344",
+          "_type": "span",
+          "marks": [],
+          "text": "Adapt: if you prefer to stay in Yogyakarta, a "
+        },
+        {
+          "_key": "jv14-s346",
+          "_type": "span",
+          "marks": [
+            "jv14-m345"
+          ],
+          "text": "private Sukuh, Cetho and Mangkunegaran day tour on Klook"
+        },
+        {
+          "_key": "jv14-s347",
+          "_type": "span",
+          "marks": [],
+          "text": " covers Solo's temples as a 9-hour day trip with hotel pickup. Families can keep the route but slow it down; see the "
+        },
+        {
+          "_key": "jv14-s349",
+          "_type": "span",
+          "marks": [
+            "jv14-m348"
+          ],
+          "text": "Java hub"
+        },
+        {
+          "_key": "jv14-s350",
+          "_type": "span",
+          "marks": [],
+          "text": " for the family itineraries."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m345",
+          "_type": "affiliateLinkRef",
+          "placeholderId": "KLOOK_LAWU_TEMPLES"
+        },
+        {
+          "_key": "jv14-m348",
+          "_type": "externalLink",
+          "href": "/destinations/java",
+          "blank": false
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b353",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s352",
+          "_type": "span",
+          "marks": [],
+          "text": "Upgrade: replace the Malang to Banyuwangi bus with a private car, or sleep at Cemoro Lawang on the Bromo rim instead of doing the night trip from Malang."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b355",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s354",
+          "_type": "span",
+          "marks": [],
+          "text": "Before you build this trip"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b357",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s356",
+          "_type": "span",
+          "marks": [],
+          "text": "The dry season, roughly May to September, is the most reliable time for the crater mornings; December to February is usually the wettest period, and cloud is common on the volcanoes. Check the status of Bromo and Ijen a few days before you go, because both closed for fires in 2026 before reopening."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b359",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s358",
+          "_type": "span",
+          "marks": [],
+          "text": "Download the KAI Access app for train tickets, carry some cash for small temples and warungs, and keep a light jacket in your day bag for the highlands, Bromo and Ijen. Prices and opening hours in this guide come from the sources named in the text; they can change, so check the latest information before you go."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b361",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s360",
+          "_type": "span",
+          "marks": [],
+          "text": "Final verdict"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b363",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s362",
+          "_type": "span",
+          "marks": [],
+          "text": "This is the best way to see Java if you have two weeks and want the whole island rather than its two most famous sights. It is slower than the Yogyakarta and Bromo loop, and four days are mostly travel, but every leg makes sense, the trains are comfortable, and you end at the door of Bali. If you only care about Borobudur and the volcanoes, take a shorter route; if you want to understand Java, take this one."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b365",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s364",
+          "_type": "span",
+          "marks": [],
+          "text": "Related itineraries"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "jv14-b368",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s367",
+          "_type": "span",
+          "marks": [
+            "jv14-m366"
+          ],
+          "text": "10 days in Java by train: Jakarta, Bandung, Yogyakarta and Bromo"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m366",
+          "_type": "externalLink",
+          "href": "/trips/10-days-java-jakarta-bandung-yogyakarta-bromo",
+          "blank": false
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b371",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s370",
+          "_type": "span",
+          "marks": [
+            "jv14-m369"
+          ],
+          "text": "Java and Bali in 15 days"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m369",
+          "_type": "externalLink",
+          "href": "/trips/15-days-java-bali",
+          "blank": false
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "jv14-b374",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jv14-s373",
+          "_type": "span",
+          "marks": [
+            "jv14-m372"
+          ],
+          "text": "Yogyakarta and East Java in 7 days"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "jv14-m372",
+          "_type": "externalLink",
+          "href": "/trips/7-days-yogyakarta-east-java",
+          "blank": false
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "contentStatus": "draft",
+  "destinationPrimary": "java",
+  "experienceTags": [
+    "temples",
+    "volcano_sunrise",
+    "museums",
+    "street_food",
+    "private_drivers",
+    "overland_route"
+  ],
+  "faq": [
+    {
+      "_key": "jv14-f393",
+      "question": "How many days do you need in Java?",
+      "answer": "Two weeks lets you cross Java from Jakarta to Banyuwangi with six bases and enough sleep before Bromo and Ijen. Ten days gets you from Jakarta to Bromo, without Solo or Ijen. One week fits Yogyakarta, Bromo and Ijen at a fast pace."
+    },
+    {
+      "_key": "jv14-f394",
+      "question": "Can you travel across Java by train?",
+      "answer": "Yes. Java's main railway runs the length of the island, so you can go from Jakarta to Bandung on the Whoosh high-speed train, then by regular trains to Yogyakarta, Solo and Malang. The last stretch to Banyuwangi has fewer trains, so many travellers take a bus or shared van there."
+    },
+    {
+      "_key": "jv14-f395",
+      "question": "What is the best order to visit Java?",
+      "answer": "West to east works best for most visitors: Jakarta, Bandung, Yogyakarta, Solo, Malang for Bromo, then Banyuwangi for Ijen. It keeps the two pre-dawn volcano hikes at the end and leaves you at the ferry to Bali, so you can continue your trip there instead of backtracking to Jakarta."
+    },
+    {
+      "_key": "jv14-f396",
+      "question": "How much are the entrance fees for Borobudur, Bromo and Ijen?",
+      "answer": "For foreign adults, Metro TV listed IDR 455,000 to climb Borobudur in December 2025 and about IDR 400,000 for Prambanan in June 2026, and Tribun Travel reported IDR 255,000 for Bromo in October 2026. Ijen was listed at IDR 150,000 by ijencrater.net and IDR 310,000 by Tribun Travel in December 2026, so check the official booking site."
+    },
+    {
+      "_key": "jv14-f397",
+      "question": "Is it better to do Bromo from Malang or from Probolinggo?",
+      "answer": "From Malang, a night trip of about 12 hours brings you back to the same hotel, which suits a route that continues east afterwards. From Probolinggo you can sleep at Cemoro Lawang on the caldera rim and avoid the long night drive, but you change hotels one more time."
+    },
+    {
+      "_key": "jv14-f398",
+      "question": "When is the best time to cross Java?",
+      "answer": "The dry season, roughly May to September, gives the most reliable crater mornings at Bromo, Ijen and Kawah Putih. December to February is usually the wettest period. Trains run all year, but book early around Indonesian holidays, when seats on the long-distance lines sell out."
+    }
+  ],
+  "focusKeyword": "2 weeks in Java",
+  "heroImage": {
+    "_type": "image",
+    "alt": "Turquoise acid lake and white sulphur smoke inside the Kawah Ijen crater in East Java, with people in and above the crater",
+    "asset": {
+      "_ref": "image-da06783eeb1f96daaed110af45c4b184a56922b5-3840x2560-jpg",
+      "_type": "reference"
+    },
+    "credit": "Photo: Oakenchips, CC BY-SA 4.0, via Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Kawah_Ijen_crater.jpg"
+  },
+  "intro": "Two weeks is the first length at which Java becomes a crossing rather than a set of day trips. This route goes from Jakarta to the Bali Strait mostly by train, through Bandung, Yogyakarta, Solo and Malang, with Borobudur, the Lawu temples, Bromo and Ijen on the way.",
+  "logisticsComplexity": "moderate",
+  "metaDescription": "A 2-week Java itinerary by train, Jakarta to Banyuwangi: Bandung, Borobudur, Solo, Bromo and Ijen, with train times, entry fees and what to book early.",
+  "metaTitle": "2 Weeks in Java: 14-Day Itinerary from Jakarta to Ijen",
+  "primaryAffiliatePartner": "12go",
+  "route": "Jakarta (1 night), Bandung (2), Yogyakarta (3), Solo (2), Malang (3), Banyuwangi (2), then the ferry to Bali",
+  "routeSummary": "Jakarta → Bandung → Yogyakarta → Solo → Malang → Mount Bromo → Banyuwangi → Ijen",
+  "secondaryAffiliatePartners": [
+    "viator",
+    "booking",
+    "klook",
+    "airalo"
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "14-days-java-overland-jakarta-to-banyuwangi"
+  },
+  "title": "14 Days in Java by Train: Jakarta to Ijen, West to East",
+  "travelStylePrimary": "culture_temples",
+  "travelStyleSecondary": [
+    "adventure_volcanoes"
+  ],
+  "travellerTypes": [
+    "couples",
+    "friends",
+    "repeat_travellers"
+  ],
+  "tripLengthBucket": "two_weeks",
+  "tripLengthDays": 14,
+  "vibe": "active"
+}
